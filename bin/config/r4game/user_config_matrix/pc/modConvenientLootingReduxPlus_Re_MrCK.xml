@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<UserConfig>
+	<Group id="OmrckCLRP_Main" displayName="Mods.OmrckCLRP_Main">
+		<PresetsArray>
+			<Preset id="0" displayName="TmrckCLRP_redux">
+				<Entry varId="OmrckCLRP_Main__enable_stealing"			value="false"/>
+				<Entry varId="OmrckCLRP_Main__scan_range_herbs"			value="5"/>
+				<Entry varId="OmrckCLRP_Main__scan_range_remains"		value="6"/>
+				<Entry varId="OmrckCLRP_Main__scan_range_container"		value="5"/>
+				<Entry varId="OmrckCLRP_Main__vertical_scan_range"		value="5"/>
+				<Entry varId="OmrckCLRP_Main__vertical_scan_range_remains"	value="5"/>
+				<Entry varId="OmrckCLRP_Main__max_results"				value="10"/>
+				<Entry varId="OmrckCLRP_Main__mix_container_types"		value="false"/>
+				<Entry varId="OmrckCLRP_Main__path_check"				value="true"/>
+			</Preset>
+			<Preset id="1" displayName="TmrckCLRP_original">
+				<Entry varId="OmrckCLRP_Main__enable_stealing"			value="false"/>
+				<Entry varId="OmrckCLRP_Main__scan_range_herbs"			value="14"/>
+				<Entry varId="OmrckCLRP_Main__scan_range_remains"		value="8"/>
+				<Entry varId="OmrckCLRP_Main__scan_range_container"		value="10"/>
+				<Entry varId="OmrckCLRP_Main__vertical_scan_range"		value="10"/>
+				<Entry varId="OmrckCLRP_Main__vertical_scan_range_remains"	value="10"/>
+				<Entry varId="OmrckCLRP_Main__max_results"				value="16"/>
+				<Entry varId="OmrckCLRP_Main__mix_container_types"		value="false"/>
+				<Entry varId="OmrckCLRP_Main__path_check"				value="true"/>
+			</Preset>
+			<Preset id="2" displayName="TmrckCLRP_cheat">
+				<Entry varId="OmrckCLRP_Main__enable_stealing"			value="true"/>
+				<Entry varId="OmrckCLRP_Main__scan_range_herbs"			value="60"/>
+				<Entry varId="OmrckCLRP_Main__scan_range_remains"		value="60"/>
+				<Entry varId="OmrckCLRP_Main__scan_range_container"		value="60"/>
+				<Entry varId="OmrckCLRP_Main__vertical_scan_range"		value="30"/>
+				<Entry varId="OmrckCLRP_Main__vertical_scan_range_remains"	value="30"/>
+				<Entry varId="OmrckCLRP_Main__max_results"				value="50"/>
+				<Entry varId="OmrckCLRP_Main__mix_container_types"		value="true"/>
+				<Entry varId="OmrckCLRP_Main__path_check"				value="false"/>
+			</Preset>
+			<Preset id="3" displayName="TmrckCLRP_vanilla">
+				<Entry varId="OmrckCLRP_Main__enable_stealing"			value="false"/>
+				<Entry varId="OmrckCLRP_Main__scan_range_herbs"			value="0"/>
+				<Entry varId="OmrckCLRP_Main__scan_range_remains"		value="0"/>
+				<Entry varId="OmrckCLRP_Main__scan_range_container"		value="0"/>
+				<Entry varId="OmrckCLRP_Main__vertical_scan_range"		value="0"/>
+				<Entry varId="OmrckCLRP_Main__vertical_scan_range_remains"	value="0"/>
+				<Entry varId="OmrckCLRP_Main__max_results"				value="0"/>
+				<Entry varId="OmrckCLRP_Main__mix_container_types"		value="false"/>
+				<Entry varId="OmrckCLRP_Main__path_check"				value="false"/>
+			</Preset>
+			<Preset id="4" displayName="TmrckCLRP_MOP_UserCustom_0"/>
+		</PresetsArray>
+		
+		<VisibleVars>
+			<Var id="OmrckCLRP_Main__initialized"			displayName="OmrckCLRP_Main__initialized"			 	displayType="TOGGLE"			tags="customDisplayName;mop_ignoreCustomPreset"	visibilityCondition="mrckCLRP_DBG"/>
+			<Var id="OmrckCLRP_Main__enable_stealing"		displayName="OmrckCLRP_Main__enable_stealing"		 	displayType="TOGGLE"			tags="customDisplayName"/>
+			<Var id="OmrckCLRP_Main__scan_range_herbs"		displayName="OmrckCLRP_Main__scan_range_herbs"		 	displayType="SLIDER;0;60;60"	tags="customDisplayName"/>
+			<Var id="OmrckCLRP_Main__scan_range_remains"	displayName="OmrckCLRP_Main__scan_range_remains"		displayType="SLIDER;0;60;60"	tags="customDisplayName"/>
+			<Var id="OmrckCLRP_Main__scan_range_container"	displayName="OmrckCLRP_Main__scan_range_container"		displayType="SLIDER;0;60;60"	tags="customDisplayName"/>
+			<Var id="OmrckCLRP_Main__vertical_scan_range"	displayName="OmrckCLRP_Main__vertical_scan_range"		displayType="SLIDER;0;30;30"	tags="customDisplayName"/>
+			<Var id="OmrckCLRP_Main__vertical_scan_range_remains"	displayName="OmrckCLRP_Main__vertical_scan_range_remains"	displayType="SLIDER;0;30;30"	tags="customDisplayName"/>
+			<Var id="OmrckCLRP_Main__max_results"			displayName="OmrckCLRP_Main__max_results"				displayType="SLIDER;0;50;50"	tags="customDisplayName"/>
+			<Var id="OmrckCLRP_Main__mix_container_types"	displayName="OmrckCLRP_Main__mix_container_types"		displayType="TOGGLE"			tags="customDisplayName"/>
+			<Var id="OmrckCLRP_Main__path_check"			displayName="OmrckCLRP_Main__path_check"				displayType="TOGGLE"			tags="customDisplayName"/>
+		</VisibleVars>
+	</Group>
+	
+	<Group id="OmrckCLRP_Main_UserCustom_0"  displayName="Mods.OmrckCLRP_Main_UserCustom_0"	visibilityCondition="mrckCLRP_DBG">
+		<VisibleVars>
+			<Var id="OmrckCLRP_Main__initialized"			displayName="OmrckCLRP_Main__initialized"			 	displayType="TOGGLE"			tags="customDisplayName;mop_ignoreCustomPreset"	visibilityCondition="mrckCLRP_DBG"/>
+			<Var id="OmrckCLRP_Main__enable_stealing"		displayName="OmrckCLRP_Main__enable_stealing"		 	displayType="TOGGLE"			tags="customDisplayName"/>
+			<Var id="OmrckCLRP_Main__scan_range_herbs"		displayName="OmrckCLRP_Main__scan_range_herbs"		 	displayType="SLIDER;0;60;60"	tags="customDisplayName"/>
+			<Var id="OmrckCLRP_Main__scan_range_remains"	displayName="OmrckCLRP_Main__scan_range_remains"		displayType="SLIDER;0;60;60"	tags="customDisplayName"/>
+			<Var id="OmrckCLRP_Main__scan_range_container"	displayName="OmrckCLRP_Main__scan_range_container"		displayType="SLIDER;0;60;60"	tags="customDisplayName"/>
+			<Var id="OmrckCLRP_Main__vertical_scan_range"	displayName="OmrckCLRP_Main__vertical_scan_range"		displayType="SLIDER;0;30;30"	tags="customDisplayName"/>
+			<Var id="OmrckCLRP_Main__vertical_scan_range_remains"	displayName="OmrckCLRP_Main__vertical_scan_range_remains"	displayType="SLIDER;0;30;30"	tags="customDisplayName"/>
+			<Var id="OmrckCLRP_Main__max_results"			displayName="OmrckCLRP_Main__max_results"				displayType="SLIDER;0;50;50"	tags="customDisplayName"/>
+			<Var id="OmrckCLRP_Main__mix_container_types"	displayName="OmrckCLRP_Main__mix_container_types"		displayType="TOGGLE"			tags="customDisplayName"/>
+			<Var id="OmrckCLRP_Main__path_check"			displayName="OmrckCLRP_Main__path_check"				displayType="TOGGLE"			tags="customDisplayName"/>
+		</VisibleVars>
+	</Group>
+</UserConfig>

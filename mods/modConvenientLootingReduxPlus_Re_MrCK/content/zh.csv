@@ -1,0 +1,46 @@
+;meta[language=zh]
+; id      |key(hex)|key(str)| text
+2113522000||panel_Mods|模组
+2113522001||panel_TmrckCLRP|合并拾取 Redux Plus
+2113522002||panel_OmrckCLRP_Main|合并拾取 Redux Plus
+2113522003||OmrckCLRP_Main__initialized|已初始化
+2113522004||OmrckCLRP_Main__enable_stealing|扫描可偷窃容器
+2113522005||OmrckCLRP_Main__enable_stealing__OptionDesc|未开启时，不扫描附近容器中会触发守卫反应的物品。<br><br>若启用 Item Quantity Management 的“自由偷窃”，此设置会被忽略并扫描全部物品。
+2113522006||OmrckCLRP_Main__scan_range_herbs|草药扫描范围（米）
+2113522007||OmrckCLRP_Main__scan_range_herbs__OptionDesc|打开草药拾取弹窗时，以玩家为中心扫描该范围内的草药。
+2113522008||OmrckCLRP_Main__scan_range_remains|尸体扫描范围（米）
+2113522009||OmrckCLRP_Main__scan_range_remains__OptionDesc|打开尸体或掉落物拾取弹窗时，以玩家为中心扫描该范围内的尸体。
+2113522010||OmrckCLRP_Main__scan_range_container|容器扫描范围（米）
+2113522011||OmrckCLRP_Main__scan_range_container__OptionDesc|打开容器拾取弹窗时，以玩家为中心扫描该范围内的容器。<br><br>若开启“混合容器类型”，草药和尸体也按容器处理。
+2113522012||OmrckCLRP_Main__vertical_scan_range|其它对象垂直扫描范围（米）
+2113522013||OmrckCLRP_Main__vertical_scan_range__OptionDesc|草药、箱子等非尸体目标的垂直方向扫描范围。
+2113522014||OmrckCLRP_Main__max_results|最大扫描结果数
+2113522015||OmrckCLRP_Main__max_results__OptionDesc|最多扫描的容器数量。
+2113522016||OmrckCLRP_Main__mix_container_types|混合容器类型
+2113522017||OmrckCLRP_Main__mix_container_types__OptionDesc|草药和尸体也当作容器一起扫描。
+2113522018||OmrckCLRP_Main__path_check|路径检测
+2113522019||OmrckCLRP_Main__path_check__OptionDesc|开启后会检测玩家与候选容器之间是否有墙体、大型物体等遮挡；被挡住的容器不会被扫描。可防止隔墙、地下或锁门房间取物，但足够大的物体也可能造成误判。尸体合并始终忽略此检测。
+2113522020||preset_Mods_OmrckCLRP_Main|预设
+2113522021||preset_value_TmrckCLRP_redux|Redux
+2113522022||TmrckCLRP_redux__PresetDesc|沿用 Convenient Looting Redux 默认设置，扫描范围较集中。
+2113522023||preset_value_TmrckCLRP_original|原版
+2113522024||TmrckCLRP_original__PresetDesc|沿用 Convenient Looting 默认设置，扫描范围稍大。
+2113522025||preset_value_TmrckCLRP_vanilla|原版游戏
+2113522026||TmrckCLRP_vanilla__PresetDesc|与原版一致；最大扫描结果数为 0，仅打开直接交互的容器。
+2113522027||preset_value_TmrckCLRP_cheat|作弊
+2113522028||TmrckCLRP_cheat__PresetDesc|大范围扫描大量容器。
+2113522029||TmrckCLRP_MOP_NoChanges|没有更改。
+2113522030||preset_value_TmrckCLRP_MOP_UserCustom_0|用户自定义
+2113522031||preset_value_TmrckCLRP_MOP_UserCustom_1|用户自定义 1
+2113522032||preset_value_TmrckCLRP_MOP_UserCustom_2|用户自定义 2
+2113522033||preset_value_TmrckCLRP_MOP_UserCustom_3|用户自定义 3
+2113522034||preset_value_TmrckCLRP_MOP_UserCustom_4|用户自定义 4
+2113522035||preset_value_TmrckCLRP_MOP_UserCustom_5|用户自定义 5
+2113522036||preset_value_TmrckCLRP_MOP_UserCustom_6|用户自定义 6
+2113522037||preset_value_TmrckCLRP_MOP_UserCustom_7|用户自定义 7
+2113522038||preset_value_TmrckCLRP_MOP_UserCustom_8|用户自定义 8
+2113522039||preset_value_TmrckCLRP_MOP_UserCustom_9|用户自定义 9
+2113522040||TmrckCLRP_MOP_RegisterCustomPreset|<font color='#0058bc'>注册当前设置</font>
+2113522041||TmrckCLRP_MOP_ConfrimCustomPreset|<font color='#0058bc'>确定要修改此预设内容吗？</font>
+2113522042||OmrckCLRP_Main__vertical_scan_range_remains|尸体垂直扫描范围（米）
+2113522043||OmrckCLRP_Main__vertical_scan_range_remains__OptionDesc|尸体与打开目标之间的垂直高度差上限；超过该高度的其它尸体不会被合并。

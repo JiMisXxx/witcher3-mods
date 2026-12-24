@@ -1,0 +1,44 @@
+;meta[language=en]
+; id      |key(hex)|key(str)| text
+2113522000||panel_Mods|Mods
+2113522001||panel_TmrckCLRP|Convenient Looting Redux Plus
+2113522002||panel_OmrckCLRP_Main|Convenient Looting Redux Plus
+2113522003||OmrckCLRP_Main__initialized|Initialized
+2113522004||OmrckCLRP_Main__enable_stealing|Stolen Item Scan
+2113522005||OmrckCLRP_Main__enable_stealing__OptionDesc|Unless this option is enabled, stolen items in nearby containers (items that will cause guards to react when taken) are not scanned.<br><br>If "Steal Freely" is enabled in the options of the mod "Item Quantity Management", this setting is ignored and all stolen items are scanned.
+2113522006||OmrckCLRP_Main__scan_range_herbs|Scan Range (Herbs)
+2113522007||OmrckCLRP_Main__scan_range_herbs__OptionDesc|When opening the herb loot popup, herbs within this range centered on the player are scanned.
+2113522008||OmrckCLRP_Main__scan_range_remains|Scan Range (Dropped items)
+2113522009||OmrckCLRP_Main__scan_range_remains__OptionDesc|When opening the dropped item loot popup, dropped items within this range centered on the player are scanned.
+2113522010||OmrckCLRP_Main__scan_range_container|Scan Range (Container)
+2113522011||OmrckCLRP_Main__scan_range_container__OptionDesc|When opening the container loot popup, containers within this range centered on the player are scanned.<br><br>If "{{loc;key=OmrckCLRP_Main__mix_container_types}}" is turned on, herbs and dropped items are also treated as containers.
+2113522012||OmrckCLRP_Main__vertical_scan_range|Vertical Scan Range
+2113522013||OmrckCLRP_Main__vertical_scan_range__OptionDesc|Scan range used in the vertical direction.
+2113522014||OmrckCLRP_Main__max_results|Maximal Scan Results
+2113522015||OmrckCLRP_Main__max_results__OptionDesc|Maximum number of containers to be scanned.
+2113522016||OmrckCLRP_Main__mix_container_types|Mix Different Container Types
+2113522017||OmrckCLRP_Main__mix_container_types__OptionDesc|Herbs and dropped items are also treated as containers.
+2113522018||OmrckCLRP_Main__path_check|Path Check
+2113522019||OmrckCLRP_Main__path_check__OptionDesc|When enabled, the path between the player and a prospective container will be checked, if there are any obstacles in the way, like a wall, or large objects, the container will not be scanned. This prevents the player from getting access to otherwise inaccessible loot behind walls, underground or in locked rooms. On the other hand, any object sufficiently large to get in the way of the raycast, can result in a false positive.
+2113522020||preset_Mods_OmrckCLRP_Main|Presets
+2113522021||preset_value_TmrckCLRP_redux|Redux
+2113522022||TmrckCLRP_redux__PresetDesc|Following the default settings of "Convenient Looting Redux - 1.32," with a focused scan range.
+2113522023||preset_value_TmrckCLRP_original|Original
+2113522024||TmrckCLRP_original__PresetDesc|Following the default settings of "Convenient Looting," with a slightly broader scan range.
+2113522025||preset_value_TmrckCLRP_vanilla|Vanilla
+2113522026||TmrckCLRP_vanilla__PresetDesc|Same as vanilla. "{{loc;key=OmrckCLRP_Main__max_results}}" is limited to 0, and only the directly interacted container is opened.
+2113522027||preset_value_TmrckCLRP_cheat|Cheat
+2113522028||TmrckCLRP_cheat__PresetDesc|Scans a large number of containers over a wide area.
+2113522029||TmrckCLRP_MOP_NoChanges|There are no changes.
+2113522030||preset_value_TmrckCLRP_MOP_UserCustom_0|USER CUSTOM
+2113522031||preset_value_TmrckCLRP_MOP_UserCustom_1|USER CUSTOM 1
+2113522032||preset_value_TmrckCLRP_MOP_UserCustom_2|USER CUSTOM 2
+2113522033||preset_value_TmrckCLRP_MOP_UserCustom_3|USER CUSTOM 3
+2113522034||preset_value_TmrckCLRP_MOP_UserCustom_4|USER CUSTOM 4
+2113522035||preset_value_TmrckCLRP_MOP_UserCustom_5|USER CUSTOM 5
+2113522036||preset_value_TmrckCLRP_MOP_UserCustom_6|USER CUSTOM 6
+2113522037||preset_value_TmrckCLRP_MOP_UserCustom_7|USER CUSTOM 7
+2113522038||preset_value_TmrckCLRP_MOP_UserCustom_8|USER CUSTOM 8
+2113522039||preset_value_TmrckCLRP_MOP_UserCustom_9|USER CUSTOM 9
+2113522040||TmrckCLRP_MOP_RegisterCustomPreset|<font color='#0058bc'>Register current settings</font>
+2113522041||TmrckCLRP_MOP_ConfrimCustomPreset|<font color='#0058bc'>Are you sure you want to change the contents of the preset?</font>

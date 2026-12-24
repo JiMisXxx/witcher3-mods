@@ -1,0 +1,44 @@
+;meta[language=jp]
+; id      |key(hex)|key(str)| text
+2113522000||panel_Mods|Mods
+2113522001||panel_TmrckCLRP|Convenient Looting Redux Plus
+2113522002||panel_OmrckCLRP_Main|Convenient Looting Redux Plus
+2113522003||OmrckCLRP_Main__initialized|初期化
+2113522004||OmrckCLRP_Main__enable_stealing|盗品アイテムのスキャン
+2113522005||OmrckCLRP_Main__enable_stealing__OptionDesc|このオプションを有効化しない限り、周囲のコンテナにある盗品アイテム(取得することで衛兵と戦闘になるアイテム)はスキャンされない。<br><br>Mod「Item Quantity Management」のオプションで「盗み放題」がオンになっている場合、この設定は無視されて全ての盗品アイテムがスキャンされる。
+2113522006||OmrckCLRP_Main__scan_range_herbs|スキャン範囲(薬草)
+2113522007||OmrckCLRP_Main__scan_range_herbs__OptionDesc|薬草のポップアップウィンドウを開いたとき、プレイヤーを中心にこの範囲内の薬草をスキャンする。
+2113522008||OmrckCLRP_Main__scan_range_remains|スキャン範囲(ドロップアイテム)
+2113522009||OmrckCLRP_Main__scan_range_remains__OptionDesc|ドロップアイテムのポップアップウィンドウを開いたとき、プレイヤーを中心にこの範囲内のドロップアイテムをスキャンする。
+2113522010||OmrckCLRP_Main__scan_range_container|スキャン範囲(コンテナ)
+2113522011||OmrckCLRP_Main__scan_range_container__OptionDesc|コンテナのポップアップウィンドウを開いたとき、プレイヤーを中心にこの範囲内のコンテナをスキャンする。<br><br>「{{loc;key=OmrckCLRP_Main__mix_container_types}}」をオンにすると、薬草やドロップアイテムもコンテナとして扱われる。
+2113522012||OmrckCLRP_Main__vertical_scan_range|垂直スキャン範囲
+2113522013||OmrckCLRP_Main__vertical_scan_range__OptionDesc|垂直方向で使用されるスキャン範囲。
+2113522014||OmrckCLRP_Main__max_results|最大スキャン数
+2113522015||OmrckCLRP_Main__max_results__OptionDesc|スキャンされるコンテナの最大数。
+2113522016||OmrckCLRP_Main__mix_container_types|異なるタイプのコンテナを混在させる
+2113522017||OmrckCLRP_Main__mix_container_types__OptionDesc|薬草やドロップアイテムもコンテナとして扱われる。
+2113522018||OmrckCLRP_Main__path_check|到達経路の確認
+2113522019||OmrckCLRP_Main__path_check__OptionDesc|プレイヤーと対象コンテナの間の経路が確認される。壁や大きなオブジェクトなどで経路が遮られている場合、そのコンテナはスキャンされない。これにより、壁の向こうや地下、鍵のかかった部屋など、本来アクセスできない場所のアイテムにアクセスすることを防げる。一方で、レイキャストの経路を妨げるほど大きなオブジェクトがある場合、誤検知が発生することがある。
+2113522020||preset_Mods_OmrckCLRP_Main|プリセット
+2113522021||preset_value_TmrckCLRP_redux|リダックス
+2113522022||TmrckCLRP_redux__PresetDesc|「Convenient Looting Redux - 1.32」のデフォルト設定に準拠。スキャン範囲が狭い。
+2113522023||preset_value_TmrckCLRP_original|オリジナル
+2113522024||TmrckCLRP_original__PresetDesc|「Convenient Looting」のデフォルト設定に準拠。スキャン範囲が少し広い。
+2113522025||preset_value_TmrckCLRP_vanilla|バニラ
+2113522026||TmrckCLRP_vanilla__PresetDesc|バニラと同じ挙動。「{{loc;key=OmrckCLRP_Main__max_results}}」が0に制限され、直接インタラクトしたコンテナのみが開かれる。
+2113522027||preset_value_TmrckCLRP_cheat|チート
+2113522028||TmrckCLRP_cheat__PresetDesc|広範囲のコンテナを大量にスキャンする。
+2113522029||TmrckCLRP_MOP_NoChanges|変更点なし
+2113522030||preset_value_TmrckCLRP_MOP_UserCustom_0|<font size='21'>ユーザーカスタム</font>
+2113522031||preset_value_TmrckCLRP_MOP_UserCustom_1|<font size='20'>ユーザーカスタム1</font>
+2113522032||preset_value_TmrckCLRP_MOP_UserCustom_2|<font size='20'>ユーザーカスタム2</font>
+2113522033||preset_value_TmrckCLRP_MOP_UserCustom_3|<font size='20'>ユーザーカスタム3</font>
+2113522034||preset_value_TmrckCLRP_MOP_UserCustom_4|<font size='20'>ユーザーカスタム4</font>
+2113522035||preset_value_TmrckCLRP_MOP_UserCustom_5|<font size='20'>ユーザーカスタム5</font>
+2113522036||preset_value_TmrckCLRP_MOP_UserCustom_6|<font size='20'>ユーザーカスタム6</font>
+2113522037||preset_value_TmrckCLRP_MOP_UserCustom_7|<font size='20'>ユーザーカスタム7</font>
+2113522038||preset_value_TmrckCLRP_MOP_UserCustom_8|<font size='20'>ユーザーカスタム8</font>
+2113522039||preset_value_TmrckCLRP_MOP_UserCustom_9|<font size='20'>ユーザーカスタム9</font>
+2113522040||TmrckCLRP_MOP_RegisterCustomPreset|<font color='#0058bc'>現在の設定を登録</font>
+2113522041||TmrckCLRP_MOP_ConfrimCustomPreset|<font color='#0058bc'>プリセットの内容を変更してよろしいですか？</font>
