@@ -1,0 +1,95 @@
+;meta[language=en]
+; id      |key(hex)|key(str)| text
+; 炼金与工艺UI优化（modzzz_alchemycraftingui）语言文件，由 build_l10n.py 生成
+; 面板/选项/悬停说明全部通过词条键查找；分类名取自游戏文本库的官方译名
+
+2168402000||panel_Mods|Mods
+2168402001||panel_ACUI_Name|Alchemy & Crafting Sort Order
+2168402002||panel_ACUI_Page_Main|Main Settings
+2168402003||panel_ACUI_Page_AlcTab|Alchemy: Tab Order
+2168402004||panel_ACUI_Page_AlcRecipe|Alchemy: Recipe Order
+2168402005||panel_ACUI_Page_CraftTab|Crafting: Tab Order
+2168402006||panel_ACUI_Page_CraftRecipe|Crafting: Recipe Order
+2168402007||option_ACUI_MasterEnabled|Mod Enabled
+2168402008||option_ACUI_AlcMutagenTab|Separate Mutagen Tab
+2168402009||option_ACUI_AlcTabSort|Custom Tab Order
+2168402010||option_ACUI_Alc_QuestQuality|Quest Items by Quality
+2168402011||option_ACUI_Alc_SubstanceColor|Mutagens Grouped by Color
+2168402012||option_ACUI_Alc_OilTier|Oils Grouped by Tier
+2168402013||option_ACUI_Alc_BombTier|Bombs Grouped by Tier
+2168402014||option_ACUI_Alc_PotionTier|Potions Grouped by Tier
+2168402015||option_ACUI_Craft_JunkTab|Hide Junk Tab
+2168402016||option_ACUI_Craft_UpgradeSplit|Split Upgrades Tab
+2168402017||option_ACUI_CraftTabSort|Custom Tab Order
+2168402018||option_ACUI_Craft_RuneSort|Runestones Grouped by Tier
+2168402019||option_ACUI_Craft_SignSort|Glyphs Grouped by Tier
+2168402020||option_ACUI_Craft_ToolSort|Tools Grouped by Tier
+2168402021||option_ACUI_Craft_CompSort|Crafting Components by Quality
+2168402022||option_ACUI_Craft_ArmorSort|Armor by Quality and Level
+2168402023||option_ACUI_Craft_WeaponSort|Weapons by Quality and Level
+2168402024||option_ACUI_W_Alc_Quest|Quest Items
+2168402025||option_ACUI_W_Alc_Oil|Oils
+2168402026||option_ACUI_W_Alc_Bomb|Bombs
+2168402027||option_ACUI_W_Alc_Mutagen|Mutagens
+2168402028||option_ACUI_W_Alc_Substance|Alchemy Substances
+2168402029||option_ACUI_W_Alc_Decoction|Decoctions
+2168402030||option_ACUI_W_Alc_Alcohol|Alcohol
+2168402031||option_ACUI_W_Alc_Potion|Potions
+2168402032||option_ACUI_W_Craft_Crossbow|Crossbow
+2168402033||option_ACUI_W_Craft_Bolt|Bolts
+2168402034||option_ACUI_W_Craft_Upgrade|Upgrades
+2168402035||option_ACUI_W_Craft_RuneStone|Runestones
+2168402036||option_ACUI_W_Craft_Sign|Glyphs
+2168402037||option_ACUI_W_Craft_Tool|Tools
+2168402038||option_ACUI_W_Craft_Component|Crafting Components
+2168402039||option_ACUI_W_Craft_Junk|Junk
+2168402040||option_ACUI_W_Craft_Gloves|Gloves
+2168402041||option_ACUI_W_Craft_Armor|Armor
+2168402042||option_ACUI_W_Craft_Trousers|Trousers
+2168402043||option_ACUI_W_Craft_Boots|Boots
+2168402044||option_ACUI_W_Craft_SteelSword|Steel Sword
+2168402045||option_ACUI_W_Craft_SilverSword|Silver Sword
+2168402046||acui_hint_master|Main switch for the whole mod. When off, all settings below are ignored and the menus look exactly as in the vanilla game.
+2168402047||acui_hint_intro_main|This mod only changes the order of tabs and recipes in the Alchemy and Crafting menus. Hover a setting to see what it does.
+2168402048||acui_hint_intro_alctab|Changes which tabs the alchemy menu shows and the order they are in. The number settings below only take effect while custom tab order is on.
+2168402049||acui_hint_intro_alcrecipe|Changes the order of recipes inside each tab of the alchemy menu.
+2168402050||acui_hint_intro_crafttab|Changes which tabs the crafting menu shows and the order they are in. The number settings below only take effect while custom tab order is on.
+2168402051||acui_hint_intro_craftrecipe|Changes the order of recipes inside each tab of the crafting menu.
+2168402052||acui_hint_alc_mutagen_tab|Gives mutagens their own tab instead of listing them together with other alchemy items.
+2168402053||acui_hint_alc_tab_sort|When on, you can arrange the tabs of the alchemy menu yourself with the number settings below. When off, the vanilla order is used.
+2168402054||acui_hint_craft_tab_sort|When on, you can arrange the tabs of the crafting menu yourself with the number settings below. When off, the vanilla order is used.
+2168402055||acui_hint_alc_quest_quality|Sorts quest item recipes by the quality of the crafted item.
+2168402056||acui_hint_alc_substance_color|Puts mutagen recipes of the same color together: red, blue and green.
+2168402057||acui_hint_craft_junk|Hides the junk tab, so junk recipes are no longer listed.
+2168402058||acui_hint_craft_split|Splits the upgrades tab into runestones, glyphs and upgrades. When off, all three are listed together under upgrades.
+2168402059||acui_hint_craft_tool|Sorts tool recipes from the lowest to the highest required level.
+2168402060||acui_hint_craft_comp|Sorts crafting component recipes by the quality of the crafted item.
+2168402061||acui_hint_alc_weight_quest|Sets where the Quest Items tab appears. Lower numbers are further to the left.
+2168402062||acui_hint_alc_weight_oil|Sets where the Oils tab appears. Lower numbers are further to the left.
+2168402063||acui_hint_alc_weight_bomb|Sets where the Bombs tab appears. Lower numbers are further to the left.
+2168402064||acui_hint_alc_weight_mutagen|Sets where the Mutagens tab appears. Lower numbers are further to the left.
+2168402065||acui_hint_alc_weight_substance|Sets where the Alchemy Substances tab appears. Lower numbers are further to the left.
+2168402066||acui_hint_alc_weight_decoction|Sets where the Decoctions tab appears. Lower numbers are further to the left.
+2168402067||acui_hint_alc_weight_alcohol|Sets where the Alcohol tab appears. Lower numbers are further to the left.
+2168402068||acui_hint_alc_weight_potion|Sets where the Potions tab appears. Lower numbers are further to the left.
+2168402069||acui_hint_craft_weight_crossbow|Sets where the Crossbow tab appears. Lower numbers are further to the left.
+2168402070||acui_hint_craft_weight_bolt|Sets where the Bolts tab appears. Lower numbers are further to the left.
+2168402071||acui_hint_craft_weight_upgrade|Sets where the Upgrades tab appears. Lower numbers are further to the left.
+2168402072||acui_hint_craft_weight_runestone|Sets where the Runestones tab appears. Lower numbers are further to the left.
+2168402073||acui_hint_craft_weight_glyph|Sets where the Glyphs tab appears. Lower numbers are further to the left.
+2168402074||acui_hint_craft_weight_tool|Sets where the Tools tab appears. Lower numbers are further to the left.
+2168402075||acui_hint_craft_weight_component|Sets where the Crafting Components tab appears. Lower numbers are further to the left.
+2168402076||acui_hint_craft_weight_junk|Sets where the Junk tab appears. Lower numbers are further to the left.
+2168402077||acui_hint_craft_weight_gloves|Sets where the Gloves tab appears. Lower numbers are further to the left.
+2168402078||acui_hint_craft_weight_armor|Sets where the Armor tab appears. Lower numbers are further to the left.
+2168402079||acui_hint_craft_weight_trousers|Sets where the Trousers tab appears. Lower numbers are further to the left.
+2168402080||acui_hint_craft_weight_boots|Sets where the Boots tab appears. Lower numbers are further to the left.
+2168402081||acui_hint_craft_weight_steel|Sets where the Steel Sword tab appears. Lower numbers are further to the left.
+2168402082||acui_hint_craft_weight_silver|Sets where the Silver Sword tab appears. Lower numbers are further to the left.
+2168402083||acui_hint_alc_tier_oil|Groups Oils recipes by upgrade level: base, enhanced, superior.
+2168402084||acui_hint_alc_tier_bomb|Groups Bombs recipes by upgrade level: base, enhanced, superior.
+2168402085||acui_hint_alc_tier_potion|Groups Potions recipes by upgrade level: base, enhanced, superior.
+2168402086||acui_hint_craft_rune_runestone|Groups Runestones recipes by upgrade level: lesser, normal, greater.
+2168402087||acui_hint_craft_rune_glyph|Groups Glyphs recipes by upgrade level: lesser, normal, greater.
+2168402088||acui_hint_craft_sort_qlevel_armor_recipe|Sorts Armor recipes by quality, then by required level.
+2168402089||acui_hint_craft_sort_qlevel_weapons|Sorts Weapons recipes by quality, then by required level.

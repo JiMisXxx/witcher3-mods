@@ -1,0 +1,400 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<UserConfig>
+	<Group id="ACUI_Main" displayName="Mods.ACUI_Name.ACUI_Page_Main">
+		<VisibleVars>
+			<Var id="ACUI_MasterEnabled" displayName="ACUI_MasterEnabled" displayType="TOGGLE" value="false"/>
+		</VisibleVars>
+	</Group>
+
+	<Group id="ACUI_AlcTab" displayName="Mods.ACUI_Name.ACUI_Page_AlcTab">
+		<VisibleVars>
+			<Var id="ACUI_AlcMutagenTab" displayName="ACUI_AlcMutagenTab" displayType="TOGGLE" value="false"/>
+			<Var id="Separator" displayName="" displayType="SUBTLE_SEPARATOR"/>
+			<Var id="ACUI_AlcTabSort" displayName="ACUI_AlcTabSort" displayType="TOGGLE" value="false"/>
+			<Var id="ACUI_W_Alc_Quest" displayName="ACUI_W_Alc_Quest" displayType="OPTIONS" value="1">
+				<OptionsArray>
+					<Option id="0" displayName="1"><Entry varId="ACUI_W_Alc_Quest" value="1"/></Option>
+					<Option id="1" displayName="2"><Entry varId="ACUI_W_Alc_Quest" value="2"/></Option>
+					<Option id="2" displayName="3"><Entry varId="ACUI_W_Alc_Quest" value="3"/></Option>
+					<Option id="3" displayName="4"><Entry varId="ACUI_W_Alc_Quest" value="4"/></Option>
+					<Option id="4" displayName="5"><Entry varId="ACUI_W_Alc_Quest" value="5"/></Option>
+					<Option id="5" displayName="6"><Entry varId="ACUI_W_Alc_Quest" value="6"/></Option>
+					<Option id="6" displayName="7"><Entry varId="ACUI_W_Alc_Quest" value="7"/></Option>
+					<Option id="7" displayName="8"><Entry varId="ACUI_W_Alc_Quest" value="8"/></Option>
+				</OptionsArray>
+			</Var>
+			<Var id="ACUI_W_Alc_Oil" displayName="ACUI_W_Alc_Oil" displayType="OPTIONS" value="2">
+				<OptionsArray>
+					<Option id="0" displayName="1"><Entry varId="ACUI_W_Alc_Oil" value="1"/></Option>
+					<Option id="1" displayName="2"><Entry varId="ACUI_W_Alc_Oil" value="2"/></Option>
+					<Option id="2" displayName="3"><Entry varId="ACUI_W_Alc_Oil" value="3"/></Option>
+					<Option id="3" displayName="4"><Entry varId="ACUI_W_Alc_Oil" value="4"/></Option>
+					<Option id="4" displayName="5"><Entry varId="ACUI_W_Alc_Oil" value="5"/></Option>
+					<Option id="5" displayName="6"><Entry varId="ACUI_W_Alc_Oil" value="6"/></Option>
+					<Option id="6" displayName="7"><Entry varId="ACUI_W_Alc_Oil" value="7"/></Option>
+					<Option id="7" displayName="8"><Entry varId="ACUI_W_Alc_Oil" value="8"/></Option>
+				</OptionsArray>
+			</Var>
+			<Var id="ACUI_W_Alc_Bomb" displayName="ACUI_W_Alc_Bomb" displayType="OPTIONS" value="3">
+				<OptionsArray>
+					<Option id="0" displayName="1"><Entry varId="ACUI_W_Alc_Bomb" value="1"/></Option>
+					<Option id="1" displayName="2"><Entry varId="ACUI_W_Alc_Bomb" value="2"/></Option>
+					<Option id="2" displayName="3"><Entry varId="ACUI_W_Alc_Bomb" value="3"/></Option>
+					<Option id="3" displayName="4"><Entry varId="ACUI_W_Alc_Bomb" value="4"/></Option>
+					<Option id="4" displayName="5"><Entry varId="ACUI_W_Alc_Bomb" value="5"/></Option>
+					<Option id="5" displayName="6"><Entry varId="ACUI_W_Alc_Bomb" value="6"/></Option>
+					<Option id="6" displayName="7"><Entry varId="ACUI_W_Alc_Bomb" value="7"/></Option>
+					<Option id="7" displayName="8"><Entry varId="ACUI_W_Alc_Bomb" value="8"/></Option>
+				</OptionsArray>
+			</Var>
+			<Var id="ACUI_W_Alc_Mutagen" displayName="ACUI_W_Alc_Mutagen" displayType="OPTIONS" value="4">
+				<OptionsArray>
+					<Option id="0" displayName="1"><Entry varId="ACUI_W_Alc_Mutagen" value="1"/></Option>
+					<Option id="1" displayName="2"><Entry varId="ACUI_W_Alc_Mutagen" value="2"/></Option>
+					<Option id="2" displayName="3"><Entry varId="ACUI_W_Alc_Mutagen" value="3"/></Option>
+					<Option id="3" displayName="4"><Entry varId="ACUI_W_Alc_Mutagen" value="4"/></Option>
+					<Option id="4" displayName="5"><Entry varId="ACUI_W_Alc_Mutagen" value="5"/></Option>
+					<Option id="5" displayName="6"><Entry varId="ACUI_W_Alc_Mutagen" value="6"/></Option>
+					<Option id="6" displayName="7"><Entry varId="ACUI_W_Alc_Mutagen" value="7"/></Option>
+					<Option id="7" displayName="8"><Entry varId="ACUI_W_Alc_Mutagen" value="8"/></Option>
+				</OptionsArray>
+			</Var>
+			<Var id="ACUI_W_Alc_Substance" displayName="ACUI_W_Alc_Substance" displayType="OPTIONS" value="5">
+				<OptionsArray>
+					<Option id="0" displayName="1"><Entry varId="ACUI_W_Alc_Substance" value="1"/></Option>
+					<Option id="1" displayName="2"><Entry varId="ACUI_W_Alc_Substance" value="2"/></Option>
+					<Option id="2" displayName="3"><Entry varId="ACUI_W_Alc_Substance" value="3"/></Option>
+					<Option id="3" displayName="4"><Entry varId="ACUI_W_Alc_Substance" value="4"/></Option>
+					<Option id="4" displayName="5"><Entry varId="ACUI_W_Alc_Substance" value="5"/></Option>
+					<Option id="5" displayName="6"><Entry varId="ACUI_W_Alc_Substance" value="6"/></Option>
+					<Option id="6" displayName="7"><Entry varId="ACUI_W_Alc_Substance" value="7"/></Option>
+					<Option id="7" displayName="8"><Entry varId="ACUI_W_Alc_Substance" value="8"/></Option>
+				</OptionsArray>
+			</Var>
+			<Var id="ACUI_W_Alc_Decoction" displayName="ACUI_W_Alc_Decoction" displayType="OPTIONS" value="6">
+				<OptionsArray>
+					<Option id="0" displayName="1"><Entry varId="ACUI_W_Alc_Decoction" value="1"/></Option>
+					<Option id="1" displayName="2"><Entry varId="ACUI_W_Alc_Decoction" value="2"/></Option>
+					<Option id="2" displayName="3"><Entry varId="ACUI_W_Alc_Decoction" value="3"/></Option>
+					<Option id="3" displayName="4"><Entry varId="ACUI_W_Alc_Decoction" value="4"/></Option>
+					<Option id="4" displayName="5"><Entry varId="ACUI_W_Alc_Decoction" value="5"/></Option>
+					<Option id="5" displayName="6"><Entry varId="ACUI_W_Alc_Decoction" value="6"/></Option>
+					<Option id="6" displayName="7"><Entry varId="ACUI_W_Alc_Decoction" value="7"/></Option>
+					<Option id="7" displayName="8"><Entry varId="ACUI_W_Alc_Decoction" value="8"/></Option>
+				</OptionsArray>
+			</Var>
+			<Var id="ACUI_W_Alc_Alcohol" displayName="ACUI_W_Alc_Alcohol" displayType="OPTIONS" value="7">
+				<OptionsArray>
+					<Option id="0" displayName="1"><Entry varId="ACUI_W_Alc_Alcohol" value="1"/></Option>
+					<Option id="1" displayName="2"><Entry varId="ACUI_W_Alc_Alcohol" value="2"/></Option>
+					<Option id="2" displayName="3"><Entry varId="ACUI_W_Alc_Alcohol" value="3"/></Option>
+					<Option id="3" displayName="4"><Entry varId="ACUI_W_Alc_Alcohol" value="4"/></Option>
+					<Option id="4" displayName="5"><Entry varId="ACUI_W_Alc_Alcohol" value="5"/></Option>
+					<Option id="5" displayName="6"><Entry varId="ACUI_W_Alc_Alcohol" value="6"/></Option>
+					<Option id="6" displayName="7"><Entry varId="ACUI_W_Alc_Alcohol" value="7"/></Option>
+					<Option id="7" displayName="8"><Entry varId="ACUI_W_Alc_Alcohol" value="8"/></Option>
+				</OptionsArray>
+			</Var>
+			<Var id="ACUI_W_Alc_Potion" displayName="ACUI_W_Alc_Potion" displayType="OPTIONS" value="8">
+				<OptionsArray>
+					<Option id="0" displayName="1"><Entry varId="ACUI_W_Alc_Potion" value="1"/></Option>
+					<Option id="1" displayName="2"><Entry varId="ACUI_W_Alc_Potion" value="2"/></Option>
+					<Option id="2" displayName="3"><Entry varId="ACUI_W_Alc_Potion" value="3"/></Option>
+					<Option id="3" displayName="4"><Entry varId="ACUI_W_Alc_Potion" value="4"/></Option>
+					<Option id="4" displayName="5"><Entry varId="ACUI_W_Alc_Potion" value="5"/></Option>
+					<Option id="5" displayName="6"><Entry varId="ACUI_W_Alc_Potion" value="6"/></Option>
+					<Option id="6" displayName="7"><Entry varId="ACUI_W_Alc_Potion" value="7"/></Option>
+					<Option id="7" displayName="8"><Entry varId="ACUI_W_Alc_Potion" value="8"/></Option>
+				</OptionsArray>
+			</Var>
+		</VisibleVars>
+	</Group>
+
+	<Group id="ACUI_AlcRecipe" displayName="Mods.ACUI_Name.ACUI_Page_AlcRecipe">
+		<VisibleVars>
+			<Var id="ACUI_Alc_QuestQuality" displayName="ACUI_Alc_QuestQuality" displayType="TOGGLE" value="false"/>
+			<Var id="ACUI_Alc_SubstanceColor" displayName="ACUI_Alc_SubstanceColor" displayType="TOGGLE" value="false"/>
+			<Var id="ACUI_Alc_OilTier" displayName="ACUI_Alc_OilTier" displayType="TOGGLE" value="false"/>
+			<Var id="ACUI_Alc_BombTier" displayName="ACUI_Alc_BombTier" displayType="TOGGLE" value="false"/>
+			<Var id="ACUI_Alc_PotionTier" displayName="ACUI_Alc_PotionTier" displayType="TOGGLE" value="false"/>
+		</VisibleVars>
+	</Group>
+
+	<Group id="ACUI_CraftTab" displayName="Mods.ACUI_Name.ACUI_Page_CraftTab">
+		<VisibleVars>
+			<Var id="ACUI_Craft_JunkTab" displayName="ACUI_Craft_JunkTab" displayType="TOGGLE" value="false"/>
+			<Var id="ACUI_Craft_UpgradeSplit" displayName="ACUI_Craft_UpgradeSplit" displayType="TOGGLE" value="false"/>
+			<Var id="Separator" displayName="" displayType="SUBTLE_SEPARATOR"/>
+			<Var id="ACUI_CraftTabSort" displayName="ACUI_CraftTabSort" displayType="TOGGLE" value="false"/>
+			<Var id="ACUI_W_Craft_Crossbow" displayName="ACUI_W_Craft_Crossbow" displayType="OPTIONS" value="5">
+				<OptionsArray>
+					<Option id="0" displayName="1"><Entry varId="ACUI_W_Craft_Crossbow" value="1"/></Option>
+					<Option id="1" displayName="2"><Entry varId="ACUI_W_Craft_Crossbow" value="2"/></Option>
+					<Option id="2" displayName="3"><Entry varId="ACUI_W_Craft_Crossbow" value="3"/></Option>
+					<Option id="3" displayName="4"><Entry varId="ACUI_W_Craft_Crossbow" value="4"/></Option>
+					<Option id="4" displayName="5"><Entry varId="ACUI_W_Craft_Crossbow" value="5"/></Option>
+					<Option id="5" displayName="6"><Entry varId="ACUI_W_Craft_Crossbow" value="6"/></Option>
+					<Option id="6" displayName="7"><Entry varId="ACUI_W_Craft_Crossbow" value="7"/></Option>
+					<Option id="7" displayName="8"><Entry varId="ACUI_W_Craft_Crossbow" value="8"/></Option>
+					<Option id="8" displayName="9"><Entry varId="ACUI_W_Craft_Crossbow" value="9"/></Option>
+					<Option id="9" displayName="10"><Entry varId="ACUI_W_Craft_Crossbow" value="10"/></Option>
+					<Option id="10" displayName="11"><Entry varId="ACUI_W_Craft_Crossbow" value="11"/></Option>
+					<Option id="11" displayName="12"><Entry varId="ACUI_W_Craft_Crossbow" value="12"/></Option>
+					<Option id="12" displayName="13"><Entry varId="ACUI_W_Craft_Crossbow" value="13"/></Option>
+					<Option id="13" displayName="14"><Entry varId="ACUI_W_Craft_Crossbow" value="14"/></Option>
+				</OptionsArray>
+			</Var>
+			<Var id="ACUI_W_Craft_Bolt" displayName="ACUI_W_Craft_Bolt" displayType="OPTIONS" value="6">
+				<OptionsArray>
+					<Option id="0" displayName="1"><Entry varId="ACUI_W_Craft_Bolt" value="1"/></Option>
+					<Option id="1" displayName="2"><Entry varId="ACUI_W_Craft_Bolt" value="2"/></Option>
+					<Option id="2" displayName="3"><Entry varId="ACUI_W_Craft_Bolt" value="3"/></Option>
+					<Option id="3" displayName="4"><Entry varId="ACUI_W_Craft_Bolt" value="4"/></Option>
+					<Option id="4" displayName="5"><Entry varId="ACUI_W_Craft_Bolt" value="5"/></Option>
+					<Option id="5" displayName="6"><Entry varId="ACUI_W_Craft_Bolt" value="6"/></Option>
+					<Option id="6" displayName="7"><Entry varId="ACUI_W_Craft_Bolt" value="7"/></Option>
+					<Option id="7" displayName="8"><Entry varId="ACUI_W_Craft_Bolt" value="8"/></Option>
+					<Option id="8" displayName="9"><Entry varId="ACUI_W_Craft_Bolt" value="9"/></Option>
+					<Option id="9" displayName="10"><Entry varId="ACUI_W_Craft_Bolt" value="10"/></Option>
+					<Option id="10" displayName="11"><Entry varId="ACUI_W_Craft_Bolt" value="11"/></Option>
+					<Option id="11" displayName="12"><Entry varId="ACUI_W_Craft_Bolt" value="12"/></Option>
+					<Option id="12" displayName="13"><Entry varId="ACUI_W_Craft_Bolt" value="13"/></Option>
+					<Option id="13" displayName="14"><Entry varId="ACUI_W_Craft_Bolt" value="14"/></Option>
+				</OptionsArray>
+			</Var>
+			<Var id="ACUI_W_Craft_Upgrade" displayName="ACUI_W_Craft_Upgrade" displayType="OPTIONS" value="4">
+				<OptionsArray>
+					<Option id="0" displayName="1"><Entry varId="ACUI_W_Craft_Upgrade" value="1"/></Option>
+					<Option id="1" displayName="2"><Entry varId="ACUI_W_Craft_Upgrade" value="2"/></Option>
+					<Option id="2" displayName="3"><Entry varId="ACUI_W_Craft_Upgrade" value="3"/></Option>
+					<Option id="3" displayName="4"><Entry varId="ACUI_W_Craft_Upgrade" value="4"/></Option>
+					<Option id="4" displayName="5"><Entry varId="ACUI_W_Craft_Upgrade" value="5"/></Option>
+					<Option id="5" displayName="6"><Entry varId="ACUI_W_Craft_Upgrade" value="6"/></Option>
+					<Option id="6" displayName="7"><Entry varId="ACUI_W_Craft_Upgrade" value="7"/></Option>
+					<Option id="7" displayName="8"><Entry varId="ACUI_W_Craft_Upgrade" value="8"/></Option>
+					<Option id="8" displayName="9"><Entry varId="ACUI_W_Craft_Upgrade" value="9"/></Option>
+					<Option id="9" displayName="10"><Entry varId="ACUI_W_Craft_Upgrade" value="10"/></Option>
+					<Option id="10" displayName="11"><Entry varId="ACUI_W_Craft_Upgrade" value="11"/></Option>
+					<Option id="11" displayName="12"><Entry varId="ACUI_W_Craft_Upgrade" value="12"/></Option>
+					<Option id="12" displayName="13"><Entry varId="ACUI_W_Craft_Upgrade" value="13"/></Option>
+					<Option id="13" displayName="14"><Entry varId="ACUI_W_Craft_Upgrade" value="14"/></Option>
+				</OptionsArray>
+			</Var>
+			<Var id="ACUI_W_Craft_RuneStone" displayName="ACUI_W_Craft_RuneStone" displayType="OPTIONS" value="2">
+				<OptionsArray>
+					<Option id="0" displayName="1"><Entry varId="ACUI_W_Craft_RuneStone" value="1"/></Option>
+					<Option id="1" displayName="2"><Entry varId="ACUI_W_Craft_RuneStone" value="2"/></Option>
+					<Option id="2" displayName="3"><Entry varId="ACUI_W_Craft_RuneStone" value="3"/></Option>
+					<Option id="3" displayName="4"><Entry varId="ACUI_W_Craft_RuneStone" value="4"/></Option>
+					<Option id="4" displayName="5"><Entry varId="ACUI_W_Craft_RuneStone" value="5"/></Option>
+					<Option id="5" displayName="6"><Entry varId="ACUI_W_Craft_RuneStone" value="6"/></Option>
+					<Option id="6" displayName="7"><Entry varId="ACUI_W_Craft_RuneStone" value="7"/></Option>
+					<Option id="7" displayName="8"><Entry varId="ACUI_W_Craft_RuneStone" value="8"/></Option>
+					<Option id="8" displayName="9"><Entry varId="ACUI_W_Craft_RuneStone" value="9"/></Option>
+					<Option id="9" displayName="10"><Entry varId="ACUI_W_Craft_RuneStone" value="10"/></Option>
+					<Option id="10" displayName="11"><Entry varId="ACUI_W_Craft_RuneStone" value="11"/></Option>
+					<Option id="11" displayName="12"><Entry varId="ACUI_W_Craft_RuneStone" value="12"/></Option>
+					<Option id="12" displayName="13"><Entry varId="ACUI_W_Craft_RuneStone" value="13"/></Option>
+					<Option id="13" displayName="14"><Entry varId="ACUI_W_Craft_RuneStone" value="14"/></Option>
+				</OptionsArray>
+			</Var>
+			<Var id="ACUI_W_Craft_Sign" displayName="ACUI_W_Craft_Sign" displayType="OPTIONS" value="3">
+				<OptionsArray>
+					<Option id="0" displayName="1"><Entry varId="ACUI_W_Craft_Sign" value="1"/></Option>
+					<Option id="1" displayName="2"><Entry varId="ACUI_W_Craft_Sign" value="2"/></Option>
+					<Option id="2" displayName="3"><Entry varId="ACUI_W_Craft_Sign" value="3"/></Option>
+					<Option id="3" displayName="4"><Entry varId="ACUI_W_Craft_Sign" value="4"/></Option>
+					<Option id="4" displayName="5"><Entry varId="ACUI_W_Craft_Sign" value="5"/></Option>
+					<Option id="5" displayName="6"><Entry varId="ACUI_W_Craft_Sign" value="6"/></Option>
+					<Option id="6" displayName="7"><Entry varId="ACUI_W_Craft_Sign" value="7"/></Option>
+					<Option id="7" displayName="8"><Entry varId="ACUI_W_Craft_Sign" value="8"/></Option>
+					<Option id="8" displayName="9"><Entry varId="ACUI_W_Craft_Sign" value="9"/></Option>
+					<Option id="9" displayName="10"><Entry varId="ACUI_W_Craft_Sign" value="10"/></Option>
+					<Option id="10" displayName="11"><Entry varId="ACUI_W_Craft_Sign" value="11"/></Option>
+					<Option id="11" displayName="12"><Entry varId="ACUI_W_Craft_Sign" value="12"/></Option>
+					<Option id="12" displayName="13"><Entry varId="ACUI_W_Craft_Sign" value="13"/></Option>
+					<Option id="13" displayName="14"><Entry varId="ACUI_W_Craft_Sign" value="14"/></Option>
+				</OptionsArray>
+			</Var>
+			<Var id="ACUI_W_Craft_Tool" displayName="ACUI_W_Craft_Tool" displayType="OPTIONS" value="13">
+				<OptionsArray>
+					<Option id="0" displayName="1"><Entry varId="ACUI_W_Craft_Tool" value="1"/></Option>
+					<Option id="1" displayName="2"><Entry varId="ACUI_W_Craft_Tool" value="2"/></Option>
+					<Option id="2" displayName="3"><Entry varId="ACUI_W_Craft_Tool" value="3"/></Option>
+					<Option id="3" displayName="4"><Entry varId="ACUI_W_Craft_Tool" value="4"/></Option>
+					<Option id="4" displayName="5"><Entry varId="ACUI_W_Craft_Tool" value="5"/></Option>
+					<Option id="5" displayName="6"><Entry varId="ACUI_W_Craft_Tool" value="6"/></Option>
+					<Option id="6" displayName="7"><Entry varId="ACUI_W_Craft_Tool" value="7"/></Option>
+					<Option id="7" displayName="8"><Entry varId="ACUI_W_Craft_Tool" value="8"/></Option>
+					<Option id="8" displayName="9"><Entry varId="ACUI_W_Craft_Tool" value="9"/></Option>
+					<Option id="9" displayName="10"><Entry varId="ACUI_W_Craft_Tool" value="10"/></Option>
+					<Option id="10" displayName="11"><Entry varId="ACUI_W_Craft_Tool" value="11"/></Option>
+					<Option id="11" displayName="12"><Entry varId="ACUI_W_Craft_Tool" value="12"/></Option>
+					<Option id="12" displayName="13"><Entry varId="ACUI_W_Craft_Tool" value="13"/></Option>
+					<Option id="13" displayName="14"><Entry varId="ACUI_W_Craft_Tool" value="14"/></Option>
+				</OptionsArray>
+			</Var>
+			<Var id="ACUI_W_Craft_Component" displayName="ACUI_W_Craft_Component" displayType="OPTIONS" value="14">
+				<OptionsArray>
+					<Option id="0" displayName="1"><Entry varId="ACUI_W_Craft_Component" value="1"/></Option>
+					<Option id="1" displayName="2"><Entry varId="ACUI_W_Craft_Component" value="2"/></Option>
+					<Option id="2" displayName="3"><Entry varId="ACUI_W_Craft_Component" value="3"/></Option>
+					<Option id="3" displayName="4"><Entry varId="ACUI_W_Craft_Component" value="4"/></Option>
+					<Option id="4" displayName="5"><Entry varId="ACUI_W_Craft_Component" value="5"/></Option>
+					<Option id="5" displayName="6"><Entry varId="ACUI_W_Craft_Component" value="6"/></Option>
+					<Option id="6" displayName="7"><Entry varId="ACUI_W_Craft_Component" value="7"/></Option>
+					<Option id="7" displayName="8"><Entry varId="ACUI_W_Craft_Component" value="8"/></Option>
+					<Option id="8" displayName="9"><Entry varId="ACUI_W_Craft_Component" value="9"/></Option>
+					<Option id="9" displayName="10"><Entry varId="ACUI_W_Craft_Component" value="10"/></Option>
+					<Option id="10" displayName="11"><Entry varId="ACUI_W_Craft_Component" value="11"/></Option>
+					<Option id="11" displayName="12"><Entry varId="ACUI_W_Craft_Component" value="12"/></Option>
+					<Option id="12" displayName="13"><Entry varId="ACUI_W_Craft_Component" value="13"/></Option>
+					<Option id="13" displayName="14"><Entry varId="ACUI_W_Craft_Component" value="14"/></Option>
+				</OptionsArray>
+			</Var>
+			<Var id="ACUI_W_Craft_Junk" displayName="ACUI_W_Craft_Junk" displayType="OPTIONS" value="1">
+				<OptionsArray>
+					<Option id="0" displayName="1"><Entry varId="ACUI_W_Craft_Junk" value="1"/></Option>
+					<Option id="1" displayName="2"><Entry varId="ACUI_W_Craft_Junk" value="2"/></Option>
+					<Option id="2" displayName="3"><Entry varId="ACUI_W_Craft_Junk" value="3"/></Option>
+					<Option id="3" displayName="4"><Entry varId="ACUI_W_Craft_Junk" value="4"/></Option>
+					<Option id="4" displayName="5"><Entry varId="ACUI_W_Craft_Junk" value="5"/></Option>
+					<Option id="5" displayName="6"><Entry varId="ACUI_W_Craft_Junk" value="6"/></Option>
+					<Option id="6" displayName="7"><Entry varId="ACUI_W_Craft_Junk" value="7"/></Option>
+					<Option id="7" displayName="8"><Entry varId="ACUI_W_Craft_Junk" value="8"/></Option>
+					<Option id="8" displayName="9"><Entry varId="ACUI_W_Craft_Junk" value="9"/></Option>
+					<Option id="9" displayName="10"><Entry varId="ACUI_W_Craft_Junk" value="10"/></Option>
+					<Option id="10" displayName="11"><Entry varId="ACUI_W_Craft_Junk" value="11"/></Option>
+					<Option id="11" displayName="12"><Entry varId="ACUI_W_Craft_Junk" value="12"/></Option>
+					<Option id="12" displayName="13"><Entry varId="ACUI_W_Craft_Junk" value="13"/></Option>
+					<Option id="13" displayName="14"><Entry varId="ACUI_W_Craft_Junk" value="14"/></Option>
+				</OptionsArray>
+			</Var>
+			<Var id="ACUI_W_Craft_Gloves" displayName="ACUI_W_Craft_Gloves" displayType="OPTIONS" value="10">
+				<OptionsArray>
+					<Option id="0" displayName="1"><Entry varId="ACUI_W_Craft_Gloves" value="1"/></Option>
+					<Option id="1" displayName="2"><Entry varId="ACUI_W_Craft_Gloves" value="2"/></Option>
+					<Option id="2" displayName="3"><Entry varId="ACUI_W_Craft_Gloves" value="3"/></Option>
+					<Option id="3" displayName="4"><Entry varId="ACUI_W_Craft_Gloves" value="4"/></Option>
+					<Option id="4" displayName="5"><Entry varId="ACUI_W_Craft_Gloves" value="5"/></Option>
+					<Option id="5" displayName="6"><Entry varId="ACUI_W_Craft_Gloves" value="6"/></Option>
+					<Option id="6" displayName="7"><Entry varId="ACUI_W_Craft_Gloves" value="7"/></Option>
+					<Option id="7" displayName="8"><Entry varId="ACUI_W_Craft_Gloves" value="8"/></Option>
+					<Option id="8" displayName="9"><Entry varId="ACUI_W_Craft_Gloves" value="9"/></Option>
+					<Option id="9" displayName="10"><Entry varId="ACUI_W_Craft_Gloves" value="10"/></Option>
+					<Option id="10" displayName="11"><Entry varId="ACUI_W_Craft_Gloves" value="11"/></Option>
+					<Option id="11" displayName="12"><Entry varId="ACUI_W_Craft_Gloves" value="12"/></Option>
+					<Option id="12" displayName="13"><Entry varId="ACUI_W_Craft_Gloves" value="13"/></Option>
+					<Option id="13" displayName="14"><Entry varId="ACUI_W_Craft_Gloves" value="14"/></Option>
+				</OptionsArray>
+			</Var>
+			<Var id="ACUI_W_Craft_Armor" displayName="ACUI_W_Craft_Armor" displayType="OPTIONS" value="9">
+				<OptionsArray>
+					<Option id="0" displayName="1"><Entry varId="ACUI_W_Craft_Armor" value="1"/></Option>
+					<Option id="1" displayName="2"><Entry varId="ACUI_W_Craft_Armor" value="2"/></Option>
+					<Option id="2" displayName="3"><Entry varId="ACUI_W_Craft_Armor" value="3"/></Option>
+					<Option id="3" displayName="4"><Entry varId="ACUI_W_Craft_Armor" value="4"/></Option>
+					<Option id="4" displayName="5"><Entry varId="ACUI_W_Craft_Armor" value="5"/></Option>
+					<Option id="5" displayName="6"><Entry varId="ACUI_W_Craft_Armor" value="6"/></Option>
+					<Option id="6" displayName="7"><Entry varId="ACUI_W_Craft_Armor" value="7"/></Option>
+					<Option id="7" displayName="8"><Entry varId="ACUI_W_Craft_Armor" value="8"/></Option>
+					<Option id="8" displayName="9"><Entry varId="ACUI_W_Craft_Armor" value="9"/></Option>
+					<Option id="9" displayName="10"><Entry varId="ACUI_W_Craft_Armor" value="10"/></Option>
+					<Option id="10" displayName="11"><Entry varId="ACUI_W_Craft_Armor" value="11"/></Option>
+					<Option id="11" displayName="12"><Entry varId="ACUI_W_Craft_Armor" value="12"/></Option>
+					<Option id="12" displayName="13"><Entry varId="ACUI_W_Craft_Armor" value="13"/></Option>
+					<Option id="13" displayName="14"><Entry varId="ACUI_W_Craft_Armor" value="14"/></Option>
+				</OptionsArray>
+			</Var>
+			<Var id="ACUI_W_Craft_Trousers" displayName="ACUI_W_Craft_Trousers" displayType="OPTIONS" value="11">
+				<OptionsArray>
+					<Option id="0" displayName="1"><Entry varId="ACUI_W_Craft_Trousers" value="1"/></Option>
+					<Option id="1" displayName="2"><Entry varId="ACUI_W_Craft_Trousers" value="2"/></Option>
+					<Option id="2" displayName="3"><Entry varId="ACUI_W_Craft_Trousers" value="3"/></Option>
+					<Option id="3" displayName="4"><Entry varId="ACUI_W_Craft_Trousers" value="4"/></Option>
+					<Option id="4" displayName="5"><Entry varId="ACUI_W_Craft_Trousers" value="5"/></Option>
+					<Option id="5" displayName="6"><Entry varId="ACUI_W_Craft_Trousers" value="6"/></Option>
+					<Option id="6" displayName="7"><Entry varId="ACUI_W_Craft_Trousers" value="7"/></Option>
+					<Option id="7" displayName="8"><Entry varId="ACUI_W_Craft_Trousers" value="8"/></Option>
+					<Option id="8" displayName="9"><Entry varId="ACUI_W_Craft_Trousers" value="9"/></Option>
+					<Option id="9" displayName="10"><Entry varId="ACUI_W_Craft_Trousers" value="10"/></Option>
+					<Option id="10" displayName="11"><Entry varId="ACUI_W_Craft_Trousers" value="11"/></Option>
+					<Option id="11" displayName="12"><Entry varId="ACUI_W_Craft_Trousers" value="12"/></Option>
+					<Option id="12" displayName="13"><Entry varId="ACUI_W_Craft_Trousers" value="13"/></Option>
+					<Option id="13" displayName="14"><Entry varId="ACUI_W_Craft_Trousers" value="14"/></Option>
+				</OptionsArray>
+			</Var>
+			<Var id="ACUI_W_Craft_Boots" displayName="ACUI_W_Craft_Boots" displayType="OPTIONS" value="12">
+				<OptionsArray>
+					<Option id="0" displayName="1"><Entry varId="ACUI_W_Craft_Boots" value="1"/></Option>
+					<Option id="1" displayName="2"><Entry varId="ACUI_W_Craft_Boots" value="2"/></Option>
+					<Option id="2" displayName="3"><Entry varId="ACUI_W_Craft_Boots" value="3"/></Option>
+					<Option id="3" displayName="4"><Entry varId="ACUI_W_Craft_Boots" value="4"/></Option>
+					<Option id="4" displayName="5"><Entry varId="ACUI_W_Craft_Boots" value="5"/></Option>
+					<Option id="5" displayName="6"><Entry varId="ACUI_W_Craft_Boots" value="6"/></Option>
+					<Option id="6" displayName="7"><Entry varId="ACUI_W_Craft_Boots" value="7"/></Option>
+					<Option id="7" displayName="8"><Entry varId="ACUI_W_Craft_Boots" value="8"/></Option>
+					<Option id="8" displayName="9"><Entry varId="ACUI_W_Craft_Boots" value="9"/></Option>
+					<Option id="9" displayName="10"><Entry varId="ACUI_W_Craft_Boots" value="10"/></Option>
+					<Option id="10" displayName="11"><Entry varId="ACUI_W_Craft_Boots" value="11"/></Option>
+					<Option id="11" displayName="12"><Entry varId="ACUI_W_Craft_Boots" value="12"/></Option>
+					<Option id="12" displayName="13"><Entry varId="ACUI_W_Craft_Boots" value="13"/></Option>
+					<Option id="13" displayName="14"><Entry varId="ACUI_W_Craft_Boots" value="14"/></Option>
+				</OptionsArray>
+			</Var>
+			<Var id="ACUI_W_Craft_SteelSword" displayName="ACUI_W_Craft_SteelSword" displayType="OPTIONS" value="7">
+				<OptionsArray>
+					<Option id="0" displayName="1"><Entry varId="ACUI_W_Craft_SteelSword" value="1"/></Option>
+					<Option id="1" displayName="2"><Entry varId="ACUI_W_Craft_SteelSword" value="2"/></Option>
+					<Option id="2" displayName="3"><Entry varId="ACUI_W_Craft_SteelSword" value="3"/></Option>
+					<Option id="3" displayName="4"><Entry varId="ACUI_W_Craft_SteelSword" value="4"/></Option>
+					<Option id="4" displayName="5"><Entry varId="ACUI_W_Craft_SteelSword" value="5"/></Option>
+					<Option id="5" displayName="6"><Entry varId="ACUI_W_Craft_SteelSword" value="6"/></Option>
+					<Option id="6" displayName="7"><Entry varId="ACUI_W_Craft_SteelSword" value="7"/></Option>
+					<Option id="7" displayName="8"><Entry varId="ACUI_W_Craft_SteelSword" value="8"/></Option>
+					<Option id="8" displayName="9"><Entry varId="ACUI_W_Craft_SteelSword" value="9"/></Option>
+					<Option id="9" displayName="10"><Entry varId="ACUI_W_Craft_SteelSword" value="10"/></Option>
+					<Option id="10" displayName="11"><Entry varId="ACUI_W_Craft_SteelSword" value="11"/></Option>
+					<Option id="11" displayName="12"><Entry varId="ACUI_W_Craft_SteelSword" value="12"/></Option>
+					<Option id="12" displayName="13"><Entry varId="ACUI_W_Craft_SteelSword" value="13"/></Option>
+					<Option id="13" displayName="14"><Entry varId="ACUI_W_Craft_SteelSword" value="14"/></Option>
+				</OptionsArray>
+			</Var>
+			<Var id="ACUI_W_Craft_SilverSword" displayName="ACUI_W_Craft_SilverSword" displayType="OPTIONS" value="8">
+				<OptionsArray>
+					<Option id="0" displayName="1"><Entry varId="ACUI_W_Craft_SilverSword" value="1"/></Option>
+					<Option id="1" displayName="2"><Entry varId="ACUI_W_Craft_SilverSword" value="2"/></Option>
+					<Option id="2" displayName="3"><Entry varId="ACUI_W_Craft_SilverSword" value="3"/></Option>
+					<Option id="3" displayName="4"><Entry varId="ACUI_W_Craft_SilverSword" value="4"/></Option>
+					<Option id="4" displayName="5"><Entry varId="ACUI_W_Craft_SilverSword" value="5"/></Option>
+					<Option id="5" displayName="6"><Entry varId="ACUI_W_Craft_SilverSword" value="6"/></Option>
+					<Option id="6" displayName="7"><Entry varId="ACUI_W_Craft_SilverSword" value="7"/></Option>
+					<Option id="7" displayName="8"><Entry varId="ACUI_W_Craft_SilverSword" value="8"/></Option>
+					<Option id="8" displayName="9"><Entry varId="ACUI_W_Craft_SilverSword" value="9"/></Option>
+					<Option id="9" displayName="10"><Entry varId="ACUI_W_Craft_SilverSword" value="10"/></Option>
+					<Option id="10" displayName="11"><Entry varId="ACUI_W_Craft_SilverSword" value="11"/></Option>
+					<Option id="11" displayName="12"><Entry varId="ACUI_W_Craft_SilverSword" value="12"/></Option>
+					<Option id="12" displayName="13"><Entry varId="ACUI_W_Craft_SilverSword" value="13"/></Option>
+					<Option id="13" displayName="14"><Entry varId="ACUI_W_Craft_SilverSword" value="14"/></Option>
+				</OptionsArray>
+			</Var>
+		</VisibleVars>
+	</Group>
+
+	<Group id="ACUI_CraftRecipe" displayName="Mods.ACUI_Name.ACUI_Page_CraftRecipe">
+		<VisibleVars>
+			<Var id="ACUI_Craft_RuneSort" displayName="ACUI_Craft_RuneSort" displayType="TOGGLE" value="false"/>
+			<Var id="ACUI_Craft_SignSort" displayName="ACUI_Craft_SignSort" displayType="TOGGLE" value="false"/>
+			<Var id="ACUI_Craft_ToolSort" displayName="ACUI_Craft_ToolSort" displayType="TOGGLE" value="false"/>
+			<Var id="ACUI_Craft_CompSort" displayName="ACUI_Craft_CompSort" displayType="TOGGLE" value="false"/>
+			<Var id="ACUI_Craft_ArmorSort" displayName="ACUI_Craft_ArmorSort" displayType="TOGGLE" value="false"/>
+			<Var id="ACUI_Craft_WeaponSort" displayName="ACUI_Craft_WeaponSort" displayType="TOGGLE" value="false"/>
+			<Var id="ACUI_Craft_SortAsc" displayName="护甲/武器排序方向" displayType="OPTIONS" value="false" tags="nonLocalizedName;customNames;nonLocalized">
+				<OptionsArray>
+					<Option id="0" displayName="降序（高品质+高等级在前）"><Entry varId="ACUI_Craft_SortAsc" value="false"/></Option>
+					<Option id="1" displayName="升序（低品质+低等级在前）"><Entry varId="ACUI_Craft_SortAsc" value="true"/></Option>
+				</OptionsArray>
+			</Var>
+		</VisibleVars>
+	</Group>
+</UserConfig>
