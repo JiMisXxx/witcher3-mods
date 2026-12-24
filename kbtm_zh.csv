@@ -1,0 +1,15 @@
+;meta[lang=zh]
+3093571461||Mods.KeepBuffsThroughMeditation|冥想保留增益
+3561326508||kbtmPresetVanilla|原版预设
+2927770246||kbtmBuffMode|增益保留模式
+2308770744||kbtmBuffVanilla|原版（冥想后移除所有限时增益）
+1955671951||kbtmAllBuffs|保留全部增益
+717167390||kbtmArmorWeaponEnhancementsOnly|仅护甲/武器强化
+2727489014||kbtmDurationBehavior|增益时间处理
+3026549425||kbtmDurationUnaffected|冥想不扣时间
+2641157137||kbtmGameTimeBuffs|按游戏时间扣
+2938007525||kbtmRealTimeBuffs|按真实时间扣
+3341936027||kbtmHealMode|冥想回血
+4036257747||kbtmVanillaHeal|原版（困难/死而无憾不回）
+2026380099||kbtmForceHeal|必定回血
+922118457||kbtmNoHeal|不回血

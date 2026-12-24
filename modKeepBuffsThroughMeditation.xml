@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<UserConfig>
+  <Group id="KeepBuffsThroughMeditation" displayName="Mods.冥想保留增益">
+    <PresetsArray>
+	  <Preset id="0" displayName="原版预设">
+        <Entry varId="kbtmBuffMode" value="0"/>
+        <Entry varId="kbtmDurationBehavior" value="0"/>
+		<Entry varId="kbtmHealMode" value="0"/>
+		<Entry varId="kbtmKeepFood" value="0"/>
+		<Entry varId="kbtmKeepDrink" value="0"/>
+		<Entry varId="kbtmKeepSigns" value="0"/>
+		<Entry varId="kbtmKeepAfterglow" value="0"/>
+      </Preset>
+    </PresetsArray>
+    <VisibleVars>
+	  <Var id="kbtmBuffMode" displayName="增益保留范围" displayType="OPTIONS"> <!-- Options for which buffs are kept -->
+        <OptionsArray>
+          <Option id="0" displayName="原版：冥想后全部清除">
+            <Entry varId="kbtmBuffMode" value="0"/>
+          </Option>
+          <Option id="1" displayName="保留全部限时增益">
+            <Entry varId="kbtmBuffMode" value="1"/>
+          </Option>
+		  <Option id="2" displayName="仅保留护甲和武器强化">
+            <Entry varId="kbtmBuffMode" value="2"/>
+          </Option>
+        </OptionsArray>
+	  </Var>
+	  <Var id="kbtmDurationBehavior" displayName="增益剩余时间处理" displayType="OPTIONS" tags="indent"> <!-- Options for duration affected by game time or real time -->
+        <OptionsArray>
+          <Option id="0" displayName="冥想不消耗时间">
+            <Entry varId="kbtmDurationBehavior" value="0"/>
+          </Option>
+          <Option id="1" displayName="按游戏时间消耗">
+            <Entry varId="kbtmDurationBehavior" value="1"/>
+          </Option>
+		  <Option id="2" displayName="按真实时间消耗">
+            <Entry varId="kbtmDurationBehavior" value="2"/>
+          </Option>
+        </OptionsArray>
+      </Var>
+	  <Var id="Separator" displayName="" displayType="SUBTLE_SEPARATOR"/>
+	  <Var id="kbtmHealMode" displayName="冥想回血行为" displayType="OPTIONS">
+        <OptionsArray>
+          <Option id="0" displayName="原版：困难以上难度不回血">
+            <Entry varId="kbtmHealMode" value="0"/>
+          </Option>
+          <Option id="1" displayName="任何难度都回满血">
+            <Entry varId="kbtmHealMode" value="1"/>
+          </Option>
+          <Option id="2" displayName="任何难度都不回血">
+            <Entry varId="kbtmHealMode" value="2"/>
+          </Option>
+        </OptionsArray>
+      </Var>
+	  <Var id="kbtmKeepFood" displayName="冥想保留食物效果" displayType="OPTIONS" tags="indent">
+        <OptionsArray>
+          <Option id="0" displayName="关闭">
+            <Entry varId="kbtmKeepFood" value="0"/>
+          </Option>
+          <Option id="1" displayName="开启（默认）">
+            <Entry varId="kbtmKeepFood" value="1"/>
+          </Option>
+        </OptionsArray>
+      </Var>
+	  <Var id="kbtmKeepDrink" displayName="冥想保留饮品效果" displayType="OPTIONS" tags="indent">
+        <OptionsArray>
+          <Option id="0" displayName="关闭">
+            <Entry varId="kbtmKeepDrink" value="0"/>
+          </Option>
+          <Option id="1" displayName="开启（默认）">
+            <Entry varId="kbtmKeepDrink" value="1"/>
+          </Option>
+        </OptionsArray>
+      </Var>
+	  <Var id="kbtmKeepSigns" displayName="冥想保留法印增印" displayType="OPTIONS" tags="indent">
+        <OptionsArray>
+          <Option id="0" displayName="关闭">
+            <Entry varId="kbtmKeepSigns" value="0"/>
+          </Option>
+          <Option id="1" displayName="开启（默认）">
+            <Entry varId="kbtmKeepSigns" value="1"/>
+          </Option>
+        </OptionsArray>
+      </Var>
+	  <Var id="kbtmKeepAfterglow" displayName="冥想保留妓院余韵增益" displayType="OPTIONS" tags="indent">
+        <OptionsArray>
+          <Option id="0" displayName="关闭">
+            <Entry varId="kbtmKeepAfterglow" value="0"/>
+          </Option>
+          <Option id="1" displayName="开启（默认）">
+            <Entry varId="kbtmKeepAfterglow" value="1"/>
+          </Option>
+        </OptionsArray>
+      </Var>
+    </VisibleVars>
+  </Group>
+</UserConfig>
