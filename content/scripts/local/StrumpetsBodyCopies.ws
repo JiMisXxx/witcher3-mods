@@ -1,0 +1,12 @@
+﻿function sw78k6(a:CActor):array<string>{var b,c:array<string>;var d:string;if(a.IsWoman()){c=swuwio();d=sw0zg9(a,c[sw3at5(a)]);b.PushBack(d);return b;}return b;}
+function swuwio():array<string>{var a:array<string>;a.PushBack("characters\models\crowd_npc\naked_bodies\torso\twals_02_wa__body.w2ent");a.PushBack("characters\models\crowd_npc\naked_bodies\torso\twals_02_wa__body.w2ent");a.PushBack("characters\models\crowd_npc\naked_bodies\torso\twals_02_wa__body.w2ent");a.PushBack("characters\models\crowd_npc\naked_bodies\torso\twals_02_wa__body.w2ent");a.PushBack("characters\models\crowd_npc\naked_bodies\torso\twals_02_wa__body.w2ent");a.PushBack("characters\models\crowd_npc\naked_bodies\torso\twals_02_wa__body.w2ent");return a;}
+function sw0zg9(b:CActor,c:string):string{var a:string;a=swzb16(b,c);return a;}
+function swzb16(b:CActor,a:string):string{return a;}
+function swue6i():array<string>{var a:array<string>;a=swuwio();return a;}
+function swz7et():bool{if(LoadResource("characters\models\crowd_npc\naked_bodies\torso\body_twals_02\body_unique\skin_body__wa_02_unique.w2mi",true))return true;return false;}
+function sw0yvz():bool{if(!swz7et())return false;return true;}
+function sw75dj(b:string):bool{var a,c:int;var d,e:string;c=StrLen(b);for(a=0;a+3<=c;a+=1){if(StrMid(b,a,3)!="old")continue;d="_";e="_";if(a>0)d=StrMid(b,a-1,1);if(a+3<c)e=StrMid(b,a+3,1);if(StrFindFirst("abcdefghijklmnopqrstuvwxyz",d)<0&&StrFindFirst("abcdefghijklmnopqrstuvwxyz",e)<0)return true;}return false;}
+function swi2yh(a:string):bool{return a=="head"||(StrBeginsWith(a,"h_")&&StrFindFirst(a,"neck_transition")<0);}
+function swxct4(a:string):bool{return StrBeginsWith(a,"h_09_wa__")||StrBeginsWith(a,"h_21_wa__")||StrBeginsWith(a,"h_23_wa__")||StrBeginsWith(a,"h_24_wa__")||StrBeginsWith(a,"h_25_wa__")||StrBeginsWith(a,"h_54_wa__")||StrBeginsWith(a,"h_59_wa__")||sw75dj(a);}
+function swsuu2(c:CActor,d:array<CComponent>):int{var b:string;var a:int;var e:bool;for(a=0;a<d.Size();a+=1){b=StrLower(d[a].GetName());if(swi2yh(b)){e=true;if(swxct4(b))return 1;}}if(sw75dj(StrLower(NameToString(sw0tkz(c)))))return 2;if(!e&&sw75dj(StrLower(c.GetReadableName())))return 3;return 0;}
+function sw3at5(a:CActor):int{var b:array<CComponent>;var d:string;var c:int;b=a.GetComponentsByClassName('CDrawableComponent');if(swsuu2(a,b)>0)return 5;for(c=0;c<b.Size();c+=1){d=StrLower(b[c].GetName());if(sw3ig4(d))continue;if(StrFindFirst(d,"woman_fat")>=0)return 4;}return swlawl(a.GetReadableName()+"|"+NameToString(sw0tkz(a)))%4;}
