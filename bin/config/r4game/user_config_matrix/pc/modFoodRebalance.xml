@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Food Rebalance: Options > Mods > Food Rebalance > General / Food / Drinks. Labels are localized by the mod scripts. -->
+<UserConfig>
+	<Group id="FoodRebalance" displayName="Mods.FoodRebalance.General">
+		<PresetsArray>
+			<Preset id="0" displayName="fr_preset_default" tags="customDisplayName">
+				<Entry varId="FRDumplingsBonus" value="400"/>
+				<Entry varId="FRDrunkenness" value="true"/>
+				<Entry varId="FRMeditationHeal" value="true"/>
+				<Entry varId="FRWeightOn" value="false"/>
+				<Entry varId="FRWeightMult" value="100"/>
+				<Entry varId="FRGourmetMin" value="5"/>
+			</Preset>
+		</PresetsArray>
+		<VisibleVars>
+			<Var id="FRDumplingsBonus" displayName="fr_dumplings" displayType="SLIDER;100;400;6" tags="customDisplayName"/>
+			<Var id="FRDrunkenness" displayName="fr_drunkenness" displayType="TOGGLE" tags="customDisplayName"/>
+			<Var id="FRMeditationHeal" displayName="fr_meditation" displayType="TOGGLE" tags="customDisplayName"/>
+			<Var id="FRWeightOn" displayName="fr_weight" displayType="TOGGLE" tags="customDisplayName"/>
+			<Var id="FRWeightMult" displayName="fr_weight_mult" displayType="SLIDER;10;300;29" tags="customDisplayName"/>
+			<Var id="FRGourmetMin" displayName="fr_gourmet" displayType="SLIDER;1;20;19" tags="customDisplayName"/>
+		</VisibleVars>
+	</Group>
+	<Group id="FoodRebalanceFood" displayName="Mods.FoodRebalance.Food">
+		<PresetsArray>
+			<Preset id="0" displayName="fr_preset_default" tags="customDisplayName">
+				<Entry varId="FRFoodHP" value="100"/>
+				<Entry varId="FRFoodRegen" value="100"/>
+				<Entry varId="FRFoodCombatHeal" value="false"/>
+				<Entry varId="FRFoodDur1" value="10"/>
+				<Entry varId="FRFoodDur2" value="20"/>
+				<Entry varId="FRFoodDur3" value="30"/>
+				<Entry varId="FRFoodDur4" value="60"/>
+			</Preset>
+		</PresetsArray>
+		<VisibleVars>
+			<Var id="FRFoodHP" displayName="fr_food_hp" displayType="SLIDER;0;200;20" tags="customDisplayName"/>
+			<Var id="FRFoodRegen" displayName="fr_food_regen" displayType="SLIDER;0;200;20" tags="customDisplayName"/>
+			<Var id="FRFoodCombatHeal" displayName="fr_food_combat" displayType="TOGGLE" tags="customDisplayName"/>
+			<Var id="FRFoodDur1" displayName="fr_food_dur_1" displayType="SLIDER;1;60;59" tags="customDisplayName"/>
+			<Var id="FRFoodDur2" displayName="fr_food_dur_2" displayType="SLIDER;1;60;59" tags="customDisplayName"/>
+			<Var id="FRFoodDur3" displayName="fr_food_dur_3" displayType="SLIDER;1;60;59" tags="customDisplayName"/>
+			<Var id="FRFoodDur4" displayName="fr_food_dur_4" displayType="SLIDER;1;60;59" tags="customDisplayName"/>
+		</VisibleVars>
+	</Group>
+	<Group id="FoodRebalanceDrinks" displayName="Mods.FoodRebalance.Drinks">
+		<PresetsArray>
+			<Preset id="0" displayName="fr_preset_default" tags="customDisplayName">
+				<Entry varId="FRDrinkStamina" value="100"/>
+				<Entry varId="FRDrinkRegen" value="100"/>
+				<Entry varId="FRDrinkDur1" value="10"/>
+				<Entry varId="FRDrinkDur2" value="20"/>
+				<Entry varId="FRDrinkDur3" value="30"/>
+				<Entry varId="FRDrinkDur4" value="60"/>
+			</Preset>
+		</PresetsArray>
+		<VisibleVars>
+			<Var id="FRDrinkStamina" displayName="fr_drink_stamina" displayType="SLIDER;0;200;20" tags="customDisplayName"/>
+			<Var id="FRDrinkRegen" displayName="fr_drink_regen" displayType="SLIDER;0;200;20" tags="customDisplayName"/>
+			<Var id="FRDrinkDur1" displayName="fr_drink_dur_1" displayType="SLIDER;1;60;59" tags="customDisplayName"/>
+			<Var id="FRDrinkDur2" displayName="fr_drink_dur_2" displayType="SLIDER;1;60;59" tags="customDisplayName"/>
+			<Var id="FRDrinkDur3" displayName="fr_drink_dur_3" displayType="SLIDER;1;60;59" tags="customDisplayName"/>
+			<Var id="FRDrinkDur4" displayName="fr_drink_dur_4" displayType="SLIDER;1;60;59" tags="customDisplayName"/>
+		</VisibleVars>
+	</Group>
+</UserConfig>
