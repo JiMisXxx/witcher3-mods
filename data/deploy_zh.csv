@@ -1,0 +1,1772 @@
+;meta[language=zh]
+; id      |key(hex)|key(str)| text
+;
+; Progress on the Path's strings. The mod is English only: every language file is made from this one.
+; Comment lines start with ;. Ids run on from 2116568000 in the order below.
+; To add a string: put it in its section and give it the next id (at the bottom). Item, quest and signpost names
+; come from the game and need no string here.
+;
+;
+;---------------------------------------------------
+;-- The mod
+;-- Its name, as the radial menu shows it.
+;---------------------------------------------------
+;
+;---------------------------------------------------
+;-- Section headers
+;-- The headings of the lists, by book: quests, random events, world map, items, Gwent. PotP_Preview_<kind>_<n>.
+;---------------------------------------------------
+;
+;---------------------------------------------------
+;-- World map locations
+;-- Places the game has no name of its own for, by kind, then region. Signposts and the Fast Travel Pack's places take theirs from the game.
+;---------------------------------------------------
+;
+;---------------------------------------------------
+;-- Random events
+;-- Each event's name (option_PotP_TrackingGroup_RandomEvents_<region>_<n>), then its map pin's description (<event>_Description).
+;---------------------------------------------------
+;
+;---------------------------------------------------
+;-- Random event stories
+;-- The opening of each event's story, potp_lore_<event>, shown on the Quests tab once it's under way. From Brothers In
+;-- Arms' Events by MerseyRockoff, copied with his permission. With that mod installed, its own journal is shown instead.
+;---------------------------------------------------
+; Not in Brothers In Arms: PotP's own, in the same manner.
+;
+;---------------------------------------------------
+;-- Random event outcomes
+;-- What came of each event, potp_outcome_<BIA string id>, shown after its opening once PotP has heard the vanilla block
+;-- that leads to it (EventDefinitions.ws, AddEventOutcome). From Brothers In Arms' Events by MerseyRockoff, with his permission.
+;---------------------------------------------------
+;
+;---------------------------------------------------
+;-- Missable quests
+;-- The groups' headings (PotP_Preview_Missable_<n>), the warnings and tags, and the tips on what closes a quest off.
+;---------------------------------------------------
+;
+;---------------------------------------------------
+;-- The quest journal
+;-- The notes PotP adds to the game's journal.
+;---------------------------------------------------
+;
+;---------------------------------------------------
+;-- Map pins
+;-- The labels PotP's own map pins carry: a place, its distance and direction.
+;---------------------------------------------------
+;
+;---------------------------------------------------
+;-- Notifications
+;-- The pop-ups and the full update's summary.
+;---------------------------------------------------
+;
+;---------------------------------------------------
+;-- Other script text
+;-- Messages, tooltips and text the scripts fill in.
+;---------------------------------------------------
+;
+;---------------------------------------------------
+;-- Overlay, from the scripts
+;-- What the scripts tell the overlay when there is nothing to show yet.
+;---------------------------------------------------
+;
+;---------------------------------------------------
+;-- Settings
+;-- The Settings tab's pages, settings, options, presets and hints (potp_ov_set_), and the region names (potp_ov_area_<n>).
+;---------------------------------------------------
+;
+;---------------------------------------------------
+;-- Reward swords
+;-- Pathfinder (steel) and Navigator (silver): their names and descriptions, as the item XML's localisation keys
+;-- (dlc/potp/data/gameplay/items/potp_reward_swords.xml).
+;---------------------------------------------------
+;
+;---------------------------------------------------
+;-- PotP's own achievement pack
+;-- The pack's title and its achievements' titles and descriptions, as the key="" attributes in
+;-- source/achievements/potp_achievements.xml. The English written there is only for when a key can't be found.
+;---------------------------------------------------
+;
+;---------------------------------------------------
+;-- The overlay's own text
+;-- One line per string, potp_ov_<name>, used in the overlay as Tx(T_<name>). utility/gen-overlay-text.py makes the
+;-- overlay's table and the scripts' list from this block: run it, or build the overlay, after changing it.
+;---------------------------------------------------
+;overlay-text-begin
+;[1] and [2] are filled in by the overlay. A translation can move them.
+;overlay-text-end
+;
+; Next id: 2116569661
+2116568000||potp_ov_mod_name|猎魔人之路
+2116568001||PotP_Preview_MainQ_1|<br/>[ICON_PATH]<font color="#9D75BF">主线任务：序章 [COUNTS]<br/></font>
+2116568002||PotP_Preview_MainQ_2|<br/>[ICON_PATH]<font color="#9D75BF">主线任务：第一章 - 威伦 [COUNTS]<br/></font>
+2116568003||PotP_Preview_MainQ_3|<br/>[ICON_PATH]<font color="#9D75BF">主线任务：第一章 - 诺维格瑞 [COUNTS]<br/></font>
+2116568004||PotP_Preview_MainQ_4|<br/>[ICON_PATH]<font color="#9D75BF">主线任务：第一章 - 史凯利格 [COUNTS]<br/></font>
+2116568005||PotP_Preview_MainQ_5|<br/>[ICON_PATH]<font color="#9D75BF">主线任务：第二章 [COUNTS]<br/></font>
+2116568006||PotP_Preview_MainQ_6|<br/>[ICON_PATH]<font color="#9D75BF">主线任务：第三章 [COUNTS]<br/></font>
+2116568007||PotP_Preview_MainQ_7|<br/>[ICON_PATH]<font color="#9D75BF">主线任务：石之心 [COUNTS]<br/></font>
+2116568008||PotP_Preview_MainQ_8|<br/>[ICON_PATH]<font color="#9D75BF">主线任务：血与酒 [COUNTS]<br/></font>
+2116568009||PotP_Preview_MainQ_9|<br/>[ICON_PATH]<font color="#9D75BF">主线任务：维吉玛 [COUNTS]<br/></font>
+2116568010||PotP_Preview_SideQ_1|<br/>[ICON_PATH]<font color="#9D75BF">支线任务：白果园 [COUNTS]<br/></font>
+2116568011||PotP_Preview_SideQ_2|<br/>[ICON_PATH]<font color="#9D75BF">支线任务：威伦 [COUNTS]<br/></font>
+2116568012||PotP_Preview_SideQ_3|<br/>[ICON_PATH]<font color="#9D75BF">支线任务：诺维格瑞 [COUNTS]<br/></font>
+2116568013||PotP_Preview_SideQ_4|<br/>[ICON_PATH]<font color="#9D75BF">支线任务：史凯利格 [COUNTS]<br/></font>
+2116568014||PotP_Preview_SideQ_5|<br/>[ICON_PATH]<font color="#9D75BF">支线任务：凯尔莫罕 [COUNTS]<br/></font>
+2116568015||PotP_Preview_SideQ_6|<br/>[ICON_PATH]<font color="#9D75BF">支线任务：陶森特 [COUNTS]<br/></font>
+2116568016||PotP_Preview_SideQ_7|<br/>[ICON_PATH]<font color="#9D75BF">支线任务：其他 [COUNTS]<br/></font>
+2116568017||PotP_Preview_SideQ_8|<br/>[ICON_PATH]<font color="#9D75BF">支线任务：维吉玛 [COUNTS]<br/></font>
+2116568018||PotP_Preview_ContQ_1|<br/>[ICON_PATH]<font color="#9D75BF">狩魔委托：白果园 [COUNTS]<br/></font>
+2116568019||PotP_Preview_ContQ_2|<br/>[ICON_PATH]<font color="#9D75BF">狩魔委托：威伦 [COUNTS]<br/></font>
+2116568020||PotP_Preview_ContQ_3|<br/>[ICON_PATH]<font color="#9D75BF">狩魔委托：诺维格瑞 [COUNTS]<br/></font>
+2116568021||PotP_Preview_ContQ_4|<br/>[ICON_PATH]<font color="#9D75BF">狩魔委托：史凯利格 [COUNTS]<br/></font>
+2116568022||PotP_Preview_ContQ_5|<br/>[ICON_PATH]<font color="#9D75BF">狩魔委托：陶森特 [COUNTS]<br/></font>
+2116568023||PotP_Preview_ScavQ_1|<br/>[ICON_PATH]<font color="#9D75BF">猎魔人装备寻宝：狮鹫装备 [COUNTS]<br/></font>
+2116568024||PotP_Preview_ScavQ_2|<br/>[ICON_PATH]<font color="#9D75BF">猎魔人装备寻宝：猫派装备 [COUNTS]<br/></font>
+2116568025||PotP_Preview_ScavQ_3|<br/>[ICON_PATH]<font color="#9D75BF">猎魔人装备寻宝：熊派装备 [COUNTS]<br/></font>
+2116568026||PotP_Preview_ScavQ_4|<br/>[ICON_PATH]<font color="#9D75BF">猎魔人装备寻宝：狼派装备 [COUNTS]<br/></font>
+2116568027||PotP_Preview_ScavQ_5|<br/>[ICON_PATH]<font color="#9D75BF">猎魔人装备寻宝：其他 [COUNTS]<br/></font>
+2116568028||PotP_Preview_TreaQ_1|<br/>[ICON_PATH]<font color="#9D75BF">寻宝任务：白果园 [COUNTS]<br/></font>
+2116568029||PotP_Preview_TreaQ_2|<br/>[ICON_PATH]<font color="#9D75BF">寻宝任务：威伦 [COUNTS]<br/></font>
+2116568030||PotP_Preview_TreaQ_3|<br/>[ICON_PATH]<font color="#9D75BF">寻宝任务：诺维格瑞 [COUNTS]<br/></font>
+2116568031||PotP_Preview_TreaQ_4|<br/>[ICON_PATH]<font color="#9D75BF">寻宝任务：史凯利格 [COUNTS]<br/></font>
+2116568032||PotP_Preview_TreaQ_5|<br/>[ICON_PATH]<font color="#9D75BF">寻宝任务：陶森特 [COUNTS]<br/></font>
+2116568033||PotP_Preview_Event_1|<br/>[ICON_PATH]<font color="#9D75BF">随机事件：威伦 [COUNTS]<br/></font>
+2116568034||PotP_Preview_Event_2|<br/>[ICON_PATH]<font color="#9D75BF">随机事件：诺维格瑞 [COUNTS]<br/></font>
+2116568035||PotP_Preview_Event_3|<br/>[ICON_PATH]<font color="#9D75BF">随机事件：史凯利格 [COUNTS]<br/></font>
+2116568036||PotP_Preview_Event_4|<br/>[ICON_PATH]<font color="#9D75BF">随机事件：凯尔莫罕 [COUNTS]<br/></font>
+2116568037||PotP_Preview_SignP_1|<br/>[ICON_PATH]<font color="#9D75BF">路标：白果园 [COUNTS]<br/></font>
+2116568038||PotP_Preview_SignP_2|<br/>[ICON_PATH]<font color="#9D75BF">路标：威伦 [COUNTS]<br/></font>
+2116568039||PotP_Preview_SignP_3|<br/>[ICON_PATH]<font color="#9D75BF">路标：诺维格瑞 [COUNTS]<br/></font>
+2116568040||PotP_Preview_SignP_4|<br/>[ICON_PATH]<font color="#9D75BF">路标：史凯利格 [COUNTS]<br/></font>
+2116568041||PotP_Preview_SignP_5|<br/>[ICON_PATH]<font color="#9D75BF">路标：凯尔莫罕 [COUNTS]<br/></font>
+2116568042||PotP_Preview_SignP_6|<br/>[ICON_PATH]<font color="#9D75BF">路标：陶森特 [COUNTS]<br/></font>
+2116568043||PotP_Preview_Camps_1|<br/>[ICON_PATH]<font color="#9D75BF">强盗营地：白果园 [COUNTS]<br/></font>
+2116568044||PotP_Preview_Camps_2|<br/>[ICON_PATH]<font color="#9D75BF">强盗营地：威伦 [COUNTS]<br/></font>
+2116568045||PotP_Preview_Camps_3|<br/>[ICON_PATH]<font color="#9D75BF">强盗营地：诺维格瑞 [COUNTS]<br/></font>
+2116568046||PotP_Preview_Camps_4|<br/>[ICON_PATH]<font color="#9D75BF">强盗营地：史凯利格 [COUNTS]<br/></font>
+2116568047||PotP_Preview_Camps_5|<br/>[ICON_PATH]<font color="#9D75BF">强盗营地：陶森特 [COUNTS]<br/></font>
+2116568048||PotP_Preview_NestM_1|<br/>[ICON_PATH]<font color="#9D75BF">怪物巢穴：白果园 [COUNTS]<br/></font>
+2116568049||PotP_Preview_NestM_2|<br/>[ICON_PATH]<font color="#9D75BF">怪物巢穴：威伦 [COUNTS]<br/></font>
+2116568050||PotP_Preview_NestM_3|<br/>[ICON_PATH]<font color="#9D75BF">怪物巢穴：诺维格瑞 [COUNTS]<br/></font>
+2116568051||PotP_Preview_NestM_4|<br/>[ICON_PATH]<font color="#9D75BF">怪物巢穴：史凯利格 [COUNTS]<br/></font>
+2116568052||PotP_Preview_NestM_5|<br/>[ICON_PATH]<font color="#9D75BF">怪物巢穴：陶森特 [COUNTS]<br/></font>
+2116568053||PotP_Preview_DensM_1|<br/>[ICON_PATH]<font color="#9D75BF">怪物巢穴：威伦 [COUNTS]<br/></font>
+2116568054||PotP_Preview_DensM_2|<br/>[ICON_PATH]<font color="#9D75BF">怪物巢穴：诺维格瑞 [COUNTS]<br/></font>
+2116568055||PotP_Preview_DensM_3|<br/>[ICON_PATH]<font color="#9D75BF">怪物巢穴：史凯利格 [COUNTS]<br/></font>
+2116568056||PotP_Preview_DensM_4|<br/>[ICON_PATH]<font color="#9D75BF">怪物巢穴：陶森特 [COUNTS]<br/></font>
+2116568057||PotP_Preview_Place_1|<br/>[ICON_PATH]<font color="#9D75BF">力量之地：白果园 [COUNTS]<br/></font>
+2116568058||PotP_Preview_Place_2|<br/>[ICON_PATH]<font color="#9D75BF">力量之地：威伦 [COUNTS]<br/></font>
+2116568059||PotP_Preview_Place_3|<br/>[ICON_PATH]<font color="#9D75BF">力量之地：诺维格瑞 [COUNTS]<br/></font>
+2116568060||PotP_Preview_Place_4|<br/>[ICON_PATH]<font color="#9D75BF">力量之地：史凯利格 [COUNTS]<br/></font>
+2116568061||PotP_Preview_Place_5|<br/>[ICON_PATH]<font color="#9D75BF">力量之地：凯尔莫罕 [COUNTS]<br/></font>
+2116568062||PotP_Preview_Place_6|<br/>[ICON_PATH]<font color="#9D75BF">力量之地：陶森特 [COUNTS]<br/></font>
+2116568063||PotP_Preview_Place_7|<br/>[ICON_PATH]<font color="#9D75BF">力量之地：螺旋 [COUNTS]<br/></font>
+2116568064||PotP_Preview_Guard_1|<br/>[ICON_PATH]<font color="#9D75BF">守卫的宝藏：白果园 [COUNTS]<br/></font>
+2116568065||PotP_Preview_Guard_2|<br/>[ICON_PATH]<font color="#9D75BF">守卫的宝藏：威伦 [COUNTS]<br/></font>
+2116568066||PotP_Preview_Guard_3|<br/>[ICON_PATH]<font color="#9D75BF">守卫的宝藏：诺维格瑞 [COUNTS]<br/></font>
+2116568067||PotP_Preview_Guard_4|<br/>[ICON_PATH]<font color="#9D75BF">守卫的宝藏：史凯利格 [COUNTS]<br/></font>
+2116568068||PotP_Preview_Guard_5|<br/>[ICON_PATH]<font color="#9D75BF">守卫的宝藏：凯尔莫罕 [COUNTS]<br/></font>
+2116568069||PotP_Preview_Guard_6|<br/>[ICON_PATH]<font color="#9D75BF">守卫的宝藏：陶森特 [COUNTS]<br/></font>
+2116568070||PotP_Preview_Sites_1|<br/>[ICON_PATH]<font color="#9D75BF">废弃村庄：白果园 [COUNTS]<br/></font>
+2116568071||PotP_Preview_Sites_2|<br/>[ICON_PATH]<font color="#9D75BF">废弃村庄：威伦 [COUNTS]<br/></font>
+2116568072||PotP_Preview_Sites_3|<br/>[ICON_PATH]<font color="#9D75BF">废弃村庄：诺维格瑞 [COUNTS]<br/></font>
+2116568073||PotP_Preview_Sites_4|<br/>[ICON_PATH]<font color="#9D75BF">废弃村庄：史凯利格 [COUNTS]<br/></font>
+2116568074||PotP_Preview_Sites_5|<br/>[ICON_PATH]<font color="#9D75BF">废弃村庄：陶森特 [COUNTS]<br/></font>
+2116568075||PotP_Preview_Stash_1|<br/>[ICON_PATH]<font color="#9D75BF">玩家储物箱：白果园 [COUNTS]<br/></font>
+2116568076||PotP_Preview_Stash_2|<br/>[ICON_PATH]<font color="#9D75BF">玩家储物箱：威伦 [COUNTS]<br/></font>
+2116568077||PotP_Preview_Stash_3|<br/>[ICON_PATH]<font color="#9D75BF">玩家储物箱：诺维格瑞 [COUNTS]<br/></font>
+2116568078||PotP_Preview_Stash_4|<br/>[ICON_PATH]<font color="#9D75BF">玩家储物箱：史凯利格 [COUNTS]<br/></font>
+2116568079||PotP_Preview_Stash_5|<br/>[ICON_PATH]<font color="#9D75BF">玩家储物箱：凯尔莫罕 [COUNTS]<br/></font>
+2116568080||PotP_Preview_Stash_6|<br/>[ICON_PATH]<font color="#9D75BF">玩家储物箱：陶森特 [COUNTS]<br/></font>
+2116568081||PotP_Preview_Stash_7|<br/>[ICON_PATH]<font color="#9D75BF">玩家储物箱：维吉玛 [COUNTS]<br/></font>
+2116568082||PotP_Preview_Distr_1|<br/>[ICON_PATH]<font color="#9D75BF">遇险者：威伦 [COUNTS]<br/></font>
+2116568083||PotP_Preview_Distr_2|<br/>[ICON_PATH]<font color="#9D75BF">遇险者：史凯利格 [COUNTS]<br/></font>
+2116568084||PotP_Preview_Distr_3|<br/>[ICON_PATH]<font color="#9D75BF">遇险者：陶森特 [COUNTS]<br/></font>
+2116568085||PotP_Preview_Touss_1|<br/>[ICON_PATH]<font color="#9D75BF">汉萨基地：陶森特 [COUNTS]<br/></font>
+2116568086||PotP_Preview_Touss_2|<br/>[ICON_PATH]<font color="#9D75BF">遇险的游侠骑士：陶森特 [COUNTS]<br/></font>
+2116568087||PotP_Preview_Touss_3|<br/>[ICON_PATH]<font color="#9D75BF">葡萄园虫害：陶森特 [COUNTS]<br/></font>
+2116568088||PotP_Preview_Cache_1|<br/>[ICON_PATH]<font color="#9D75BF">走私者的货物：白果园 [COUNTS]<br/></font>
+2116568089||PotP_Preview_Cache_2|<br/>[ICON_PATH]<font color="#9D75BF">走私者的货物：威伦 [COUNTS]<br/></font>
+2116568090||PotP_Preview_Cache_3|<br/>[ICON_PATH]<font color="#9D75BF">走私者的货物：诺维格瑞 [COUNTS]<br/></font>
+2116568091||PotP_Preview_Cache_4|<br/>[ICON_PATH]<font color="#9D75BF">走私者的货物：史凯利格 [COUNTS]<br/></font>
+2116568092||PotP_Preview_Cache_5|<br/>[ICON_PATH]<font color="#9D75BF">走私者的货物：陶森特 [COUNTS]<br/></font>
+2116568093||PotP_Preview_Cache_6|<br/>[ICON_PATH]<font color="#9D75BF">走私者的货物：凯尔莫罕 [COUNTS]<br/></font>
+2116568094||PotP_Preview_Cache_7|<br/>[ICON_PATH]<font color="#9D75BF">走私者的货物：维吉玛 [COUNTS]<br/></font>
+2116568095||PotP_Preview_Cache_8|<br/>[ICON_PATH]<font color="#9D75BF">走私者的货物：螺旋 [COUNTS]<br/></font>
+2116568096||PotP_Preview_Spoils_1|<br/>[ICON_PATH]<font color="#9D75BF">战争战利品：白果园 [COUNTS]<br/></font>
+2116568097||PotP_Preview_Spoils_2|<br/>[ICON_PATH]<font color="#9D75BF">战争战利品：威伦 [COUNTS]<br/></font>
+2116568098||PotP_Preview_Spoils_3|<br/>[ICON_PATH]<font color="#9D75BF">战争战利品：诺维格瑞 [COUNTS]<br/></font>
+2116568099||PotP_Preview_Spoils_4|<br/>[ICON_PATH]<font color="#9D75BF">战争战利品：史凯利格 [COUNTS]<br/></font>
+2116568100||PotP_Preview_Spoils_5|<br/>[ICON_PATH]<font color="#9D75BF">战争战利品：陶森特 [COUNTS]<br/></font>
+2116568101||PotP_Preview_Spoils_6|<br/>[ICON_PATH]<font color="#9D75BF">战争战利品：凯尔莫罕 [COUNTS]<br/></font>
+2116568102||PotP_Preview_Spoils_7|<br/>[ICON_PATH]<font color="#9D75BF">战争战利品：维吉玛 [COUNTS]<br/></font>
+2116568103||PotP_Preview_Spoils_8|<br/>[ICON_PATH]<font color="#9D75BF">战争战利品：螺旋 [COUNTS]<br/></font>
+2116568104||PotP_Preview_Hidden_1|<br/>[ICON_PATH]<font color="#9D75BF">隐藏的宝藏：白果园 [COUNTS]<br/></font>
+2116568105||PotP_Preview_Hidden_2|<br/>[ICON_PATH]<font color="#9D75BF">隐藏的宝藏：威伦 [COUNTS]<br/></font>
+2116568106||PotP_Preview_Hidden_3|<br/>[ICON_PATH]<font color="#9D75BF">隐藏的宝藏：诺维格瑞 [COUNTS]<br/></font>
+2116568107||PotP_Preview_Hidden_4|<br/>[ICON_PATH]<font color="#9D75BF">隐藏的宝藏：史凯利格 [COUNTS]<br/></font>
+2116568108||PotP_Preview_Hidden_5|<br/>[ICON_PATH]<font color="#9D75BF">隐藏的宝藏：陶森特 [COUNTS]<br/></font>
+2116568109||PotP_Preview_Hidden_6|<br/>[ICON_PATH]<font color="#9D75BF">隐藏的宝藏：凯尔莫罕 [COUNTS]<br/></font>
+2116568110||PotP_Preview_Hidden_7|<br/>[ICON_PATH]<font color="#9D75BF">隐藏的宝藏：维吉玛 [COUNTS]<br/></font>
+2116568111||PotP_Preview_Hidden_8|<br/>[ICON_PATH]<font color="#9D75BF">隐藏的宝藏：螺旋 [COUNTS]<br/></font>
+2116568112||PotP_Preview_GearS_1|<br/>[ICON_PATH]<font color="#9D75BF">套装部件：千花套装 [COUNTS]<br/></font>
+2116568113||PotP_Preview_GearS_2|<br/>[ICON_PATH]<font color="#9D75BF">套装部件：被遗忘的狼派套装 [COUNTS]<br/></font>
+2116568114||PotP_Preview_GearS_3|<br/>[ICON_PATH]<font color="#9D75BF">套装部件：亨·盖德套装 [COUNTS]<br/></font>
+2116568115||PotP_Preview_GearS_4|<br/>[ICON_PATH]<font color="#9D75BF">套装部件：新月套装 [COUNTS]<br/></font>
+2116568116||PotP_Preview_GearS_5|<br/>[ICON_PATH]<font color="#9D75BF">套装部件：尼弗迦德套装 [COUNTS]<br/></font>
+2116568117||PotP_Preview_GearS_6|<br/>[ICON_PATH]<font color="#9D75BF">套装部件：欧飞尔套装 [COUNTS]<br/></font>
+2116568118||PotP_Preview_GearS_7|<br/>[ICON_PATH]<font color="#9D75BF">套装部件：泰莫利亚套装 [COUNTS]<br/></font>
+2116568119||PotP_Preview_GearS_8|<br/>[ICON_PATH]<font color="#9D75BF">套装部件：特沙姆·穆特纳套装 [COUNTS]<br/></font>
+2116568120||PotP_Preview_GearS_9|<br/>[ICON_PATH]<font color="#9D75BF">套装部件：乌德维克套装 [COUNTS]<br/></font>
+2116568121||PotP_Preview_GearS_A|<br/>[ICON_PATH]<font color="#9D75BF">套装部件：白虎套装 [COUNTS]<br/></font>
+2116569357||PotP_Preview_GearS_B|<br/>[ICON_PATH]<font color="#9D75BF">套装部件：猩红纹章套装 [COUNTS]<br/></font>
+2116569358||PotP_Preview_Witch_1|<br/>[ICON_PATH]<font color="#9D75BF">猎魔人装备：猫派 [COUNTS]<br/></font>
+2116569359||PotP_Preview_Witch_2|<br/>[ICON_PATH]<font color="#9D75BF">猎魔人装备：狮鹫派 [COUNTS]<br/></font>
+2116569360||PotP_Preview_Witch_3|<br/>[ICON_PATH]<font color="#9D75BF">猎魔人装备：熊派 [COUNTS]<br/></font>
+2116569361||PotP_Preview_Witch_4|<br/>[ICON_PATH]<font color="#9D75BF">猎魔人装备：狼派 [COUNTS]<br/></font>
+2116569362||PotP_Preview_Witch_5|<br/>[ICON_PATH]<font color="#9D75BF">猎魔人装备：蝎尾狮派 [COUNTS]<br/></font>
+2116569363||PotP_Preview_Witch_6|<br/>[ICON_PATH]<font color="#9D75BF">猎魔人装备：毒蛇派 [COUNTS]<br/></font>
+2116569364||PotP_Preview_Horse_1|<br/>[ICON_PATH]<font color="#9D75BF">马具：眼罩 [COUNTS]<br/></font>
+2116569377||PotP_Preview_Horse_2|<br/>[ICON_PATH]<font color="#9D75BF">马具：马鞍 [COUNTS]<br/></font>
+2116569378||PotP_Preview_Horse_3|<br/>[ICON_PATH]<font color="#9D75BF">马具：马鞍袋 [COUNTS]<br/></font>
+2116568122||PotP_Preview_Relic_1|<br/>[ICON_PATH]<font color="#9D75BF">遗物：银剑 [COUNTS]<br/></font>
+2116568123||PotP_Preview_Relic_2|<br/>[ICON_PATH]<font color="#9D75BF">遗物：钢剑 [COUNTS]<br/></font>
+2116568124||PotP_Preview_Relic_3|<br/>[ICON_PATH]<font color="#9D75BF">遗物：十字弓 [COUNTS]<br/></font>
+2116568125||PotP_Preview_Troph_1|<br/>[ICON_PATH]<font color="#9D75BF">怪物战利品：[COUNTS]<br/></font>
+2116568126||PotP_Preview_DLCC_1|<br/>[ICON_PATH]<font color="#9D75BF">「Coś Więcej」装备 [COUNTS]<br/></font>
+2116568127||PotP_Preview_DLCC_2|<br/>[ICON_PATH]<font color="#9D75BF">「风暴季节」装备 [COUNTS]<br/></font>
+2116568128||PotP_Preview_DLCC_3|<br/>[ICON_PATH]<font color="#9D75BF">哥特装备 [COUNTS]<br/></font>
+2116568129||PotP_Preview_DLCC_4|<br/>[ICON_PATH]<font color="#9D75BF">陨石装备 [COUNTS]<br/></font>
+2116568130||PotP_Preview_DLCC_5|<br/>[ICON_PATH]<font color="#9D75BF">迪魔金装备 [COUNTS]<br/></font>
+2116568131||PotP_Preview_Shad_01|<br/>[ICON_PATH]<font color="#9D75BF">铁之影：狂战士套装 [COUNTS]<br/></font>
+2116568132||PotP_Preview_Shad_02|<br/>[ICON_PATH]<font color="#9D75BF">铁之影：俾斯麦套装 [COUNTS]<br/></font>
+2116568133||PotP_Preview_Shad_03|<br/>[ICON_PATH]<font color="#9D75BF">铁之影：血猎套装 [COUNTS]<br/></font>
+2116568134||PotP_Preview_Shad_04|<br/>[ICON_PATH]<font color="#9D75BF">铁之影：鸦羽猎人套装 [COUNTS]<br/></font>
+2116568135||PotP_Preview_Shad_05|<br/>[ICON_PATH]<font color="#9D75BF">铁之影：堕落骑士套装 [COUNTS]<br/></font>
+2116568136||PotP_Preview_Shad_06|<br/>[ICON_PATH]<font color="#9D75BF">铁之影：法汉套装 [COUNTS]<br/></font>
+2116568137||PotP_Preview_Shad_07|<br/>[ICON_PATH]<font color="#9D75BF">铁之影：斩首者套装 [COUNTS]<br/></font>
+2116568138||PotP_Preview_Shad_08|<br/>[ICON_PATH]<font color="#9D75BF">铁之影：人斩套装 [COUNTS]<br/></font>
+2116568139||PotP_Preview_Shad_09|<br/>[ICON_PATH]<font color="#9D75BF">铁之影：卡拉套装 [COUNTS]<br/></font>
+2116568140||PotP_Preview_Shad_10|<br/>[ICON_PATH]<font color="#9D75BF">铁之影：猎狮套装 [COUNTS]<br/></font>
+2116568141||PotP_Preview_Shad_11|<br/>[ICON_PATH]<font color="#9D75BF">铁之影：刺客大师套装 [COUNTS]<br/></font>
+2116568142||PotP_Preview_Shad_12|<br/>[ICON_PATH]<font color="#9D75BF">铁之影：老猎人套装 [COUNTS]<br/></font>
+2116568143||PotP_Preview_Shad_13|<br/>[ICON_PATH]<font color="#9D75BF">铁之影：亡魂套装 [COUNTS]<br/></font>
+2116568144||PotP_Preview_Shad_14|<br/>[ICON_PATH]<font color="#9D75BF">铁之影：潜行者套装 [COUNTS]<br/></font>
+2116568145||PotP_Preview_Shad_15|<br/>[ICON_PATH]<font color="#9D75BF">铁之影：泰丰套装 [COUNTS]<br/></font>
+2116568146||PotP_Preview_Shad_16|<br/>[ICON_PATH]<font color="#9D75BF">铁之影：无形猎手套装 [COUNTS]<br/></font>
+2116568147||PotP_Preview_Shad_17|<br/>[ICON_PATH]<font color="#9D75BF">铁之影：西帝斯套装 [COUNTS]<br/></font>
+2116568148||PotP_Preview_Shad_18|<br/>[ICON_PATH]<font color="#9D75BF">铁之影：银剑 [COUNTS]<br/></font>
+2116568149||PotP_Preview_Shad_19|<br/>[ICON_PATH]<font color="#9D75BF">铁之影：钢剑 [COUNTS]<br/></font>
+2116568150||PotP_Preview_Gwent_1|<br/>[ICON_PATH]<font color="#9D75BF">昆特牌：怪物 [COUNTS]<br/></font>
+2116568151||PotP_Preview_Gwent_2|<br/>[ICON_PATH]<font color="#9D75BF">昆特牌：中立牌 [COUNTS]<br/></font>
+2116568152||PotP_Preview_Gwent_3|<br/>[ICON_PATH]<font color="#9D75BF">昆特牌：尼弗迦德帝国 [COUNTS]<br/></font>
+2116568153||PotP_Preview_Gwent_4|<br/>[ICON_PATH]<font color="#9D75BF">昆特牌：北方领域 [COUNTS]<br/></font>
+2116568154||PotP_Preview_Gwent_5|<br/>[ICON_PATH]<font color="#9D75BF">昆特牌：松鼠党 [COUNTS]<br/></font>
+2116568155||PotP_Preview_Gwent_6|<br/>[ICON_PATH]<font color="#9D75BF">昆特牌：史凯利格 [COUNTS]<br/></font>
+2116568156||option_PotP_TrackingGroup_WorldMap_BanditCamp_WhiteOrchard_01|噪鸣桥以北
+2116568157||option_PotP_TrackingGroup_WorldMap_BanditCamp_WhiteOrchard_02|锯木厂以北
+2116568158||option_PotP_TrackingGroup_WorldMap_BanditCamp_WhiteOrchard_03|断桥以南
+2116568159||option_PotP_TrackingGroup_WorldMap_BanditCamp_WhiteOrchard_04|十字路口以西
+2116568160||option_PotP_TrackingGroup_WorldMap_BanditCamp_WhiteOrchard_05|德斯蒙德国王桥以西
+2116568161||option_PotP_TrackingGroup_WorldMap_BanditCamp_WhiteOrchard_06|洗劫村庄以西
+2116568162||option_PotP_TrackingGroup_WorldMap_BanditCamp_Velen_01|贝尼克西南
+2116568163||option_PotP_TrackingGroup_WorldMap_BanditCamp_Velen_02|通往秃山之路以北
+2116568164||option_PotP_TrackingGroup_WorldMap_BanditCamp_Velen_03|十字路口以西
+2116568165||option_PotP_TrackingGroup_WorldMap_BanditCamp_Velen_04|林登维尔以东
+2116568166||option_PotP_TrackingGroup_WorldMap_BanditCamp_Velen_05|莫什赫斯特以北
+2116568167||option_PotP_TrackingGroup_WorldMap_BanditCamp_Velen_06|林登维尔以北
+2116568168||option_PotP_TrackingGroup_WorldMap_BanditCamp_Velen_07|掠夺者之桥以北
+2116568169||option_PotP_TrackingGroup_WorldMap_BanditCamp_Velen_08|恶魔之坑内
+2116568170||option_PotP_TrackingGroup_WorldMap_BanditCamp_Velen_09|十字路口客栈以北
+2116568171||option_PotP_TrackingGroup_WorldMap_BanditCamp_Velen_10|黑枝以东
+2116568172||option_PotP_TrackingGroup_WorldMap_BanditCamp_Velen_11|林中木屋以北
+2116568173||option_PotP_TrackingGroup_WorldMap_BanditCamp_Velen_12|林中木屋以南
+2116568174||option_PotP_TrackingGroup_WorldMap_BanditCamp_Velen_13|难民营地以东
+2116568175||option_PotP_TrackingGroup_WorldMap_BanditCamp_Velen_14|沉船海岸以北
+2116568176||option_PotP_TrackingGroup_WorldMap_BanditCamp_Velen_15|康戴尔以东
+2116568177||option_PotP_TrackingGroup_WorldMap_BanditCamp_Velen_16|康戴尔以南
+2116568178||option_PotP_TrackingGroup_WorldMap_BanditCamp_Velen_17|康戴尔内
+2116568179||option_PotP_TrackingGroup_WorldMap_BanditCamp_Velen_18|康戴尔以北
+2116568180||option_PotP_TrackingGroup_WorldMap_BanditCamp_Velen_19|难民营地西南
+2116568181||option_PotP_TrackingGroup_WorldMap_BanditCamp_Novigrad_01|十字路口以南
+2116568182||option_PotP_TrackingGroup_WorldMap_BanditCamp_Novigrad_02|寡妇岩洞以东
+2116568183||option_PotP_TrackingGroup_WorldMap_BanditCamp_Novigrad_03|埃斯特·泰亚尔以东
+2116568184||option_PotP_TrackingGroup_WorldMap_BanditCamp_Novigrad_04|阿尔内斯以东
+2116568185||option_PotP_TrackingGroup_WorldMap_BanditCamp_Novigrad_05|埃尔德以西
+2116568186||option_PotP_TrackingGroup_WorldMap_BanditCamp_Novigrad_06|基尔凯林废墟内
+2116568187||option_PotP_TrackingGroup_WorldMap_BanditCamp_Novigrad_07|楚策城堡以北
+2116568188||option_PotP_TrackingGroup_WorldMap_BanditCamp_Novigrad_08|鹤岬以东
+2116568189||option_PotP_TrackingGroup_WorldMap_BanditCamp_Novigrad_09|萨拉森农庄西北
+2116568190||option_PotP_TrackingGroup_WorldMap_BanditCamp_Novigrad_10|鲍登东北
+2116568191||option_PotP_TrackingGroup_WorldMap_BanditCamp_Novigrad_11|布伦威奇西北
+2116568192||option_PotP_TrackingGroup_WorldMap_BanditCamp_Novigrad_12|上磨坊以北
+2116568193||option_PotP_TrackingGroup_WorldMap_BanditCamp_Skellige_01|巨人之趾以北
+2116568194||option_PotP_TrackingGroup_WorldMap_BanditCamp_Skellige_02|霍姆斯坦港以北
+2116568195||option_PotP_TrackingGroup_WorldMap_BanditCamp_Skellige_03|兰瓦格以东
+2116568196||option_PotP_TrackingGroup_WorldMap_BanditCamp_Skellige_04|鲸鱼墓地以东
+2116568197||option_PotP_TrackingGroup_WorldMap_BanditCamp_Skellige_05|旧瞭望塔以南
+2116568198||option_PotP_TrackingGroup_WorldMap_BanditCamp_Skellige_06|海中的岛屿
+2116568199||option_PotP_TrackingGroup_WorldMap_BanditCamp_Toussaint_01|阿斯特堡垒废墟以北
+2116568200||option_PotP_TrackingGroup_WorldMap_BanditCamp_Toussaint_02|乌萨尔堡垒废墟以北
+2116568201||option_PotP_TrackingGroup_WorldMap_BanditCamp_Toussaint_03|狐狸谷以北
+2116568202||option_PotP_TrackingGroup_WorldMap_BanditCamp_Toussaint_04|泰尔梅斯宫殿废墟以北
+2116568203||option_PotP_TrackingGroup_WorldMap_BanditCamp_Toussaint_05|阿尔塔赫宫殿废墟东北
+2116568204||option_PotP_TrackingGroup_WorldMap_BanditCamp_Toussaint_06|狐狸谷西北
+2116568205||option_PotP_TrackingGroup_WorldMap_BanditCamp_Toussaint_07|巴桑农场以东
+2116568206||option_PotP_TrackingGroup_WorldMap_BanditCamp_Toussaint_08|阿尔塔赫宫殿废墟以南
+2116568207||option_PotP_TrackingGroup_WorldMap_BanditCamp_Toussaint_09|乌萨尔堡垒废墟以南
+2116568208||option_PotP_TrackingGroup_WorldMap_BanditCamp_Toussaint_10|蒙克兰城堡以南
+2116568209||option_PotP_TrackingGroup_WorldMap_BanditCamp_Toussaint_11|塞德·莱加德竞技场以南
+2116568210||option_PotP_TrackingGroup_WorldMap_BanditCamp_Toussaint_12|银蝾螈客栈以南
+2116568211||option_PotP_TrackingGroup_WorldMap_BanditCamp_Toussaint_13|蒙克兰城堡以西
+2116568212||option_PotP_TrackingGroup_WorldMap_BanditCamp_Toussaint_14|贸易站以西
+2116568213||option_PotP_TrackingGroup_WorldMap_MonsterNests_WhiteOrchard_01|食尸鬼巢穴3：（磨坊）
+2116568214||option_PotP_TrackingGroup_WorldMap_MonsterNests_WhiteOrchard_02|食尸鬼巢穴2：（十字路口）
+2116568215||option_PotP_TrackingGroup_WorldMap_MonsterNests_WhiteOrchard_03|食尸鬼巢穴1：（噪鸣桥）
+2116568216||option_PotP_TrackingGroup_WorldMap_MonsterNests_Velen_01|尼克巢穴：（老家伙采石场）
+2116568217||option_PotP_TrackingGroup_WorldMap_MonsterNests_Velen_02|腐食魔巢穴：（欣德霍尔德）
+2116568218||option_PotP_TrackingGroup_WorldMap_MonsterNests_Velen_03|鹰身女妖巢穴：（欣德霍尔德）
+2116568219||option_PotP_TrackingGroup_WorldMap_MonsterNests_Velen_04|腐食魔巢穴：（乌尔斯腾）
+2116568220||option_PotP_TrackingGroup_WorldMap_MonsterNests_Velen_05|安德莱格巢穴：（乌尔斯腾1）
+2116568221||option_PotP_TrackingGroup_WorldMap_MonsterNests_Velen_06|安德莱格巢穴：（乌尔斯腾2）
+2116568222||option_PotP_TrackingGroup_WorldMap_MonsterNests_Velen_07|食尸鬼巢穴：（渡口1）
+2116568223||option_PotP_TrackingGroup_WorldMap_MonsterNests_Velen_08|食尸鬼巢穴：（渡口2）
+2116568224||option_PotP_TrackingGroup_WorldMap_MonsterNests_Velen_09|食尸鬼巢穴：（石匠村）
+2116568225||option_PotP_TrackingGroup_WorldMap_MonsterNests_Velen_10|食尸鬼巢穴：（焚毁的废墟）
+2116568226||option_PotP_TrackingGroup_WorldMap_MonsterNests_Velen_11|食尸鬼巢穴：（乌鸦窝）
+2116568227||option_PotP_TrackingGroup_WorldMap_MonsterNests_Velen_12|食尸鬼巢穴：（造船匠小屋）
+2116568228||option_PotP_TrackingGroup_WorldMap_MonsterNests_Velen_13|尼克巢穴：（贝尼克）
+2116568229||option_PotP_TrackingGroup_WorldMap_MonsterNests_Velen_14|尼克巢穴：（里尔登庄园1）
+2116568230||option_PotP_TrackingGroup_WorldMap_MonsterNests_Velen_15|尼克巢穴：（里尔登庄园2）
+2116568231||option_PotP_TrackingGroup_WorldMap_MonsterNests_Velen_16|尼克巢穴：（托德拉斯）
+2116568232||option_PotP_TrackingGroup_WorldMap_MonsterNests_Velen_17|飞蜥巢穴：（岩洞1）
+2116568233||option_PotP_TrackingGroup_WorldMap_MonsterNests_Velen_18|飞蜥巢穴：（岩洞2）
+2116568234||option_PotP_TrackingGroup_WorldMap_MonsterNests_Velen_19|溺鬼巢穴：（苦工）
+2116568235||option_PotP_TrackingGroup_WorldMap_MonsterNests_Velen_20|溺鬼巢穴：（通往秃山之路）
+2116568236||option_PotP_TrackingGroup_WorldMap_MonsterNests_Velen_21|腐食魔巢穴：（德拉希姆城堡）
+2116568237||option_PotP_TrackingGroup_WorldMap_MonsterNests_Novigrad_01|叉尾龙巢穴：（维克瞭望塔）
+2116568238||option_PotP_TrackingGroup_WorldMap_MonsterNests_Novigrad_02|尼克巢穴：（猎人小屋）
+2116568239||option_PotP_TrackingGroup_WorldMap_MonsterNests_Novigrad_03|飞蜥巢穴：（德拉肯霍洛前哨）
+2116568240||option_PotP_TrackingGroup_WorldMap_MonsterNests_Novigrad_04|蛛魔巢穴：（加林庄园）
+2116568241||option_PotP_TrackingGroup_WorldMap_MonsterNests_Novigrad_05|尼克巢穴：（布伦威奇1）
+2116568242||option_PotP_TrackingGroup_WorldMap_MonsterNests_Novigrad_06|尼克巢穴：（布伦威奇2）
+2116568243||option_PotP_TrackingGroup_WorldMap_MonsterNests_Skellige_01|溺鬼巢穴：（十字路口）
+2116568244||option_PotP_TrackingGroup_WorldMap_MonsterNests_Skellige_02|海妖巢穴：（十字路口）
+2116568245||option_PotP_TrackingGroup_WorldMap_MonsterNests_Skellige_03|鹰身女妖巢穴：（菲雷斯达尔）
+2116568246||option_PotP_TrackingGroup_WorldMap_MonsterNests_Skellige_04|海妖巢穴：（废弃客栈）
+2116568247||option_PotP_TrackingGroup_WorldMap_MonsterNests_Skellige_05|海妖巢穴：（风之湾）
+2116568248||option_PotP_TrackingGroup_WorldMap_MonsterNests_Toussaint_01|巨型蜈蚣巢穴：（阿斯特堡垒废墟1）
+2116568249||option_PotP_TrackingGroup_WorldMap_MonsterNests_Toussaint_02|巨型蜈蚣巢穴：（阿斯特堡垒废墟2）
+2116568250||option_PotP_TrackingGroup_WorldMap_MonsterNests_Toussaint_03|鹰身女妖巢穴：（里乌-坎前哨）
+2116568251||option_PotP_TrackingGroup_WorldMap_MonsterNests_Toussaint_04|古孢子巢穴：（德拉克鲁瓦伯爵磨坊）
+2116568252||option_PotP_TrackingGroup_WorldMap_MonsterNests_Toussaint_05|基基莫拉巢穴：（邓泰恩城堡）
+2116568253||option_PotP_TrackingGroup_WorldMap_MonsterNests_Toussaint_06|古孢子巢穴：（拉谢隆格母亲公墓）
+2116568254||option_PotP_TrackingGroup_WorldMap_MonsterNests_Toussaint_07|巨型蜈蚣巢穴：（特沙姆·穆特纳废墟）
+2116568255||option_PotP_TrackingGroup_WorldMap_MonsterNests_Toussaint_08|巨型蜈蚣巢穴：（特拉斯塔马拉狩猎小屋）
+2116568256||option_PotP_TrackingGroup_WorldMap_MonsterNests_Toussaint_09|叉尾龙巢穴：（巴桑农场）
+2116568257||option_PotP_TrackingGroup_WorldMap_MonsterNests_Toussaint_10|斯莱扎德巢穴：（乌萨尔堡垒废墟）
+2116568258||option_PotP_TrackingGroup_WorldMap_MonsterDens_Velen_01|食人魔巢穴：（吊死者之树）
+2116568259||option_PotP_TrackingGroup_WorldMap_MonsterDens_Velen_02|吸血鬼巢穴：（屠龙者岩洞）
+2116568260||option_PotP_TrackingGroup_WorldMap_MonsterDens_Novigrad_01|元素生物巢穴：（洞穴）
+2116568261||option_PotP_TrackingGroup_WorldMap_MonsterDens_Novigrad_02|食人魔巢穴：（乌尔斯腾）
+2116568262||option_PotP_TrackingGroup_WorldMap_MonsterDens_Skellige_01|幽灵巢穴：（古老墓穴）
+2116568263||option_PotP_TrackingGroup_WorldMap_MonsterDens_Skellige_02|幽灵巢穴：（凯尔盖伦）
+2116568264||option_PotP_TrackingGroup_WorldMap_MonsterDens_Skellige_03|食尸生物巢穴：（凯尔盖伦）
+2116568265||option_PotP_TrackingGroup_WorldMap_MonsterDens_Skellige_04|食人魔巢穴：（福恩哈拉）
+2116568266||option_PotP_TrackingGroup_WorldMap_MonsterDens_Skellige_05|食人魔巢穴：（法罗岛洞穴）
+2116568267||option_PotP_TrackingGroup_WorldMap_MonsterDens_Skellige_06|幽灵巢穴：（法罗海盗洞穴）
+2116568268||option_PotP_TrackingGroup_WorldMap_MonsterDens_Toussaint_01|诅咒者巢穴：（巴桑农场）
+2116568269||option_PotP_TrackingGroup_WorldMap_MonsterDens_Toussaint_02|诅咒者巢穴：（布鲁姆矿坑）
+2116568270||option_PotP_TrackingGroup_WorldMap_MonsterDens_Toussaint_03|昆虫生物巢穴：（邓泰恩山坡）
+2116568271||option_PotP_TrackingGroup_WorldMap_MonsterDens_Toussaint_04|昆虫生物巢穴：（里乌-坎前哨）
+2116568272||option_PotP_TrackingGroup_WorldMap_MonsterDens_Toussaint_05|吸血鬼巢穴：（巴桑农场）
+2116568273||option_PotP_TrackingGroup_WorldMap_PlacesOfPower_WhiteOrchard_01|伊格尼：磨坊
+2116568274||option_PotP_TrackingGroup_WorldMap_PlacesOfPower_WhiteOrchard_02|亚克席：锯木厂
+2116568275||option_PotP_TrackingGroup_WorldMap_PlacesOfPower_WhiteOrchard_03|阿尔德：磨坊
+2116568276||option_PotP_TrackingGroup_WorldMap_PlacesOfPower_WhiteOrchard_04|昆恩：噪鸣桥
+2116568277||option_PotP_TrackingGroup_WorldMap_PlacesOfPower_WhiteOrchard_05|昆恩：断桥
+2116568278||option_PotP_TrackingGroup_WorldMap_PlacesOfPower_WhiteOrchard_06|亚登：废弃村庄
+2116568279||option_PotP_TrackingGroup_WorldMap_PlacesOfPower_Velen_01|伊格尼：古橡树
+2116568280||option_PotP_TrackingGroup_WorldMap_PlacesOfPower_Velen_02|阿尔德：弗里希洛
+2116568281||option_PotP_TrackingGroup_WorldMap_PlacesOfPower_Velen_03|昆恩：洛恩鲁克
+2116568282||option_PotP_TrackingGroup_WorldMap_PlacesOfPower_Velen_04|昆恩：通往秃山之路
+2116568283||option_PotP_TrackingGroup_WorldMap_PlacesOfPower_Velen_05|亚登：拜路
+2116568284||option_PotP_TrackingGroup_WorldMap_PlacesOfPower_Velen_06|亚登：屠龙者岩洞
+2116568285||option_PotP_TrackingGroup_WorldMap_PlacesOfPower_Novigrad_01|亚克席：阿尔内斯
+2116568286||option_PotP_TrackingGroup_WorldMap_PlacesOfPower_Novigrad_02|伊格尼：选帝侯广场
+2116568287||option_PotP_TrackingGroup_WorldMap_PlacesOfPower_Skellige_01|伊格尼：古老墓穴
+2116568288||option_PotP_TrackingGroup_WorldMap_PlacesOfPower_Skellige_02|伊格尼：斯沃尔拉格
+2116568289||option_PotP_TrackingGroup_WorldMap_PlacesOfPower_Skellige_03|亚克席：十字路口
+2116568290||option_PotP_TrackingGroup_WorldMap_PlacesOfPower_Skellige_04|亚克席：福恩哈拉
+2116568291||option_PotP_TrackingGroup_WorldMap_PlacesOfPower_Skellige_05|阿尔德：红鳃
+2116568292||option_PotP_TrackingGroup_WorldMap_PlacesOfPower_Skellige_06|昆恩：凯尔卓
+2116568293||option_PotP_TrackingGroup_WorldMap_PlacesOfPower_Skellige_07|昆恩：英格瓦之牙
+2116568294||option_PotP_TrackingGroup_WorldMap_PlacesOfPower_Skellige_08|亚登：德鲁伊营地
+2116568295||option_PotP_TrackingGroup_WorldMap_PlacesOfPower_Skellige_09|亚登：哈维肯
+2116568296||option_PotP_TrackingGroup_WorldMap_PlacesOfPower_Toussaint_01|伊格尼：乌萨尔堡垒废墟
+2116568297||option_PotP_TrackingGroup_WorldMap_PlacesOfPower_Toussaint_02|亚克席：里乌-坎前哨
+2116568298||option_PotP_TrackingGroup_WorldMap_PlacesOfPower_Toussaint_03|阿尔德：奥尔滕斯葡萄园
+2116568299||option_PotP_TrackingGroup_WorldMap_PlacesOfPower_Toussaint_04|昆恩：泰尔梅斯宫殿废墟
+2116568300||option_PotP_TrackingGroup_WorldMap_PlacesOfPower_Toussaint_05|亚登：阿尔塔赫宫殿废墟
+2116568301||option_PotP_TrackingGroup_WorldMap_PlacesOfPower_KaerMorhen_01|伊格尼：毁坏的瞭望塔
+2116568302||option_PotP_TrackingGroup_WorldMap_PlacesOfPower_TheSpiral_01|阿尔德：毒气森林
+2116568303||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_WhiteOrchard_01|悲歌桥以南
+2116568304||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_WhiteOrchard_02|洗劫村庄以南
+2116568305||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_WhiteOrchard_03|墓地
+2116568306||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_WhiteOrchard_04|尼弗迦德驻军东南
+2116568307||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_WhiteOrchard_05|锯木厂西北
+2116568308||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Velen_01|被摧毁的堡垒
+2116568309||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Velen_02|被摧毁的堡垒以北
+2116568310||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Velen_03|十字路口西北
+2116568311||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Velen_04|十字路口以西
+2116568312||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Velen_05|废墟塔以东
+2116568313||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Velen_06|石楠镇以东
+2116568314||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Velen_07|黑枝以西
+2116568315||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Velen_08|乌鸦窝以东
+2116568316||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Velen_09|鹰身女妖觅食地以东
+2116568317||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Velen_10|恶魔之坑以南
+2116568318||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Velen_11|渡口西南
+2116568319||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Velen_12|草药师小屋以东远处
+2116568320||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Velen_13|十字路口客栈西北
+2116568321||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Velen_14|沉船海岸西北
+2116568322||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Velen_15|沉船海岸以西
+2116568323||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Velen_16|林中木屋以北
+2116568324||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Velen_17|米德科普斯以南
+2116568325||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Velen_18|屠龙者岩洞以西
+2116568326||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Velen_19|休憩之所以北
+2116568327||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Velen_20|奥莱娜林地以西
+2116568328||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Velen_21|弗里希洛以南远处
+2116568329||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Velen_22|拜路以东
+2116568330||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Velen_23|弗里希洛以南
+2116568331||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Velen_24|赫德尔以东远处
+2116568332||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Novigrad_01|寡妇岩洞以东
+2116568333||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Novigrad_02|欣德霍尔德西北
+2116568334||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Novigrad_03|灯塔西南
+2116568335||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Novigrad_04|阿雷特东北
+2116568336||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Novigrad_05|扬特拉以南
+2116568337||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Novigrad_06|洞穴以北
+2116568338||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Novigrad_07|猎人小屋
+2116568339||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Novigrad_08|鲍登东南
+2116568340||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Novigrad_09|加林庄园东北
+2116568341||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Skellige_01|远东岛屿
+2116568342||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Skellige_02|古老墓穴东南
+2116568343||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Skellige_03|十字路口以西
+2116568344||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Skellige_04|凯尔卓港西南
+2116568345||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Skellige_05|格迪内斯以东
+2116568346||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Skellige_06|布兰达尔以北
+2116568347||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Skellige_07|福恩哈拉东北
+2116568348||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Skellige_08|埃尔弗鲁姆灯塔
+2116568349||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Skellige_09|马林海岸东北
+2116568350||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Skellige_10|荒野海岸以西
+2116568351||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Skellige_11|埃尔弗鲁姆灯塔西北
+2116568352||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Skellige_12|哈维肯西北
+2116568353||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Skellige_13|芙蕾雅花园以南
+2116568354||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Skellige_14|法罗东北的岛屿
+2116568355||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Skellige_15|远西岛屿
+2116568356||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Skellige_16|北部群岛之一
+2116568357||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Skellige_17|北部群岛之二
+2116568358||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Skellige_18|北部群岛之三
+2116568359||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Skellige_19|北部群岛之四
+2116568360||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Skellige_20|北部群岛之五
+2116568361||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Skellige_21|北部群岛之六
+2116568362||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Skellige_22|法罗以北的岛屿
+2116568363||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Toussaint_01|卡斯特尔达恰废弃庄园以东远处
+2116568364||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Toussaint_02|蒙克兰城堡以南
+2116568365||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Toussaint_03|乌萨尔堡垒废墟西北
+2116568366||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Toussaint_04|蒙克兰城堡东南
+2116568367||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Toussaint_05|泰尔梅斯宫殿废墟东南
+2116568368||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Toussaint_06|特拉斯塔马拉狩猎小屋以北
+2116568369||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Toussaint_07|邓泰恩十字路口东南
+2116568370||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Toussaint_08|奥尔滕斯葡萄园东北
+2116568371||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Toussaint_10|狐狸谷西南
+2116568372||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Toussaint_11|鸡蛇兽客栈以南
+2116568373||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Toussaint_12|弗洛维夫以北
+2116568374||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Toussaint_15|贸易站以东
+2116568375||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Toussaint_16|贸易站以南
+2116568376||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Toussaint_17|桑斯雷图尔山谷东北
+2116568377||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_Toussaint_18|格伦瑟农场以西
+2116568378||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_KaerMorhen_01|毁坏的瞭望塔以南
+2116568379||option_PotP_TrackingGroup_WorldMap_GuardedTreasure_KaerMorhen_02|毁坏的瞭望塔以东
+2116568380||option_PotP_TrackingGroup_WorldMap_AbandonedSites_WhiteOrchard_01|锯木厂
+2116568381||option_PotP_TrackingGroup_WorldMap_AbandonedSites_WhiteOrchard_02|废弃村庄以东
+2116568382||option_PotP_TrackingGroup_WorldMap_AbandonedSites_Velen_01|卢尔奇西南
+2116568383||option_PotP_TrackingGroup_WorldMap_AbandonedSites_Velen_02|造船匠小屋
+2116568384||option_PotP_TrackingGroup_WorldMap_AbandonedSites_Velen_03|渡口东南
+2116568385||option_PotP_TrackingGroup_WorldMap_AbandonedSites_Velen_04|恶魔之坑以南
+2116568386||option_PotP_TrackingGroup_WorldMap_AbandonedSites_Velen_05|石匠村以东
+2116568387||option_PotP_TrackingGroup_WorldMap_AbandonedSites_Velen_06|难民营地
+2116568388||option_PotP_TrackingGroup_WorldMap_AbandonedSites_Velen_07|绞刑架巷以西
+2116568389||option_PotP_TrackingGroup_WorldMap_AbandonedSites_Velen_08|康多伊尔以北
+2116568390||option_PotP_TrackingGroup_WorldMap_AbandonedSites_Velen_09|奥莱娜林地
+2116568391||option_PotP_TrackingGroup_WorldMap_AbandonedSites_Velen_10|拜路以南
+2116568392||option_PotP_TrackingGroup_WorldMap_AbandonedSites_Velen_11|埃斯特·泰亚尔以东远处
+2116568393||option_PotP_TrackingGroup_WorldMap_AbandonedSites_Velen_12|赫德尔
+2116568394||option_PotP_TrackingGroup_WorldMap_AbandonedSites_Novigrad_01|孤立小屋东北
+2116568395||option_PotP_TrackingGroup_WorldMap_AbandonedSites_Novigrad_02|布伦威奇以南
+2116568396||option_PotP_TrackingGroup_WorldMap_AbandonedSites_Novigrad_03|鲍登西南
+2116568397||option_PotP_TrackingGroup_WorldMap_AbandonedSites_Novigrad_04|鹤岬
+2116568398||option_PotP_TrackingGroup_WorldMap_AbandonedSites_Skellige_01|兰瓦格东北
+2116568399||option_PotP_TrackingGroup_WorldMap_AbandonedSites_Skellige_02|松德以南
+2116568400||option_PotP_TrackingGroup_WorldMap_AbandonedSites_Skellige_03|卢尔森
+2116568401||option_PotP_TrackingGroup_WorldMap_AbandonedSites_Skellige_04|废弃客栈
+2116568402||option_PotP_TrackingGroup_WorldMap_AbandonedSites_Skellige_05|孤立小屋
+2116568403||option_PotP_TrackingGroup_WorldMap_AbandonedSites_Toussaint_01|卡斯特尔达恰废弃庄园西南
+2116568404||option_PotP_TrackingGroup_WorldMap_AbandonedSites_Toussaint_02|巴桑农场
+2116568405||option_PotP_TrackingGroup_WorldMap_AbandonedSites_Toussaint_03|奥尔滕斯葡萄园以南
+2116568406||option_PotP_TrackingGroup_WorldMap_AbandonedSites_Toussaint_04|阿斯特堡垒废墟西南
+2116568407||option_PotP_TrackingGroup_WorldMap_AbandonedSites_Toussaint_05|舒舒特洞穴以西
+2116568408||option_PotP_TrackingGroup_WorldMap_AbandonedSites_Toussaint_06|狐狸谷
+2116568409||option_PotP_TrackingGroup_WorldMap_AbandonedSites_Toussaint_07|银蝾螈客栈
+2116568410||option_PotP_TrackingGroup_WorldMap_AbandonedSites_Toussaint_08|科罗纳塔葡萄园以东
+2116568411||option_PotP_TrackingGroup_WorldMap_AbandonedSites_Toussaint_09|比武场以西远处
+2116568412||option_PotP_TrackingGroup_WorldMap_AbandonedSites_Toussaint_10|拉韦洛城堡葡萄园以西
+2116568413||option_PotP_TrackingGroup_WorldMap_AbandonedSites_Toussaint_11|特沙姆·穆特纳废墟西北
+2116568414||option_PotP_TrackingGroup_WorldMap_PlayerStashes_WhiteOrchard_01|白果园客栈
+2116568415||option_PotP_TrackingGroup_WorldMap_PlayerStashes_WhiteOrchard_02|尼弗迦德驻军
+2116568416||option_PotP_TrackingGroup_WorldMap_PlayerStashes_Velen_01|乌鸦窝
+2116568417||option_PotP_TrackingGroup_WorldMap_PlayerStashes_Velen_02|恶魔之坑
+2116568418||option_PotP_TrackingGroup_WorldMap_PlayerStashes_Velen_03|十字路口客栈
+2116568419||option_PotP_TrackingGroup_WorldMap_PlayerStashes_Velen_04|凯拉·梅兹的家
+2116568420||option_PotP_TrackingGroup_WorldMap_PlayerStashes_Velen_05|尼弗迦德军「中央」集团军营地
+2116568421||option_PotP_TrackingGroup_WorldMap_PlayerStashes_Velen_06|里尔登庄园
+2116568422||option_PotP_TrackingGroup_WorldMap_PlayerStashes_Novigrad_01|哈托利工坊
+2116568423||option_PotP_TrackingGroup_WorldMap_PlayerStashes_Novigrad_02|孤立小屋
+2116568424||option_PotP_TrackingGroup_WorldMap_PlayerStashes_Novigrad_03|牛堡铸甲师
+2116568425||option_PotP_TrackingGroup_WorldMap_PlayerStashes_Novigrad_04|迷迭香与百里香
+2116568426||option_PotP_TrackingGroup_WorldMap_PlayerStashes_Novigrad_05|符文匠工坊
+2116568427||option_PotP_TrackingGroup_WorldMap_PlayerStashes_Novigrad_06|泰莫利亚游击队藏身处
+2116568428||option_PotP_TrackingGroup_WorldMap_PlayerStashes_Skellige_01|格雷米斯特的实验室（大史凯利格）
+2116568429||option_PotP_TrackingGroup_WorldMap_PlayerStashes_Skellige_02|哈维肯（法罗）
+2116568430||option_PotP_TrackingGroup_WorldMap_PlayerStashes_Skellige_03|凯尔穆雷（大史凯利格）
+2116568431||option_PotP_TrackingGroup_WorldMap_PlayerStashes_Skellige_04|拉尔维克（欣达斯菲尔）
+2116568432||option_PotP_TrackingGroup_WorldMap_PlayerStashes_Skellige_05|马林海岸（乌德维克）
+2116568433||option_PotP_TrackingGroup_WorldMap_PlayerStashes_Skellige_06|新港客栈（大史凯利格）
+2116568434||option_PotP_TrackingGroup_WorldMap_PlayerStashes_Skellige_07|斯沃尔拉格村（斯派克罗格）
+2116568435||option_PotP_TrackingGroup_WorldMap_PlayerStashes_Skellige_08|乌利亚拉港（安史凯利格）
+2116568436||option_PotP_TrackingGroup_WorldMap_PlayerStashes_Toussaint_01|阿尔代索采石场
+2116568437||option_PotP_TrackingGroup_WorldMap_PlayerStashes_Toussaint_02|拉韦洛城堡
+2116568438||option_PotP_TrackingGroup_WorldMap_PlayerStashes_Toussaint_03|白乌鸦葡萄园
+2116568439||option_PotP_TrackingGroup_WorldMap_PlayerStashes_Toussaint_04|弗朗科拉尔
+2116568440||option_PotP_TrackingGroup_WorldMap_PlayerStashes_Toussaint_05|拉扎尔·拉法格的工坊
+2116568441||option_PotP_TrackingGroup_WorldMap_PlayerStashes_KaerMorhen_01|凯尔莫罕主厅
+2116568442||option_PotP_TrackingGroup_WorldMap_PlayerStashes_KaerMorhen_02|毁坏的瞭望塔
+2116568443||option_PotP_TrackingGroup_WorldMap_PlayerStashes_Vizima_01|叶奈法的书房
+2116568444||option_PotP_TrackingGroup_WorldMap_PersonsInDistress_Velen_01|绞刑架巷以西
+2116568445||option_PotP_TrackingGroup_WorldMap_PersonsInDistress_Velen_02|林登维尔以北
+2116568446||option_PotP_TrackingGroup_WorldMap_PersonsInDistress_Velen_03|吊死者之树以北
+2116568447||option_PotP_TrackingGroup_WorldMap_PersonsInDistress_Velen_04|十字路口以东
+2116568448||option_PotP_TrackingGroup_WorldMap_PersonsInDistress_Velen_05|强盗营地
+2116568449||option_PotP_TrackingGroup_WorldMap_PersonsInDistress_Velen_06|维克瞭望塔西北
+2116568450||option_PotP_TrackingGroup_WorldMap_PersonsInDistress_Skellige_01|布兰达尔以南
+2116568451||option_PotP_TrackingGroup_WorldMap_PersonsInDistress_Skellige_02|费尔伦德西北
+2116568452||option_PotP_TrackingGroup_WorldMap_PersonsInDistress_Toussaint_01|乌萨尔堡垒废墟以南
+2116568453||option_PotP_TrackingGroup_WorldMap_PersonsInDistress_Toussaint_02|阿尔塔赫宫殿废墟
+2116568454||option_PotP_TrackingGroup_WorldMap_PersonsInDistress_Toussaint_03|贸易站东北
+2116568455||option_PotP_TrackingGroup_WorldMap_PersonsInDistress_Toussaint_04|狐狸谷西南
+2116568456||option_PotP_TrackingGroup_WorldMap_PersonsInDistress_Toussaint_05|泰尔梅斯宫殿废墟东北
+2116568457||option_PotP_TrackingGroup_WorldMap_DistressedKnights_Toussaint_01|蒙克兰城堡以西
+2116568458||option_PotP_TrackingGroup_WorldMap_DistressedKnights_Toussaint_02|塞德·莱加德竞技场以南
+2116568459||option_PotP_TrackingGroup_WorldMap_DistressedKnights_Toussaint_03|狐狸谷以北
+2116568460||option_PotP_TrackingGroup_WorldMap_HanseBases_Toussaint_01|蒙克兰城堡
+2116568461||option_PotP_TrackingGroup_WorldMap_HanseBases_Toussaint_02|狐狸谷西北
+2116568462||option_PotP_TrackingGroup_WorldMap_HanseBases_Toussaint_03|阿尔塔赫宫殿废墟西北
+2116568463||option_PotP_TrackingGroup_WorldMap_InfestedVineyards_Toussaint_01|邓泰恩城堡以南
+2116568464||option_PotP_TrackingGroup_WorldMap_InfestedVineyards_Toussaint_02|邓泰恩山坡
+2116568465||option_PotP_TrackingGroup_WorldMap_InfestedVineyards_Toussaint_03|桑斯雷图尔山谷以西
+2116568466||option_PotP_TrackingGroup_WorldMap_InfestedVineyards_Toussaint_04|科罗纳塔葡萄园
+2116568467||option_PotP_TrackingGroup_WorldMap_InfestedVineyards_Toussaint_05|贝尔加德葡萄园
+2116568468||option_PotP_TrackingGroup_RandomEvents_Velen_01|任凭陌生人摆布
+2116568469||option_PotP_TrackingGroup_RandomEvents_Velen_02|商队遇袭
+2116568470||option_PotP_TrackingGroup_RandomEvents_Velen_03|巨魔桥渡口
+2116568471||option_PotP_TrackingGroup_RandomEvents_Velen_04|林登维尔渡口
+2116568472||option_PotP_TrackingGroup_RandomEvents_Velen_05|致命渡口
+2116568473||option_PotP_TrackingGroup_RandomEvents_Velen_06|有种就来！
+2116568474||option_PotP_TrackingGroup_RandomEvents_Velen_07|骚扰巨魔
+2116568475||option_PotP_TrackingGroup_RandomEvents_Velen_08|拦路抢劫
+2116568476||option_PotP_TrackingGroup_RandomEvents_Velen_09|劫匪的藏货
+2116568477||option_PotP_TrackingGroup_RandomEvents_Velen_10|石楠镇劫掠者
+2116568478||option_PotP_TrackingGroup_RandomEvents_Velen_11|老家伙采石场劫掠者
+2116568479||option_PotP_TrackingGroup_RandomEvents_Velen_12|托德拉斯劫掠者
+2116568480||option_PotP_TrackingGroup_RandomEvents_Velen_13|人类最好的朋友
+2116568481||option_PotP_TrackingGroup_RandomEvents_Velen_14|感恩的商人
+2116568482||option_PotP_TrackingGroup_RandomEvents_Novigrad_01|热烈欢迎
+2116568483||option_PotP_TrackingGroup_RandomEvents_Novigrad_02|任凭陌生人摆布
+2116568484||option_PotP_TrackingGroup_RandomEvents_Novigrad_03|醉汉暴徒
+2116568485||option_PotP_TrackingGroup_RandomEvents_Novigrad_04|女仆比尔贝里的守护者
+2116568486||option_PotP_TrackingGroup_RandomEvents_Novigrad_05|没吸取的教训
+2116568487||option_PotP_TrackingGroup_RandomEvents_Novigrad_06|因果报应
+2116568488||option_PotP_TrackingGroup_RandomEvents_Novigrad_07|别信小孩
+2116568489||option_PotP_TrackingGroup_RandomEvents_Novigrad_08|染坑的种族主义者
+2116568490||option_PotP_TrackingGroup_RandomEvents_Novigrad_09|诺维格瑞的种族主义者
+2116568491||option_PotP_TrackingGroup_RandomEvents_Novigrad_10|夜中陌生人
+2116568492||option_PotP_TrackingGroup_RandomEvents_Novigrad_11|遇险的娼妓
+2116568493||option_PotP_TrackingGroup_RandomEvents_Novigrad_12|可疑的勒索
+2116568494||option_PotP_TrackingGroup_RandomEvents_Novigrad_13|仇恨之火
+2116568495||option_PotP_TrackingGroup_RandomEvents_Novigrad_14|最最真正的鸡蛇兽
+2116568496||option_PotP_TrackingGroup_RandomEvents_Novigrad_15|通行费
+2116568497||option_PotP_TrackingGroup_RandomEvents_Novigrad_16|猎巫人突袭
+2116568498||option_PotP_TrackingGroup_RandomEvents_Novigrad_17|又一笔通行费
+2116568499||option_PotP_TrackingGroup_RandomEvents_Novigrad_18|最后的通行费
+2116568500||option_PotP_TrackingGroup_RandomEvents_Novigrad_19|伏击
+2116568501||option_PotP_TrackingGroup_RandomEvents_Novigrad_20|火刑架上的法师
+2116568502||option_PotP_TrackingGroup_RandomEvents_Skellige_01|野性的呼唤
+2116568503||option_PotP_TrackingGroup_RandomEvents_Skellige_02|放屁的巨魔
+2116568504||option_PotP_TrackingGroup_RandomEvents_Skellige_03|海妖的呼唤
+2116568505||option_PotP_TrackingGroup_RandomEvents_Skellige_04|甜蜜诱饵
+2116568506||option_PotP_TrackingGroup_RandomEvents_Skellige_05|赫姆达尔四相
+2116568507||option_PotP_TrackingGroup_RandomEvents_Skellige_06|我好苦
+2116568508||option_PotP_TrackingGroup_RandomEvents_Skellige_07|尤斯蒂安娜受扰
+2116568509||option_PotP_TrackingGroup_RandomEvents_KaerMorhen_01|回声之径
+2116568510||ProgressOnThePath_Default_MapPin_Name|随机事件
+2116568511||ProgressOnThePath_Default_MapPin_Description|此地点有一个随机事件
+2116568512||PotP_Event_AtTheMercyOfStrangers_1_NG_Description|<font color="#D7D23A">~ 任凭陌生人摆布 ~</font><br/>调查呼救声
+2116568513||PotP_Event_AtTheMercyOfStrangers_2_NG_Description|<font color="#D7D23A">~ 任凭陌生人摆布 ~</font><br/>与约翰·维尔登交谈
+2116568514||PotP_Event_CaravanAttack_NG_1_Description|<font color="#D7D23A">~ 商队遇袭 ~</font><br/>这里传来一阵骚动声
+2116568515||PotP_Event_CaravanAttack_NG_2_Description|<font color="#D7D23A">~ 感恩的商人 ~</font><br/>乌鸦窝来了一位熟悉的面孔，或许值得一去。
+2116568516||PotP_Event_DeadlyCrossing_1_NG_Description|<font color="#D7D23A">~ 林登维尔渡口 ~</font><br/>最近这里有人见到劫掠者
+2116568517||PotP_Event_DeadlyCrossing_2_NG_Description|<font color="#D7D23A">~ 致命渡口 ~</font><br/>最近这里有人见到劫掠者
+2116568518||PotP_Event_DeadlyCrossing_3_NG_Description|<font color="#D7D23A">~ 巨魔桥渡口 ~</font><br/>付过路费，或另寻过河之法
+2116568519||PotP_Event_FaceMeIfYouDare_1_NG_Description|<font color="#D7D23A">~ 有种就来！ ~</font><br/>与挑战者交谈
+2116568520||PotP_Event_FaceMeIfYouDare_2_NG_Description|<font color="#D7D23A">~ 女仆比尔贝里的守护者 ~</font><br/>与罗恩维德交谈
+2116568521||PotP_Event_FaceMeIfYouDare_3_NG_Description|<font color="#D7D23A">~ 没吸取的教训 ~</font><br/>与罗恩维德和他的朋友交谈
+2116568522||PotP_Event_HarassingATroll_NG_Description|<font color="#D7D23A">~ 骚扰巨魔 ~</font><br/>帮巨魔杀死尼克
+2116568523||PotP_Event_HighwayRobbery_NG_Description|<font color="#D7D23A">~ 拦路抢劫 ~</font><br/>从强盗袭击中救下商人
+2116568524||PotP_Event_HighwaymansCache_NG_Description|<font color="#D7D23A">~ 劫匪的藏货 ~</font><br/>与强盗谈过桥的事
+2116568525||PotP_Event_LootersHeatherton_NG_Description|<font color="#D7D23A">~ 石楠镇劫掠者 ~</font><br/>与劫掠者对质
+2116568526||PotP_Event_LootersCodgersQuarry_NG_Description|<font color="#D7D23A">~ 老家伙采石场劫掠者 ~</font><br/>与劫掠者对质
+2116568527||PotP_Event_LootersToderas_NG_Description|<font color="#D7D23A">~ 托德拉斯劫掠者 ~</font><br/>与劫掠者对质
+2116568528||PotP_Event_MansBestFriend_NG_Description|<font color="#D7D23A">~ 人类最好的朋友 ~</font><br/>从野狗口中救下孩子们
+2116568529||PotP_Event_AWarmWelcome_NG_Description|<font color="#D7D23A">~ 热烈欢迎 ~</font><br/>接近难民
+2116568530||PotP_Event_DrunkenRabble_NG_Description|<font color="#D7D23A">~ 醉汉暴徒 ~</font><br/>接近醉酒的屠夫
+2116568531||PotP_Event_KarmicJustice_NG_Description|<font color="#D7D23A">~ 因果报应 ~</font><br/>与精灵对质（21:00-4:00）
+2116568532||PotP_Event_NeverTrustChildren_NG_Description|<font color="#D7D23A">~ 别信小孩 ~</font><br/>与哭泣的孩子交谈
+2116568533||PotP_Event_RacistsOfNovigradFC_NG_Description|<font color="#D7D23A">~ 染坑的种族主义者 ~</font><br/>与骚扰精灵的人对质
+2116568534||PotP_Event_RacistsOfNovigradHS_NG_Description|<font color="#D7D23A">~ 诺维格瑞的种族主义者 ~</font><br/>与骚扰精灵的人对质
+2116568535||PotP_Event_StrangersInTheNight_NG_Description|<font color="#D7D23A">~ 夜中陌生人 ~</font><br/>与三名男子交谈
+2116568536||PotP_Event_StrumpetInDistress_NG_Description|<font color="#D7D23A">~ 遇险的娼妓 ~</font><br/>介入争吵的两人
+2116568537||PotP_Event_SuspiciousShakedown_NG_Description|<font color="#D7D23A">~ 可疑的勒索 ~</font><br/>与骚扰商人的强盗对质
+2116568538||PotP_Event_TheFlameOfHatred_NG_1_Description|<font color="#D7D23A">~ 仇恨之火 ~</font><br/>与神父交谈
+2116568539||PotP_Event_TheFlameOfHatred_NG_2_Description|<font color="#D7D23A">~ 伏击 ~</font><br/>调查此地有强盗的传闻
+2116568540||PotP_Event_TheMostTruestOfBasilisks_NG_Description|<font color="#D7D23A">~ 最最真正的鸡蛇兽 ~</font><br/>查探驯兽师和他的「鸡蛇兽」
+2116568541||PotP_Event_ThePriceOfPassage_NG_1_Description|<font color="#D7D23A">~ 通行费 ~</font><br/>接近瑞达尼亚士兵
+2116568542||PotP_Event_ThePriceOfPassage_NG_2_Description|<font color="#D7D23A">~ 又一笔通行费 ~</font><br/>接近瑞达尼亚士兵
+2116568543||PotP_Event_ThePriceOfPassage_NG_3_Description|<font color="#D7D23A">~ 最后的通行费 ~</font><br/>接近瑞达尼亚士兵
+2116568544||PotP_Event_WitchHunterRaids_NG_Description|<font color="#D7D23A">~ 猎巫人突袭 ~</font><br/>干预对法师的逮捕
+2116568545||PotP_Event_CallOfTheWild_NG_Description|<font color="#D7D23A">~ 野性的呼唤 ~</font><br/>调查此地出现狼人的目击报告（21:00-5:00）
+2116568546||PotP_Event_FartingTrolls_NG_Description|<font color="#D7D23A">~ 放屁的巨魔 ~</font><br/>据说这个洞穴附近有奇怪的声音和气味
+2116568547||PotP_Event_SirensCall_NG_Description|<font color="#D7D23A">~ 海妖的呼唤 ~</font><br/>保护那名男子免受海妖袭击
+2116568548||PotP_Event_SweetBait_NG_Description|<font color="#D7D23A">~ 甜蜜诱饵 ~</font><br/>与惊慌的孩子交谈
+2116568549||PotP_Event_TheFourFacesOfHemdall_NG_Description|<font color="#D7D23A">~ 赫姆达尔四相 ~</font><br/>与封锁神龛通道的海盗对质
+2116568550||PotP_Event_WoeIsMe_NG_Description|<font color="#D7D23A">~ 我好苦 ~</font><br/>帮助桥上受伤的农民
+2116568551||PotP_Event_YustiannaDisturbed_NG_Description|<font color="#D7D23A">~ 尤斯蒂安娜受扰 ~</font><br/>据说有强盗在此出没
+2116568552||PotP_Event_TrailOfEchoes_NG_Description|<font color="#D7D23A">~ 回声之径 ~</font><br/>调查山中的古老洞穴
+2116568553||PotP_Event_MageAtTheStake_NG_Description|<font color="#D7D23A">~ 火刑架上的法师 ~</font><br/>把法师从火刑架上救下
+2116569436||potp_lore_PotP_TrackingGroup_RandomEvents_Velen_01|杰洛特走在穆尔布里代尔通往泥犁的大路上，听见芦苇丛中传来绝望的呼救声。猎魔人朝芦苇望去，却只看见几只溺鬼。他还从未见过溺鬼呼救，便四下寻找声音的主人。
+2116569437||potp_lore_PotP_TrackingGroup_RandomEvents_Velen_02|杰洛特跋涉穿过威伦灰岩地区沼泽遍布、饱受战火的荒野，在平日只有怪物出没的地方听见远处传来喊叫与刀剑相击声。他一向好奇，决定前去查看。
+2116569438||potp_lore_PotP_TrackingGroup_RandomEvents_Velen_03|有一次在威伦，杰洛特要前往目的地，必须经过一座叫巨魔桥的桥。众所周知，杰洛特的生活里没有一件事能平平淡淡地办成，连最寻常的小事也不例外。三个强盗升起了吊桥，向每个想过桥的人索要过路费。有意见或没钱的人，要么游过去，要么挨一顿揍。
+2116569439||potp_lore_PotP_TrackingGroup_RandomEvents_Velen_04|杰洛特骑马经过林登维尔桥时，看到意想不到的景象。几天前还有几队尼弗迦德士兵在此扎营，如今地上只剩腐烂的尸体。三个衣衫褴褛的人正在一具具翻找尸体。
+2116569440||potp_lore_PotP_TrackingGroup_RandomEvents_Velen_05|在驼背沼泽不远处，杰洛特有幸撞上一伙强盗。这在威伦这一带并不稀奇，可惜他们当天已经干完了脏活。男男女女的尸体躺在他们脚边。杰洛特这一生已不是第一次自问：他还要再当一次复仇者吗？
+2116569441||potp_lore_PotP_TrackingGroup_RandomEvents_Velen_06|在乌鸦窝不远处，杰洛特遇到一个年轻人。那人用傲慢的嗓音喝令他停下。
+2116569442||potp_lore_PotP_TrackingGroup_RandomEvents_Velen_07|杰洛特在森林里撞见非常古怪的一幕——一只巨魔正与一群尼克扭打。他心想，是该帮弱势的一方拉平局势，还是让怪物们自己了断这场争执。
+2116569443||potp_lore_PotP_TrackingGroup_RandomEvents_Velen_08|在乌鸦窝以南，杰洛特看到不堪的一幕。强盗绑了一个像是商人的人，那人正拼命呼救。杰洛特指望这商人的货物里有稀有的制作图纸或藏宝图，便赶去救他。
+2116569444||potp_lore_PotP_TrackingGroup_RandomEvents_Velen_09|杰洛特想从造船匠小屋附近的桥过河，却被几个衣衫褴褛的家伙粗暴拦下。这些家伙可不是这一带第一批聪明人，他们想收取过路费，才肯放人过到河对岸。
+2116569445||potp_lore_PotP_TrackingGroup_RandomEvents_Velen_10|在通往石楠镇的路上，杰洛特遇到五个正在搜刮阵亡者尸体的男人。他走近后，那些人的手都挪向剑柄，并客客气气地请他离开。
+2116569446||potp_lore_PotP_TrackingGroup_RandomEvents_Velen_11|有一次在灰岩地区，杰洛特来到一座废弃采石场。我听见有人问：他为何总去这些荒无人烟的地方？多半是藏宝图引他去的。他很快发现，自己并非这里唯一的来客——一伙武装分子占据了此处，地上散落着尸体。
+2116569447||potp_lore_PotP_TrackingGroup_RandomEvents_Velen_12|杰洛特一路下行，来到一个彻底被毁的村庄。此地一片狼藉，村民成片死去。前方不远处，两伙人正在激烈争吵。
+2116569448||potp_lore_PotP_TrackingGroup_RandomEvents_Velen_13|杰洛特骑马穿过潮湿而饱受战火的灰岩地区，碰上一座摇摇欲坠的旧茅屋。一只嗜血的野狗疯狂嚎叫，抓挠着门想闯进去。杰洛特确信里面有人。
+2116569449||potp_lore_PotP_TrackingGroup_RandomEvents_Velen_14|过了些时日，杰洛特回到乌鸦窝，骑马进村时听见有人用熟悉的嗓音喊他。那是安塞尔姆，他先前从自家护卫手中救下的商人。
+2116569450||potp_lore_PotP_TrackingGroup_RandomEvents_Novigrad_01|在诺维格瑞城外的古斯特菲尔德，杰洛特遇到几个疲惫的瑞达尼亚卫兵和一群神情绝望的农民。一些农民跪在地上哀求，一些卫兵则像是手痒想拔刀。杰洛特犹豫了一阵，是否要插手这件显然与他无关的事。
+2116569451||potp_lore_PotP_TrackingGroup_RandomEvents_Novigrad_02|又过了些时日，杰洛特行经诺维格瑞郊外的草丘一带，听见约翰·维尔登的声音向他招呼。约翰和一伙逃兵得意地站在难民尸体之间——正是那些把他丢在河岸上的难民。约翰急于酬谢杰洛特的帮助。
+2116569452||potp_lore_PotP_TrackingGroup_RandomEvents_Novigrad_03|在金鲟客栈附近，杰洛特遇到几个花光了钱、却还没喝够的酒客。他还没眨眼的工夫，这些醉汉就挡在他面前搭起话来。
+2116569453||potp_lore_PotP_TrackingGroup_RandomEvents_Novigrad_04|几天后，在通往诺维格瑞的路上，一张熟悉的面孔再次拦在杰洛特面前。罗恩维德举着一面几乎拿不稳的盾牌，向猎魔人提出再战。
+2116569454||potp_lore_PotP_TrackingGroup_RandomEvents_Novigrad_05|罗恩维德果然守信，几天后在诺维格瑞城中第三次挡住杰洛特的去路。他带着两个武装手下，急于最终证明自己的价值。
+2116569455||potp_lore_PotP_TrackingGroup_RandomEvents_Novigrad_06|半夜漫步穿过远角时，杰洛特听见一条阴暗小巷里传来骚动。走近一看，眼前出现了出人意料的场面。是几个精灵把一个人类逼到了角落，而不是相反，还扬言要取他性命。
+2116569456||potp_lore_PotP_TrackingGroup_RandomEvents_Novigrad_07|杰洛特闲步穿过诺维格瑞臭名昭著的贫民区碎屑区，看见一个哭泣的男孩。他刚想问怎么了，孩子含混地嘟囔了几句，恳求杰洛特跟他走。
+2116569457||potp_lore_PotP_TrackingGroup_RandomEvents_Novigrad_08|在诺维格瑞杂居的郊区远角，杰洛特撞见几个男人和精灵之间不愉快的争执。他进城不久，却已对走到哪里都弥漫的种族歧视气氛感到厌烦。
+2116569458||potp_lore_PotP_TrackingGroup_RandomEvents_Novigrad_09|杰洛特漫步在诺维格瑞熙攘的街道上，注意到两名男子和一位女精灵在争吵。那位精灵女士显然并不乐意与他们为伴。
+2116569459||potp_lore_PotP_TrackingGroup_RandomEvents_Novigrad_10|有人曾告诉杰洛特，路上的人要互相照应。他骑马穿过古斯特菲尔德时想起这句话，看见一群怎么看都不搭的人围坐在路边的篝火旁。
+2116569460||potp_lore_PotP_TrackingGroup_RandomEvents_Novigrad_11|杰洛特走过诺维格瑞的港口区，听着海鸥的聒噪，不悦地目睹一个男人粗暴对待占着街角的「女士」。
+2116569461||potp_lore_PotP_TrackingGroup_RandomEvents_Novigrad_12|出于只有他自己知道的原因，杰洛特有一次在诺维格瑞走进一条阴暗的后巷。几个流氓正在抢劫一个商人；从衣着看，那商人多半是走错了路，来到荣耀巷，随即惹上了麻烦。
+2116569462||potp_lore_PotP_TrackingGroup_RandomEvents_Novigrad_13|那段时间在诺维格瑞，几乎每个角落都有人在宣扬某种信仰或主张，有神职人员也有疯子。杰洛特对说教者一贯的态度是置之不理，但这次那人却直接冲他开口。
+2116569463||potp_lore_PotP_TrackingGroup_RandomEvents_Novigrad_14|牛堡城外出现了真正奇妙的景象。一群瑞达尼亚卫兵围着一个笼子，里面传来咆哮与嘶嘶声。一个衣着考究的瑞达尼亚人像是主持人。杰洛特用胳膊肘挤过人群，想看看笼里关着什么。
+2116569464||potp_lore_PotP_TrackingGroup_RandomEvents_Novigrad_15|牛堡是人类文明与智慧的摇篮，过去满是学生与自由思想者。仁厚的拉多维德国王接管后，这里改被瑞达尼亚士兵挤满。杰洛特因事进城，没多久就被两名巡兵拦住。他们给他两个选择——交战争税，或以间谍罪入狱。杰洛特很清楚，这些狂热的士兵收的并非真正的税，而是拿去炼金术客栈请晚上那一轮酒。
+2116569465||potp_lore_PotP_TrackingGroup_RandomEvents_Novigrad_16|杰洛特看见两名猎巫人在远角砸开一扇门强行闯入，那里只有非人类和穷人居住。他忍不住想弄清究竟。
+2116569466||potp_lore_PotP_TrackingGroup_RandomEvents_Novigrad_17|过了些时日，杰洛特途经牛堡前往下一个委托。在诺维格瑞城门附近，他又被那几个贪婪的卫兵拦下。又到了交下一期战争税的时候。
+2116569467||potp_lore_PotP_TrackingGroup_RandomEvents_Novigrad_18|杰洛特若真以为事情到此为止，那就大错特错了。他刚再次来到牛堡附近，那对倒霉的搭档就从屋后跳出来，走近我们的主角，打算为告发之事教训他一顿。
+2116569468||potp_lore_PotP_TrackingGroup_RandomEvents_Novigrad_19|几天后，两名猎巫人找上杰洛特。他早已忘了与神父的那件事，可原来那神父因他冒犯宗教感情而向猎巫人告了密。杰洛特被要求交出武器，随他们回总部受审。
+2116569477||potp_lore_PotP_TrackingGroup_RandomEvents_Novigrad_20|杰洛特在诺维格瑞街头游荡，遇到一群猎巫人围在火刑架旁，引火物已经点着。绑在上面、显然并不喜欢这份温热的是张熟面孔——莫里茨·迪芬特尔，维吉布德舞会上的那位法师，他宁愿留在城里，也不肯被特莉丝这种瘸鸭子带出去。莫里茨非但没向猎魔人求救，反而尖声对猎巫人喊：该烧的是杰洛特。
+2116569469||potp_lore_PotP_TrackingGroup_RandomEvents_Skellige_01|半夜在森林里散步可能很危险，在史凯利杰更是加倍危险。有一回在阿林比约恩村附近，杰洛特的夜晚被一阵不停的嚎叫搅乱。随后扑来的白狼群已经够糟，一只乌尔夫海丁也加入了战局。
+2116569470||potp_lore_PotP_TrackingGroup_RandomEvents_Skellige_02|在霍姆斯坦以北，杰洛特发现一处洞口，他手上所有从史凯利杰商人那里买来的地图都没标出这里。他还没踏进去，就闻到一股怪味，像是臭鸡蛋和放了一个月的腐肉混在一起，从洞里飘出来。往洞穴深处走，气味越来越浓，还伴着一阵阵声响——有人在放屁。
+2116569471||potp_lore_PotP_TrackingGroup_RandomEvents_Skellige_03|在宁静的松德村以北景色如画的地方，杰洛特的旅程被一群横冲直撞、似乎无人看管的羊打断。猎魔人没走多远就找到了原因——约十步之外，可怜的牧羊人正被两只嗜血的海妖袭击。
+2116569472||potp_lore_PotP_TrackingGroup_RandomEvents_Skellige_04|在通往阿林比约恩的路上，杰洛特看见一个孤零零的孩子站在路中央，朝他挥手。杰洛特一问，男孩说他父亲遭了熊袭，受伤躺在林子里。杰洛特赶往出事地点，看看能帮上什么忙。
+2116569473||potp_lore_PotP_TrackingGroup_RandomEvents_Skellige_05|有一次在岩石岛屿法罗，杰洛特在英雄赫姆达尔的神龛前停下歇脚。然而通往纪念碑的路被三个海盗挡住，他们正与一位老人激烈争吵。从杰洛特听到的片段看，老人是朝圣者，想在神龛祈祷，海盗却索要过路钱才肯放行。
+2116569474||potp_lore_PotP_TrackingGroup_RandomEvents_Skellige_06|杰洛特骑马经过菲雷斯达尔以北一座半塌的桥时，听见呜咽声。他朝路边一瞥，发现一位老人被绑在附近的树上。他停下来给老人松绑，询问发生了什么事。
+2116569475||potp_lore_PotP_TrackingGroup_RandomEvents_Skellige_07|在大史凯利杰北部，杰洛特偶然发现一处洞口。若不进去看看洞里是否藏着财宝或秘密，他还算什么冒险者？
+2116569476||potp_lore_PotP_TrackingGroup_RandomEvents_KaerMorhen_01|杰洛特在凯尔莫罕附近探索时，认出洞口有一个狼头刻痕。正是在这里进行了最初的青草试炼，甚至早于凯尔莫罕要塞的建立。
+2116569478||potp_outcome_74880004|杰洛特决定帮助巨魔。和这些古怪生物打交道，照例是一番颇为玄妙的对话，之后巨魔为答谢他的帮助，给了他一样绝对意想不到的东西——一颗熟透的精灵头颅。
+2116569479||potp_outcome_74880010|人们很少主动跟猎魔人搭话，除非实在走投无路。这对酒鬼兄弟显然正是如此，便向杰洛特讨点钱再喝一轮。杰洛特没心情把话谈下去，于是使出他最老的办法——亚克席法印，把这两个男人打发回家找老婆去了。
+2116569480||potp_outcome_74880011|人们很少主动跟猎魔人搭话，除非实在走投无路。这对酒鬼兄弟显然正是如此，便向杰洛特讨点钱再喝一轮。杰洛特那天心情慷慨，给了他们足够花上好一阵子的克朗，同时也让他们家里的老婆气得不轻。
+2116569481||potp_outcome_74880012|人们很少主动跟猎魔人搭话，除非实在走投无路。这对酒鬼兄弟显然正是如此，便向杰洛特讨点钱再喝一轮。杰洛特不愿分享辛苦挣来的克朗，话越说越冲。两人中较胆大的那个在酒杯底彻底丢了理智，挥拳冲向杰洛特，结果被按着脸栽进泥里。
+2116569482||potp_outcome_74880013|人们很少主动跟猎魔人搭话，除非实在走投无路。这对酒鬼兄弟显然正是如此，便向杰洛特讨点钱再喝一轮。杰洛特不愿分享辛苦挣来的克朗，话越说越冲。两人中较胆大的那个在酒杯底彻底丢了理智，挥拳冲向杰洛特，让围观的众人万万没想到的是，他竟比尼克战士还灵活。杰洛特挨了一顿揍，钱被抢走，昏倒在鲟鱼客栈后巷。
+2116569483||potp_outcome_74880014|人们很少主动跟猎魔人搭话，除非实在走投无路。这对酒鬼兄弟显然正是如此，便向杰洛特讨点钱再喝一轮。杰洛特不愿分享辛苦挣来的克朗，话越说越冲。两人中较胆大的那个在酒杯底彻底丢了理智，挥拳冲向杰洛特。杰洛特不想闹事，像被一群蝎尾狮追赶似的撒腿就跑，身后传来赶来看热闹的人群的哄笑。
+2116569484||potp_outcome_74880018|果然，几个商人正遭一伙强盗袭击。杰洛特毫不犹豫，拔出钢剑。五颗脑袋滚落之后，他与获救的商人们攀谈起来。其中一人自称安塞尔姆。为了做成好买卖，他们不顾危险走牛堡到乌鸦窝这条路。可惜他们没料到，雇来一路护送的卫兵其实是普通强盗，等最后一个岗哨在远处消失，就立刻动手。杰洛特得到千恩万谢，还因恰好在场、恰好赶上而拿到一笔小报酬。
+2116569485||potp_outcome_74880019|果然，几个商人正遭一伙强盗袭击。杰洛特不想掺和，自顾自走开，强盗们砍死商人、把货车洗劫一空，又去寻找下一个目标。
+2116569486||potp_outcome_74880020|果然，几个商人正遭一伙强盗袭击。杰洛特像根木桩似的站着，直到暴徒杀死了商人，才终于下定决心，把他们的脑袋从身子上卸下来。站在血泊与尸体之间，杰洛特注意到商人货车里有只闪亮的箱子，便把它洗劫一空，继续上路。
+2116569487||potp_outcome_74880021|过了些时日，杰洛特回到乌鸦窝，骑马进村时听见有人用熟悉的嗓音喊他。那是安塞尔姆，他先前从自家护卫手中救下的商人。他平安抵达目的地，已经开起了店铺。寒暄过后，安塞尔姆许诺给杰洛特终身折扣。
+2116569488||potp_outcome_74880027|杰洛特向来不喜欢别人对他指手画脚，床上的女术士除外。气氛骤然紧张，双方拔刀，劫掠者很快也加入了地上那堆尸体。
+2116569489||potp_outcome_74880028|杰洛特虽然厌恶这些劫掠者，因为他确信地上的人刚死于他们之手，却没兴趣为此与他们生死相搏。毕竟他有更紧要的事要办。
+2116569490||potp_outcome_74880033|杰洛特总说自己保持中立，也总夸耀这份中立，可照例还是忍不住插手。原来两伙人都刚刚屠尽了村里的所有人，想找藏起来的财物，争吵的是谁该分得多。杰洛特说话不怎么中听，很快就惹恼了所有人；他们忘了彼此的仇怨，一起挥刀扑向他。这是他们悲惨人生中最后的错误，杰洛特把他们全都送去了来世。
+2116569491||potp_outcome_74880034|原来两伙人都刚刚屠尽了村里的所有人，想找藏起来的财物，争吵的是谁该分得多。杰洛特还没来得及开口，他们就挥刀扑向彼此的喉咙，直到只剩几个人站着。倒下的同伴是什么下场，他们并不太在意，立刻开始翻找值得带走的东西。
+2116569492||potp_outcome_74880040|杰洛特在采石场办完了该办的事，任由遇到的那些人自便。他始终不知道那些尸体是他们干的，还是他们只是在翻死者口袋。
+2116569493||potp_outcome_74880041|新鲜的尸体加上站在旁边喜笑颜开的人，总会拨动杰洛特脑子里的某根弦。他拔出剑挥舞起来，直到采石场彻底安静。然后他办了最初来这里要办的事，继续上路。
+2116569494||potp_outcome_74880042|最后，食尸鬼替杰洛特解决了该拿劫掠者怎么办的道德难题。它们把那些人撕成碎片，杰洛特才把怪物砍倒。又或者，杰洛特只是等怪物干完脏活再收拾它们。
+2116569495||potp_outcome_74880048|这一回杰洛特真的决定保持中立、不插手。对难民而言，这份中立意味着回到威伦饿死或被野兽撕碎；对卫兵而言，则意味着他们执行了仁慈国王的命令。
+2116569496||potp_outcome_74880049|难民只有一个愿望——被放进诺维格瑞，开始新生活。卫兵奉命，没有通行证谁也不许过。杰洛特提议这次破例，瑞达尼亚人很不买账，局势升级成血战。三个人对一个猎魔人实在算不上公平，很快地上就散落着裹着瑞达尼亚卫兵制服的残肢。难民们虽然吓得魂飞魄散，仍感激不尽，告诉杰洛特一座据称堆满财宝的坟墓。
+2116569497||potp_outcome_74880050|难民只有一个愿望——被放进诺维格瑞，开始新生活。卫兵奉命，没有通行证谁也不许过。杰洛特心一软，很快用贿赂——按他的说法，是为这些可怜人买一次性通行证——解决了问题。卫兵难得遇到这么大方的出价，毫不犹豫地答应了。作为交换，难民告诉杰洛特一座据称堆满财宝的坟墓。
+2116569498||potp_outcome_74880051|难民只有一个愿望——被放进诺维格瑞，开始新生活。卫兵奉命，没有通行证谁也不许过。杰洛特心一软，很快用亚克席法印解决了问题。作为交换，难民告诉杰洛特一座据称堆满财宝的坟墓。
+2116569499||potp_outcome_74880056|那人自称小沼泽的罗恩维德。他宣称要为女仆比尔贝里证明荣誉，要在战斗中击败一百名骑士，第一个就是杰洛特。猎魔人不完全明白怎么走到这一步，最终还是与这个自封的年轻骑士决斗。开打几秒，罗恩维德就捂着胳膊认输。随后一番简短交锋，罗恩维德保证会讨回这顿打。杰洛特确信再也见不到此人。
+2116569500||potp_outcome_74880057|几天后，在通往诺维格瑞的路上，一张熟悉的面孔再次拦在杰洛特面前。罗恩维德举着一面几乎拿不稳的盾牌，向猎魔人提出再战。第二场决斗也没比第一场久多少。罗恩维德夹着尾巴离开，但临走仍向杰洛特许诺有朝一日再会。
+2116569501||potp_outcome_74880058|罗恩维德果然守信，几天后在诺维格瑞城中第三次挡住杰洛特的去路。他带着两个武装手下，急于最终证明自己的价值。这次杰洛特受够了；他在空中一拧手指，魅惑了决斗者，打发他们回家，免得他们死在猎魔人的剑下。
+2116569502||potp_outcome_74880059|罗恩维德果然守信，几天后在诺维格瑞城中第三次挡住杰洛特的去路。他带着两个武装手下，急于最终证明自己的价值。这次杰洛特受够了；他接受挑战，毫不留情。小沼泽的罗恩维德的故事就此结束，他倒在了名单上第一百名骑士中的第一个面前。
+2116569503||potp_outcome_74880068|杰洛特此前已见识过诺维格瑞人对精灵的态度，于是断定精灵是在给这人应得的教训，眼都不眨地离开，把他交给长者一族处置。
+2116569504||potp_outcome_74880069|谁知杰洛特从藏身的暗角跳出来，制止了这场单方面的争执。精灵指控此人在这片贩卖菲斯泰克，甚至卖给小孩。不出所料，人类否认了一切。由于没有真凭实据，杰洛特命精灵放过此人。长者一族却拔出武器回应，杰洛特只好将他们尽数斩杀。那人感激他救命之恩，把身上的克朗全给了他。
+2116569505||potp_outcome_74880070|谁知杰洛特从藏身的暗角跳出来，制止了这场单方面的争执。精灵指控此人在这片贩卖菲斯泰克，甚至卖给小孩。不出所料，人类否认了一切。由于没有真凭实据，杰洛特命精灵放过此人。长者一族却拔出武器，在猎魔人的反应来得及拦阻之前，就把这个被指贩毒的人砍倒了。他们的胜利也没持续多久，很快也丢了性命。
+2116569506||potp_outcome_74880075|他发现一个人像猪一样被绑着，丢在溺鬼出没的河岸上。杰洛特推断此人必定对谁做了什么大错事才落得这般惩罚。他转身离开，把这不幸之人交给星辰为他安排的命运。
+2116569507||potp_outcome_74880076|他发现一个人像猪一样被绑着，丢在溺鬼出没的河岸上。杰洛特砍倒怪物，与这不幸之人交谈。原来此人是泰莫利亚逃兵——同行的难民发现后，把他绑起来丢给溺鬼处置。杰洛特认为从一个已不存在的军队里逃走不该以死相罚，便给他松了绑。此人自称约翰·维尔登，感激涕零，身上却除了一声谢再无他物可酬。杰洛特就把这声谢当作报酬，两人就此别过。
+2116569508||potp_outcome_74880077|又过了些时日，杰洛特行经诺维格瑞郊外的草丘一带，听见约翰·维尔登的声音向他招呼。约翰和一伙逃兵得意地站在难民尸体之间——正是那些把他丢在河岸上的难民。约翰急于酬谢杰洛特的帮助。猎魔人咬咬牙，还是收下了钱。俗话说，钱不嫌脏，哪怕是从刚被杀的人口袋里掏出来的。
+2116569509||potp_outcome_74880078|又过了些时日，杰洛特行经诺维格瑞郊外的草丘一带，听见约翰·维尔登的声音向他招呼。约翰和一伙逃兵得意地站在难民尸体之间——正是那些把他丢在河岸上的难民。约翰急于酬谢杰洛特的帮助。此时的猎魔人只后悔当初没把那逃兵留在溺鬼窝里，于是给了约翰·维尔登和他那帮杀人朋友自己的酬谢——一剑穿心。
+2116569510||potp_outcome_74880084|不知为何，杰洛特与那几个人攀谈起来。原来他们在死者身上找到几件有趣的小玩意。其中一件是品质极佳的遗物剑，叫做「哀悼者」。这些人并不像看上去那么蠢，意识到自己在跟猎魔人说话，便提出把剑卖给他。杰洛特口袋里有些克朗烧得慌，就答应了这笔交易。
+2116569511||potp_outcome_74880085|杰洛特那天心情很糟。一个拾荒者用不对的眼神看了他一眼，他便抽出钢剑，亲爱的读者，剩下的你可以想见。
+2116569512||potp_outcome_74880086|杰洛特有时真是个彻头彻尾的恶棍。买下剑后，他觉得付的钱太多，便抽出钢剑去讲价。讲价的结果是杰洛特既得了剑又拿回了全部的钱，而拾荒者们则荣幸地脑袋搬了家。
+2116569513||potp_outcome_74880087|杰洛特不想跟那些人或死去的尼弗迦德人有任何瓜葛。他过了桥，朝着夕阳骑马而去。
+2116569514||potp_outcome_74880088|不知为何，杰洛特与那几个人攀谈起来。原来他们在死者身上找到几件有趣的小玩意。其中一件是品质极佳的遗物剑，叫做「哀悼者」。这些人并不像看上去那么蠢，意识到自己在跟猎魔人说话，便提出把剑卖给他。杰洛特对一把拾来的剑没兴趣，管它品质好坏，便拒绝了交易。
+2116569515||potp_outcome_74880089|片刻之后，杰洛特改了主意，觉得还是想要那把剑，但仍不愿付钱。他抽出钢剑，砍下三颗脑袋，成了「哀悼者」骄傲的新主人。
+2116569516||potp_outcome_74880094|答案就是他的手立刻握住了剑柄。可惜这不能让死者复生，但也许至少能让他们的鬼魂得到安息。
+2116569517||potp_outcome_74880095|杰洛特决定继续赶路，把犯罪现场抛在身后。毕竟他无法让死者复生。
+2116569518||potp_outcome_74880100|这个生意点子并不像强盗们想的那么赚钱。他们没认出杰洛特是猎魔人，也没听出他说无论如何都要过桥时话里的威胁。一场打斗爆发，最后木板上溅满了血。从此这座桥谁都能自由通过。
+2116569519||potp_outcome_74880107|果然如此。野狗咽气、尘埃落定后，几个孩子打开了门。他们说自己是孤儿——有些是因为家里养不起太多张嘴被赶出家门，有些是父母在战争中丧命。可惜杰洛特身上没有能帮孩子们的东西，很快便上路了。
+2116569520||potp_outcome_74880108|果然如此。野狗咽气、尘埃落定后，几个孩子打开了门。他们说自己是孤儿——有些是因为家里养不起太多张嘴被赶出家门，有些是父母在战争中丧命。杰洛特把身上有的东西都拿出来帮他们，很快便上路了。
+2116569521||potp_outcome_74880109|随后杰洛特想起自己打算今晚休息，去当地客栈打上一两局昆特牌。他任由茅屋里的人自生自灭，骑马离去。
+2116569522||potp_outcome_74880114|随后他想起自己有急事要办，连他们的名字都没问就撇下这群人走了。
+2116569523||potp_outcome_74880115|杰洛特走近那伙同伴，他们非常友善，欢迎他坐下，自我介绍为商人曼弗雷德、瑞达尼亚士兵鲁弗斯和法师泰奥菲勒·玛丽亚·罗斯科。杰洛特没有回敬这份殷勤，拒绝报上姓名。曼弗雷德和鲁弗斯对此很不满，很快认定杰洛特是间谍，友好的聚会迅速演变成一场械斗。杰洛特自卫杀死了两人。
+2116569524||potp_outcome_74880116|杰洛特走近那伙同伴，他们非常友善，欢迎他坐下，自我介绍为商人曼弗雷德、瑞达尼亚士兵鲁弗斯和法师泰奥菲勒·玛丽亚·罗斯科。杰洛特与几位先生喝了一轮，交换了些故事，心情舒畅后继续上路。
+2116569525||potp_outcome_74880117|杰洛特走近那伙同伴，他们非常友善，欢迎他坐下，自我介绍为商人曼弗雷德、瑞达尼亚士兵鲁弗斯和法师泰奥菲勒·玛丽亚·罗斯科。很快大家都不知时间过了多久、酒喝了多少。曼弗雷德开始问太多问题，鲁弗斯起了疑心。几句冲话之后，杰洛特站在了商人这边。鲁弗斯犯下拔武器的错误，杰洛特在保护曼弗雷德时将他击倒。
+2116569526||potp_outcome_74880118|杰洛特走近那伙同伴，他们非常友善，欢迎他坐下，自我介绍为商人曼弗雷德、瑞达尼亚士兵鲁弗斯和法师泰奥菲勒·玛丽亚·罗斯科。很快大家都不知时间过了多久、酒喝了多少。曼弗雷德开始问太多问题，鲁弗斯起了疑心。几句冲话之后，杰洛特站在了士兵这边。曼弗雷德不想被捕，拔出了武器，随后被杰洛特和鲁弗斯击倒。
+2116569527||potp_outcome_74880119|杰洛特走近那伙同伴，他们非常友善，欢迎他坐下，自我介绍为商人曼弗雷德、瑞达尼亚士兵鲁弗斯和法师泰奥菲勒·玛丽亚·罗斯科。很快大家都不知时间过了多久、酒喝了多少。曼弗雷德开始问太多问题，鲁弗斯起了疑心。几句冲话之后，杰洛特谁也不帮。激烈的谈话以曼弗雷德和鲁弗斯拔武器、士兵砍倒商人告终。
+2116569528||potp_outcome_74880126|杰洛特向这些恶徒提出一个公平的提议——他们把他打倒在地后，可以拿走他身上的一切。强盗们一连串糟糕的人生决定以最后一个登峰造极的决定收尾——他们接受了。
+2116569529||potp_outcome_74880127|杰洛特向恶徒们出示了猎魔人徽章。强盗们打断了一连串糟糕的人生决定，终于做出了正确的选择——让开路，并保证再也不在桥附近出现。
+2116569530||potp_outcome_74880132|原来这是个圈套——那商人第一个从屁股底下抽出藏着的剑，和同伙一起扑向杰洛特。强盗们哪里知道，他们自愿撞上猎魔人的剑锋，等于亲手挖好了自己的坟。
+2116569531||potp_outcome_74880137|拐角处有武装人员等着杰洛特——这是个陷阱。他既恼恨自己中计，又恼恨强盗利用孩子，怒火中烧，把这群渣滓砍成碎片。
+2116569532||potp_outcome_74880138|哭泣的孩子没能打动杰洛特，他转身朝相反方向，直奔最近的妓院。
+2116569533||potp_outcome_74880144|杰洛特像进来时一样快地走出小巷。他觉得待久了说不定得跟强盗动手。他刚磨好剑，不想在脏兮兮的流浪汉身上磨钝。
+2116569534||potp_outcome_74880145|爱管闲事的杰洛特迅速介入骚动。可强盗一威胁，他想起自己还炖着汤，便撒腿跑了。不用说，商人对杰洛特的表现很不以为然；下次他们在银镇的店里见面时，商人见到他并不热情，也拒绝做任何买卖。
+2116569535||potp_outcome_74880146|爱管闲事的杰洛特迅速介入骚动。光靠漂亮话很少能达到目的，杰洛特只好动用亚克席法印，不流血地把强盗打发走。不用说，商人对杰洛特的表现欣喜若狂；下次他们在银镇的店里见面时，商人张开双臂欢迎他，许诺终身折扣。
+2116569536||potp_outcome_74880147|爱管闲事的杰洛特迅速介入骚动。光靠漂亮话很少能达到目的。杰洛特客气地请强盗离开，强盗也客气地拒绝——于是他别无选择，只能拿刚磨好的剑在他们身上磨钝。不用说，商人对杰洛特的表现欣喜若狂；下次他们在银镇的店里见面时，商人张开双臂欢迎他，许诺终身折扣。
+2116569537||potp_outcome_74880154|话说回来，杰洛特不是保姆，当然也阻止不了世上最大城市里所有的种族主义者。他皱了皱眉，转身离开，任事态自行发展。
+2116569538||potp_outcome_74880155|种族主义者指控精灵犯下真正骇人的罪行——「看起来像在密谋什么」「跟我老婆眉来眼去」「我路过时没及时让开」等等。杰洛特好心劝他们放过精灵，却被骂成非人类癖，一场打斗爆发。猎魔人赢了，精灵也感激他解围，但精灵和杰洛特都明白，这几乎无法终结诺维格瑞对非人类的迫害。
+2116569539||potp_outcome_74880160|真可惜，杰洛特心想，边走边盘算下一个怪物委托能赚多少，以及下一个会看到哪个女术士赤身裸体。
+2116569540||potp_outcome_74880161|侠义的杰洛特不会把任何女士——人类或精灵——丢在困境中。他插到两人中间，迅速赶走了情绪激动的市民。我不知道杰洛特是否指望从获救女子那里得到什么香艳回报，但他得到的只有一句劝告：别把鼻子伸进别人的事。
+2116569541||potp_outcome_74880165|在这座城里，杰洛特估摸夜之女士们能保护自己，否则早就混不下去了。他无忧无虑地吹着口哨，继续原先的路。
+2116569542||potp_outcome_74880166|只有十足的粗人才会把遇险的女士丢下不管。杰洛特像愤怒的基基莫拉女王般扑向施暴者。可笑的是，那对男女原来只是喜欢角色扮演当调情。杰洛特很快意识到自己弄错了，赶紧溜走。这对快活的男女则去更僻静的地方继续他们的游戏。
+2116569543||potp_outcome_74880167|只有十足的粗人才会把遇险的女士丢下不管。杰洛特像愤怒的基基莫拉女王般扑向施暴者。可笑的是，那对男女原来只是喜欢角色扮演当调情。不幸的是，杰洛特意识到自己弄错时，已经严重伤了那男人的兴致。那女人也生杰洛特的气，因为他害她丢了一个出手大方的客人。
+2116569544||potp_outcome_74880171|杰洛特的直觉没错。屋里住的不是非人类，而是躲藏的法师——雷米·维勒鲁瓦。猎巫人追查到他，前来逮捕。有人说猎魔人不像常人那样有感情。最后一刻，杰洛特决定不插手，连雷米哭泣的妻子和尖叫的孩子都没能打动他。他把法师留给了猎巫人。
+2116569545||potp_outcome_74880172|杰洛特的直觉没错。屋里住的不是非人类，而是躲藏的法师——雷米·维勒鲁瓦。猎巫人追查到他，前来逮捕。雷米的妻儿都在哭泣求饶。杰洛特受够了这场闹剧。他站到雷米家人与猎巫人之间，猎巫人不肯退让，一场无情的战斗爆发。杰洛特与雷米合力击败猎巫人，但没时间休息。雷米必须另找藏身之处。
+2116569546||potp_outcome_74880173|但他改了主意，走开了。下次他再来到这一带时，房子已经废弃。那天猎巫人来抓的人，多半早已死去，或被迪魔金镣铐锁在戴雷阿德。
+2116569547||potp_outcome_74880178|班主滔滔不绝地讲述可怕的鸡蛇兽，说这种野兽只在泽瑞卡尼亚的荒野繁殖。可惜笼里没有鸡蛇兽，而是一只飞蜥，还是又小又饿的那种。杰洛特想说点什么，但觉得不关自己的事。他骑马离开，驯兽师继续卖票，用他的「鸡蛇兽」骗轻信的人。
+2116569548||potp_outcome_74880179|班主滔滔不绝地讲述可怕的鸡蛇兽，说这种野兽只在泽瑞卡尼亚的荒野繁殖。可惜笼里没有鸡蛇兽，而是一只飞蜥，还是又小又饿的那种。杰洛特向围观者指出真相后，众人立刻要求全额退票。混乱中飞蜥的笼子松脱，饥饿的野兽冲进人群。杰洛特和卫兵很快把它解决，可驯兽师连同大家的钱都不见了踪影。
+2116569549||potp_outcome_74880184|神父想尽办法激怒杰洛特，以证明他对猎魔人的看法没错——他们在人群中毫无位置。杰洛特没有上钩，坚持自己的原则。
+2116569550||potp_outcome_74880185|神父想尽办法激怒杰洛特，而且成功了。他直视传教士的眼睛，提醒对方猎魔人能做什么。这位永恒之火的信徒大概很久以来第一次无言以对。众人看见圣者被一个不圣洁的猎魔人堵得说不出话——正是他片刻前想羞辱的对象——便散去了。
+2116569551||potp_outcome_74880186|神父想尽办法激怒杰洛特，而且成功了。他直视传教士的眼睛，问他救过多少人的命。这位永恒之火的信徒大概很久以来第一次无言以对。众人看见圣者被一个不圣洁的猎魔人堵得说不出话——正是他片刻前想羞辱的对象——便散去了。
+2116569552||potp_outcome_74880187|几天后，两名猎巫人找上杰洛特。他早已忘了与神父的那件事，可原来那神父因他冒犯宗教感情而向猎巫人告了密。杰洛特被要求交出武器，随他们回总部受审。幸好杰洛特不是昨天才出生——他拒绝交出武器，猎巫人立刻承认他们不是来审问，而是来给他做临终祈祷的。猎巫人动手，杰洛特自卫将他们杀死。
+2116569553||potp_outcome_74880188|几天后，两名猎巫人找上杰洛特。他早已忘了与神父的那件事，可原来那神父因他冒犯宗教感情而向猎巫人告了密。杰洛特被要求交出武器，随他们回总部受审。杰洛特同意前往，准备澄清误会。不幸的是，这是个圈套——他们不是来审问，而是来给他做临终祈祷的。武器被收走后猎巫人自信必胜地动手，却忘了我们的主角还有法印和拳头。杰洛特自卫将他们杀死。
+2116569554||potp_outcome_74880193|牛堡是人类文明与智慧的摇篮，过去满是学生与自由思想者。仁厚的拉多维德国王接管后，这里改被瑞达尼亚士兵挤满。杰洛特因事进城，没多久就被两名巡兵拦住。他们给他两个选择——交战争税，或以间谍罪入狱。杰洛特很清楚，这些狂热的士兵收的并非真正的税，而是拿去炼金术客栈请晚上那一轮酒。尽管如此，他不想跟瑞达尼亚人起冲突，只好不情愿地打开钱袋。猎魔人与士兵分道扬镳，我们的主角希望再也不要见到他们。
+2116569555||potp_outcome_74880194|牛堡是人类文明与智慧的摇篮，过去满是学生与自由思想者。仁厚的拉多维德国王接管后，这里改被瑞达尼亚士兵挤满。杰洛特因事进城，没多久就被两名巡兵拦住。他们给他两个选择——交战争税，或以间谍罪入狱。杰洛特很清楚，这些狂热的士兵收的并非真正的税，而是拿去炼金术客栈请晚上那一轮酒。他拒绝给瑞达尼亚人任何东西，他们便叫来了上级军官。杰洛特运气不错，那军官不止一个脑细胞，不认为猎魔人像间谍。他警告士兵再也不许敲诈。众人各自散去，我们的主角希望再也不要见到他们。
+2116569556||potp_outcome_74880195|过了些时日，杰洛特途经牛堡前往下一个委托。在诺维格瑞城门附近，他又荣幸地被那几个贪婪的卫兵拦下。又到了交下一期战争税的时候。他知道很快还要再从这道门经过，又不想杀人，便又一次掏空了口袋。士兵们不敢相信自己的好运，感谢杰洛特的爱国心。他们再次分手，这次是永别。
+2116569557||potp_outcome_74880196|过了些时日，杰洛特途经牛堡前往下一个委托。在诺维格瑞城门附近，他又荣幸地被那几个贪婪的卫兵拦下。又到了交下一期战争税的时候。这次他拒绝给瑞达尼亚人任何东西，他们便叫来了上级军官。杰洛特运气不错，那军官不止一个脑细胞，不认为猎魔人像间谍。他警告士兵再也不许敲诈。杰洛特得以离开，希望事情到此为止。
+2116569558||potp_outcome_74880197|杰洛特若真以为事情到此为止，那就大错特错了。他刚再次来到牛堡附近，那对倒霉的搭档就从屋后跳出来，走近我们的主角，打算为告发之事教训他一顿。杰洛特终于受够了这些胡闹——他魅惑了士兵，打发他们回去刷厕所。
+2116569559||potp_outcome_74880198|杰洛特若真以为事情到此为止，那就大错特错了。他刚再次来到牛堡附近，那对倒霉的搭档就从屋后跳出来，走近我们的主角，打算为告发之事教训他一顿。看见他们眼中的怒火，但仍不愿让卫兵的尸体压在自己良心上的杰洛特，认定唯一的出路就是给这些可怜虫他们一开始就想要的克朗。士兵拿了钱，心满意足地离开。
+2116569560||potp_outcome_74880199|杰洛特若真以为事情到此为止，那就大错特错了。他刚再次来到牛堡附近，那对倒霉的搭档就从屋后跳出来，走近我们的主角，打算为告发之事教训他一顿。杰洛特终于受够了这些胡闹——他告诉士兵上哪儿找他们的钱，这不可避免地演变成一场拳斗。杰洛特把这两个可怜虫揍成烂泥，继续过他的日子。
+2116569561||potp_outcome_74880200|杰洛特若真以为事情到此为止，那就大错特错了。他刚再次来到牛堡附近，那对倒霉的搭档就从屋后跳出来，走近我们的主角，打算为告发之事教训他一顿。杰洛特终于受够了这些胡闹——他告诉士兵上哪儿找他们的钱，这不可避免地演变成一场拳斗。杰洛特却低估了愤怒的瑞达尼亚人，过了一阵醒来时，眼圈青黑、嘴唇破裂、口袋空空。
+2116569562||potp_outcome_74880201|杰洛特若真以为事情到此为止，那就大错特错了。他刚再次来到牛堡附近，那对倒霉的搭档就从屋后跳出来，走近我们的主角，打算为告发之事教训他一顿。杰洛特终于受够了这些胡闹——他告诉士兵上哪儿找他们的钱，这不可避免地演变成一场拳斗。可杰洛特想起兰伯特总对他说的话——别把时间浪费在拳头上，有人对你动手，就砍掉它。于是他抽出钢剑，结果了这两个自封的税吏。
+2116569563||potp_outcome_74880216|原来根本没有什么父亲，也没有什么事故，只是几个流浪汉给猎魔人设了套，拿那个流鼻涕的小孩当诱饵。他们哪里知道，自己设下的不是别人的陷阱，而是自己的坟墓。杰洛特把渣滓砍成碎片，但那个男孩已经跑掉躲了起来。
+2116569564||potp_outcome_74880217|那出事地点对杰洛特这把老骨头来说太远了。他祝孩子好运、道别，然后去别处继续猎魔。
+2116569565||potp_outcome_74880228|这地方真美，杰洛特心想。青草在微风中轻轻摇曳，海浪拍打着岸边的岩石，阳光暖着脸……哦对了，还有牧羊人被母兽撕碎后散落一地的血淋淋残肢，就在他去观光的时候。
+2116569566||potp_outcome_74880229|这村民显然需要猎魔人帮忙，而今天正是他的幸运日，白狼本人恰好骑马经过。杰洛特漂亮地把海妖从空中射落，又在地上了结它们。牧羊人随后告诉杰洛特，这些母兽从乌德维克飞来，在这一带并不新鲜。杰洛特放心离开，毛茸茸的羊群没有失去看护人。
+2116569567||potp_outcome_74880233|杰洛特可怜这位老人，便付钱让恶徒们放过他。他们让到一边，通往神龛的路畅通了。朝圣者非常感谢猎魔人，作为交换，向他讲述了赫姆达尔和法罗各地其他神龛的事。
+2116569568||potp_outcome_74880234|杰洛特建议恶徒们现在就放老人过去，否则有麻烦。威胁在群岛上很少管用——当地人见到鹰身女妖、冰巨人都不会掉头就跑，何况一个猎魔人。他们乐得看看杰洛特想找什么麻烦。尽管他们很勇敢，我们的主角还是迅速解决了他们，通往神龛的路畅通了。朝圣者非常感谢猎魔人，作为交换，向他讲述了赫姆达尔和法罗各地其他神龛的事。
+2116569569||potp_outcome_74880239|杰洛特在洞穴最深处找到了罪魁祸首。三只岩巨魔正分享烹饪食谱，饭后还在方便。那气味熏得杰洛特眼睛都流了泪——提醒各位读者，这位猎魔人有一半时间都在翻怪物巢穴和尸体，连眼都不眨。尽管如此，我们的主角还是走得太靠近这些狂躁的巨魔。这几位对大多数巨魔喜欢的胡言乱语对话不感兴趣，立刻朝杰洛特扔石头。猎魔人别无选择，只能杀掉它们，同时尽量只用嘴呼吸。
+2116569570||potp_outcome_74880248|杰洛特的好奇心压过了糟糕的回忆。他进去看这地方变成了什么样。如今一片漆黑，满是怪物和破烂装置——猎魔人似乎能感到所有在此痛苦死去的少年们的回声，他们死于试炼中灌下的一种或另一种药剂。他不想再在洞壁间多待。
+2116569571||potp_outcome_74880005|杰洛特决定不掺和怪物的纷争。争斗以尼克杀死巨魔告终——这是把太多同伴扔进汤里的痛苦教训。
+2116569572||potp_outcome_74880101|杰洛特顺从地付了过路费，获准过桥。
+2116569573||potp_outcome_74880102|杰洛特使出了老练的猎魔人把戏——亚克席法印。强盗放下桥，去强盗不抢劫时该去的地方了。杰洛特就这样不流血地解决了问题。
+2116569574||potp_outcome_74880208|走到岩洞最后一间石室，杰洛特发现自己并非洞中唯一的人。不久他就被一群海盗围住，他们索要钱财，否则别想再见到阳光。杰洛特不想独自对付整群人，只好付钱换得离开。
+2116569575||potp_outcome_74880209|走到岩洞最后一间石室，杰洛特发现自己并非洞中唯一的人。不久他就被一群海盗围住，他们索要钱财，否则别想再见到阳光。杰洛特迅速魅惑了这些恶棍，撒腿就跑。
+2116569576||potp_outcome_74880210|走到岩洞最后一间石室，杰洛特发现自己并非洞中唯一的人。不久他就被一群海盗围住，他们索要钱财，否则别想再见到阳光。杰洛特用一剑招呼了他们的脸。原来这些强盗利用洞穴藏匿赃物，如今全归猎魔人了。
+2116569577||potp_outcome_74880211|走出洞穴时，杰洛特猛地停住脚步。「我真要任由一群废物剥削吗？」他心想。眼中燃着火、鼻里冒着气，他走回海盗所在的石室，把他们一个一个砍倒。原来这些强盗利用洞穴藏匿赃物，如今全归猎魔人了。
+2116569578||potp_outcome_74880222|杰洛特骑马经过菲雷斯达尔以北一座半塌的桥时，听见呜咽声。他朝路边一瞥，发现一位老人被绑在附近的树上。他停下来给老人松绑，询问发生了什么事。
+2116569579||potp_outcome_74880223|他还没来得及解开第一个绳结，那老家伙就抽出锈剑喊了一声。又有两人从附近的栅栏后跳出来冲向杰洛特。猎魔人迅速解决了他们，心想这绝对是他见过最糟糕的埋伏。
+2116569580||potp_outcome_74880244|亲爱的读者，你知道乌尔夫海丁是什么吗？想象一个狼人，把它的速度和力量翻倍，给它你岳母的脾气，再夺走它感受恐惧或疼痛的能力。遇到这种野兽，任何人都必死无疑，但它面对的是白狼，而白狼绝非等闲之辈。一番苦战后，那怪物连同它的狼群追随者倒在地上。可惜没人悬赏杀它。
+2116569581||potp_outcome_74880250|杰洛特在路上奔波的日子早已超出本分，对情况非常警觉。他催萝卜向前，可刚过桥，两人就从附近栅栏后跳出来冲向他。那老家伙原来也没被绑多牢，从背后袭击杰洛特。猎魔人迅速解决了他们，心想这绝对是他见过最糟糕的埋伏。
+2116569582||potp_outcome_74880039|强盗头子原来话很多，杰洛特还没来得及决定要不要让他永远闭嘴，一场意外就等着他们所有人。从附近墙上的凹处钻出一群模样恶心、气味难闻的食尸鬼。杰洛特与劫掠者联手应对迫在眉睫的威胁。
+2116568554||PotP_Preview_Missable_00|找到就尽快完成，它们可能失败或消失
+2116568555||PotP_Preview_Missable_01|在「丁香与醋栗」结尾前往维吉玛之前
+2116568556||PotP_Preview_Missable_02|在「丑陋的婴儿」中从乌鸦窝带走乌马之前
+2116568557||PotP_Preview_Missable_03|在接受「给朋友的帮忙」之前
+2116568558||PotP_Preview_Missable_04|在「瑞文伯爵的宝藏」的猎巫人前哨部分之前
+2116568559||PotP_Preview_Missable_05|在接受「循线追踪」之前
+2116568560||PotP_Preview_Missable_06|在接受「薄冰之上」之前
+2116568561||PotP_Preview_Missable_07|在「乌德维克之主」中杀死冰巨人之前
+2116568562||PotP_Preview_Missable_08|在接受「战斗准备」之前
+2116568563||PotP_Preview_Missable_09|在「最终准备」中与希里谈起女术士集会之前
+2116568564||PotP_Preview_Missable_10|前往雾之岛之前
+2116568565||PotP_Preview_Missable_11|在完成「孩童劳作之处，玩具终将凋零」之前（血与酒）
+2116568566||PotP_Preview_Missable_12|仅在「诺维格瑞之梦」中没有驱逐莎拉时
+2116568567||PotP_Preview_Missable_13|在「希里的故事：脱影而出」之前完成「暴风雨前的宁静」
+2116568568||PotP_Preview_Missable_14|仅在你跳过了凯拉的任务线，或让她与拉多维德交易时
+2116568569||PotP_Preview_Missable_15|仅当你同时与特莉丝和叶奈法恋爱时
+2116568570||PotP_Preview_Missable_16|仅在「梦之洞穴」之后，且西穆恩在「异乡异客」中帮你逃出卢戈斯的监狱时
+2116568571||PotP_Preview_Missable_17|仅在你在「葡萄酒战争：科罗纳塔」或「葡萄酒战争：维门蒂诺」之前完成「葡萄酒战争：机械降神」时（血与酒）
+2116568572||PotP_Preview_Missable_18|仅在「猫与狼共舞之处……」中放过盖坦时
+2116568573||PotP_Preview_Missable_19|在「抓获朱尼尔」中与罗契的线人见面之前
+2116568574||PotP_Preview_Missable_20|在「芝麻开门！」的拍卖会期间（石之心）
+2116568575||PotP_Preview_Missable_21|在「亡者之宴」中离开婚礼之前（石之心）
+2116568576||PotP_Preview_Missable_22|在「攻占城堡」中与德拉图尔队长见面之前（血与酒）
+2116568577||PotP_Preview_Missable_23|在「越过山丘与溪谷……」中离开千寓言之地之前（血与酒）
+2116568578||PotP_Preview_Missable_24|仅在女皇结局中，在「有始有终」之前
+2116568579||PotP_Preview_Missable_25|仅在你在「疯子笼」中救了玛琳，并把她带到白乌鸦葡萄园时（血与酒）
+2116568580||PotP_Preview_Missable_26|仅在希安娜死去，且杰洛特在「麻布当道」中入狱时（血与酒）
+2116568581||PotP_Preview_Missable_27|因先前选择而失败的主线任务
+2116568582||PotP_Preview_Missable_28|仅在塔勒在「国家理性」中幸存时
+2116568583||PotP_Preview_Missable_29|可能因你自己的行为而失败
+2116568584||PotP_Preview_Missable_30|在「人种的是什么」中于炼金术客栈与奥丁见面之前（石之心）
+2116568585||PotP_Preview_Missable_31|在完成「机不可失」之前
+2116568586||potp_missable_warning_title|前方是临界点
+2116569386||potp_missable_warning_lead|「[QUEST]」将越过此点。一旦通过，以下内容将无法再完成：
+2116569387||potp_missable_warning_foot|「仅限易错过」会在窗口的任务标签页列出每个易错过的任务，以及什么会使它关闭。
+2116568588||potp_missable_journal_title|易错过的任务 - [KIND]
+2116568589||potp_missable_journal_now|它的临界点就在你当前游玩的任务中。先完成这个！
+2116568590||potp_missable_journal_missed|已错过：此任务无法再完成。
+2116568591||potp_missable_journal_done|及时完成。
+2116568592||potp_missable_listtag_open|<font color="#D79D3A">[M]</font>
+2116568593||potp_missable_listtag_now|<font color="#C8566B">[M]</font>
+2116568594||potp_missable_listtag_missed|<font color="#888888">[M]</font>
+2116568595||potp_missable_journal_open|仍有可能
+2116568596||potp_missable_listtag_cutoff|<font color="#C8566B">[!]</font>
+2116568597||potp_tracker_cutoff|前方是临界点——仍开放的易错过任务：[COUNT]
+2116568598||potp_tracker_missable|易错过：[TEXT]
+2116568599||potp_missable_tip_dangerous_game|你在「战友集结：诺维格瑞」中向佐尔坦求助的那一刻就会失败。
+2116568600||potp_missable_tip_avid_collector|拍卖开始前，与画作旁的艺术鉴赏家交谈。
+2116568601||potp_missable_tip_dark_legacy|在拍卖会上赢得罗米利伯爵的小雕像。
+2116568602||potp_missable_tip_midnight_clear|在婚礼上找到。离开前完成它。
+2116568603||potp_missable_tip_warble|在与德拉图尔队长见面之前完成锦标赛。
+2116568604||potp_missable_tip_duck|在离开千寓言之地之前完成它。
+2116568605||potp_missable_tip_bia_velen|若不把凯拉送到凯尔莫罕，就会失败。
+2116568606||potp_missable_tip_bia_skellige|只有在「国王的赌局」后无人加冕时才会失败。
+2116568607||potp_missable_tip_hazardous_goods|完成前不要离开，若你说过要烧掉马车就烧掉。
+2116568608||potp_missable_tip_black_pearl|尼达斯一提议就接受，并保护他免受溺鬼伤害。
+2116568609||potp_missable_tip_high_stakes|报名后就待在帕西弗罗拉，且不要在「显而易见到不行」进行时开始。
+2116568610||potp_missable_tip_collect|在「高风险」中输掉任何一局就会失败。
+2116568611||potp_missable_tip_fake_papers|若阿尔宾死了，不要告诉商人。
+2116568612||potp_missable_tip_playing_hearts|在开始「婚姻场景」前在昆特牌中击败奥尔吉尔德，并在前往炼金术客栈前击败夏妮。
+2116568613||potp_missable_tip_mage_at_stake|仅当你在「生死攸关」中见过他，且那件事结束后。在火刑架上救他：走开就任由他烧死。
+2116568614||potp_journal_label_0|期限：
+2116568615||potp_journal_label_1|条件：
+2116568616||potp_journal_label_2|风险：
+2116568617||potp_journal_label_status|状态：
+2116568618||potp_journal_label_tip|提示：
+2116568619||potp_journal_state_0|未开始
+2116568620||potp_journal_state_1|进行中
+2116568621||potp_journal_state_4|已错过
+2116568622||potp_journal_cutoff_title|临界点
+2116568623||potp_journal_cutoff_list|在到达之前完成这些易错过的任务：
+2116568624||potp_journal_cutoff_alldone|其所有易错过的任务都已完成。
+2116568625||ProgressOnThePath_Location_Velen|威伦
+2116568626||ProgressOnThePath_Location_Oxenfurt|牛堡
+2116568627||ProgressOnThePath_Location_Novigrad|诺维格瑞
+2116568628||ProgressOnThePath_Location_CrowsPerch|乌鸦窝
+2116568629||potp_pin_title|[PLACE] - [DIST]米 [DIR]
+2116568630||potp_pin_dir_0|北
+2116568631||potp_pin_dir_1|东北
+2116568632||potp_pin_dir_2|东
+2116568633||potp_pin_dir_3|东南
+2116568634||potp_pin_dir_4|南
+2116568635||potp_pin_dir_5|西南
+2116568636||potp_pin_dir_6|西
+2116568637||potp_pin_dir_7|西北
+2116568638||PotP_Notification_SingleUpdate_0|已恢复：
+2116568639||PotP_Notification_SingleUpdate_1|已忽略：
+2116568640||PotP_Notification_SingleUpdate_2|已完成：
+2116568641||PotP_Notification_SingleUpdate_3|已错过：
+2116568642||PotP_NotificationLine_Event|事件(DYNAMC_REPLACE)
+2116568643||PotP_NotificationLine_Place|力量之地(DYNAMC_REPLACE)
+2116568644||PotP_NotificationLine_MoNes|怪物巢穴(DYNAMC_REPLACE)
+2116568645||PotP_NotificationLine_MoDen|怪物巢穴(DYNAMC_REPLACE)
+2116568646||PotP_NotificationLine_Gwent|昆特牌(DYNAMC_REPLACE)
+2116568647||PotP_NotificationLine_SignP|路标(DYNAMC_REPLACE)
+2116568648||PotP_NotificationLine_Camps|强盗营地(DYNAMC_REPLACE)
+2116568649||PotP_NotificationLine_Relic|遗物(DYNAMC_REPLACE)
+2116568650||PotP_NotificationLine_Quest_Mai1|主线任务(DYNAMC_REPLACE)
+2116568651||PotP_NotificationLine_Quest_Mai2|主线任务(DYNAMC_REPLACE)（石之心）
+2116568652||PotP_NotificationLine_Quest_Mai3|主线任务(DYNAMC_REPLACE)（血与酒）
+2116568653||PotP_NotificationLine_Quest_Sid1|支线任务(DYNAMC_REPLACE)
+2116568654||PotP_NotificationLine_Quest_Sid2|支线任务(DYNAMC_REPLACE)（石之心）
+2116568655||PotP_NotificationLine_Quest_Sid3|支线任务(DYNAMC_REPLACE)（血与酒）
+2116568656||PotP_NotificationLine_Quest_Tre1|寻宝任务(DYNAMC_REPLACE)
+2116568657||PotP_NotificationLine_Quest_Tre2|寻宝任务(DYNAMC_REPLACE)（石之心）
+2116568658||PotP_NotificationLine_Quest_Tre3|寻宝任务(DYNAMC_REPLACE)（血与酒）
+2116568659||PotP_NotificationLine_Quest_Con1|狩魔委托(DYNAMC_REPLACE)
+2116568660||PotP_NotificationLine_Quest_Con2|狩魔委托(DYNAMC_REPLACE)（石之心）
+2116568661||PotP_NotificationLine_Quest_Con3|狩魔委托(DYNAMC_REPLACE)（血与酒）
+2116568662||PotP_NotificationLine_Quest_Scav|猎魔人装备寻宝(DYNAMC_REPLACE)
+2116568663||PotP_NotificationLine_GearSet|套装物品(DYNAMC_REPLACE)
+2116568664||PotP_NotificationLine_Updated|已更新：
+2116568665||PotP_NotificationLine_BanditC|已更新强盗营地：
+2116568666||PotP_NotificationLine_QuestUpdated|(QUESTNAME)
+2116568667||PotP_NotificationLine_Troph|战利品(DYNAMC_REPLACE_TROPHY)
+2116568668||PotP_NotificationLine_SezonBurz|「风暴季节」物品(DYNAMC_REPLACE)
+2116568669||PotP_NotificationLine_CosWiecej|「Coś Więcej」物品(DYNAMC_REPLACE)
+2116568670||PotP_NotificationLine_W3EE|W3EE 物品(DYNAMC_REPLACE)
+2116569365||PotP_NotificationLine_WitcherGear|猎魔人装备(DYNAMC_REPLACE)
+2116569366||PotP_NotificationLine_HorseGear|马具(DYNAMC_REPLACE)
+2116569383||PotP_MissableTip_OfieriCamp|只有在「邪恶的温柔初触」之后，你放过了沉船旁的欧飞尔人，他们才会在此扎营。若你在那里杀光六名士兵和他们的法师，营地就永远不会出现。
+2116569385||PotP_MissableTip_KaerTroldePlaceOfPower|在凯尔卓地下的隧道中，仅在「国王的赌局」中选择凯瑞丝一方时：跟她进入酒窖，火陷阱触发后，从旁边的隧道逃出。若你站在亚尔玛一方、置身事外，或离开隧道前没使用它，就再也回不去了。
+2116569384||PotP_MissableTip_SpiralPlaceOfPower|仅在「穿越时空」期间的螺旋之地。任务一旦带你离开，就无法再返回。
+2116569379||PotP_MissableTip_Tiegr|在「猫与狼共舞之处……」之后盖坦的藏匿处。若你杀死盖坦，或太久才到达他的藏身处、被强盗抢先洗劫，就会失去。
+2116569388||PotP_MissableTip_Iris|石之心结尾，奥尔吉尔德为表感谢把他的军刀送给你。只有你参与奥丁的游戏并赢回奥尔吉尔德的灵魂才能得到。若你让奥丁带走奥尔吉尔德，就得不到。
+2116569389||PotP_MissableTip_DevilSaddle|石之心结尾，若你让奥丁带走奥尔吉尔德的灵魂，他会送你这副马鞍。若你改为参与奥丁的游戏救下奥尔吉尔德，就得不到。
+2116569390||PotP_MissableTip_DeathFromAbove|「国王的赌局」结尾，在你帮凯瑞丝或亚尔玛查明狂战士袭击的幕后黑手后，克拉奇·安·克莱特会把这个给你。若你拒绝参与调查，就得不到。
+2116569391||PotP_MissableTip_HjalmarSword|在「国王的赌局」的宴会上，若你在他挑起的拳斗中击败亚尔玛，他会把自己的剑送给你。若你输了，或没有接受挑战，就得不到。
+2116569392||PotP_MissableTip_RoseOfShaerrawed|在「凯尔莫罕之战」期间于凯尔莫罕的军械库找到。战前会议上选择清理军械库才能得到。若你改为选择修补城墙，就得不到。
+2116569393||PotP_MissableTip_WintersBlade|在「战友集结：史凯利杰」中，你在凯尔卓向克拉奇·安·克莱特求助对抗狂猎时，他会把这个给你。若你没向他开口就通过传送门前往雾之岛，就得不到。
+2116569394||PotP_MissableTip_HenGaidthArmour|在「长牙之夜」期间于隐世长老洞穴里的一只箱子中找到。只有你告诉雷吉斯要去找隐世长老才会去那里。若你改为去追希安娜，就得不到。与隐世长老交谈后洞穴会封闭，所以要在此之前打开箱子。
+2116569395||PotP_MissableTip_HenGaidthSword|在「长牙之夜」期间于隐世长老洞穴进门处的箱子里找到。若你去找隐世长老，就在进洞时打开它：与他交谈后洞穴会封闭。若你改为去追希安娜，仍可用奥莉安娜在「简单血案」中给你的钥匙打开洞穴，所以要先完成那个任务。没有钥匙就得不到。
+2116569396||PotP_MissableTip_Cantata|在「长牙之夜」期间躺在隐世长老洞穴深处的法师尸体旁。只有你告诉雷吉斯要去找隐世长老才会去那里。若你改为去追希安娜，就得不到。与隐世长老交谈后洞穴会封闭，所以要在此之前拿走。
+2116569397||PotP_MissableTip_Vitis|在「越过山丘与溪谷……」期间躺在千寓言之地的骑士尸体旁。只有在「长牙之夜」中选择去追希安娜而非隐世长老，才会去那里。离开这片土地后无法返回，所以要在此之前拿走。
+2116569398||PotP_MissableTip_Blave|在鲍克兰的昆特牌锦标赛开始时，你可以拿自己的银剑与第一位对手的剑打赌。接受并赢下首场比赛就能得到。若你拒绝、身上没带银剑，或输掉那场比赛，就得不到。
+2116569399||PotP_MissableTip_TourneySaddle|在「痴心骑士的颤音」的锦标赛中赢得赛马，就能按你报名时用的名字获得利维亚的杰洛特爵士马鞍或四角城的拉维克斯爵士马鞍。若你输了比赛，或在「长牙之夜」开始前没完成锦标赛，就得不到。
+2116569400||option_PotP_TrackingGroup_HorseGear_Saddles_14|锦标赛马鞍
+2116569401||PotP_RelicTitle_TourneySword|锦标赛之剑
+2116569402||PotP_MissableTip_Gesheft|在「越过山丘与溪谷……」期间躺在千寓言之地巨人的篝火中。只有在「长牙之夜」中选择去追希安娜而非隐世长老，才会去那里。离开这片土地后无法返回，所以要在此之前拿走。
+2116569403||PotP_MissableTip_Mourner|威伦米德科茨附近桥边的拾荒者愿把这把剑卖给你。离开前买下它，或强抢过来：若你拒绝后离开，几小时后他就消失了，剑也随之不见。
+2116569404||PotP_MissableTip_OfieriCrossbow|在「芝麻开门！」的劫案中于博尔索迪金库的箱子里。劫案结束后就无法再进入金库，所以要趁在里头时拿走。
+2116569405||PotP_MissableTip_TourneySword|在「痴心骑士的颤音」中赢得锦标赛时，格雷古瓦会把这把剑给你：按你报名时用的名字，是利维亚的杰洛特爵士之剑或四角城的拉维克斯爵士之剑。若你在「长牙之夜」开始前没完成锦标赛，就得不到。
+2116569406||PotP_MissableTip_Card_Foltest|在「高风险」的帕西弗罗拉昆特牌锦标赛中赢下第一局，对手是贝尔纳·图勒。锦标赛只办一次，输一局就出局：输掉那局，或在比赛进行时离开帕西弗罗拉，就得不到。
+2116569407||PotP_MissableTip_Card_Emhyr|在「高风险」的帕西弗罗拉昆特牌锦标赛中赢下第二局，对手是莎夏。锦标赛只办一次，输一局就出局：输掉那局或之前的任何一局，或在比赛进行时离开帕西弗罗拉，就得不到。
+2116569408||PotP_MissableTip_Card_Francesca|在「高风险」的帕西弗罗拉昆特牌锦标赛中赢下第三局，对手是芬内阿斯。锦标赛只办一次，输一局就出局：输掉那局或之前的任何一局，或在比赛进行时离开帕西弗罗拉，就得不到。
+2116569409||PotP_MissableTip_Card_Eredin|在「高风险」的帕西弗罗拉昆特牌锦标赛中赢下决赛，对手是蒂博尔伯爵。锦标赛只办一次，输一局就出局：输掉那局或之前的任何一局，或在比赛进行时离开帕西弗罗拉，就得不到。
+2116569410||PotP_MissableTip_Card_Geralt|完成「致命阴谋」后，塔勒会和你打牌赢取这张卡。若他后来在「国家理性」中死去，你可以从他的牌柜里搜到。若你在「雾之岛」前没完成「致命阴谋」，就得不到。
+2116569411||PotP_MissableTip_Card_Milva|在「生死攸关」的化装舞会上，牌师会依次与你打三局。赢下第一局可得米尔瓦。一旦你随特莉丝去喷泉，或在宴会期间离开庄园，牌局就结束，你也得不到。
+2116569412||PotP_MissableTip_Card_Bruxa|在「生死攸关」的化装舞会上，牌师会依次与你打三局。赢下第二局可得这张卡。一旦你随特莉丝去喷泉，或在宴会期间离开庄园，牌局就结束，你也得不到。
+2116569413||PotP_MissableTip_Card_Dandelion|在「生死攸关」的化装舞会上，牌师会依次与你打三局。赢下第三局可得丹德里恩。一旦你随特莉丝去喷泉，或在宴会期间离开庄园，牌局就结束，你也得不到。
+2116569414||PotP_MissableTip_Card_Nekker|在「循线追踪」中哈蒙德带着这张卡：杀死他后从尸体上搜取。若任务在找到他之前失败，或你没搜刮他就离开，就得不到。
+2116568671||PotP_NotificationLine_ShadesOfIron|「铁影」物品(DYNAMC_REPLACE)
+2116568672||PotP_NotificationLine_Sites|废弃村庄(DYNAMC_REPLACE)
+2116568673||PotP_NotificationLine_AbandonedSite|已更新废弃村庄：
+2116568674||PotP_NotificationLine_Guard|守卫的宝藏(DYNAMC_REPLACE)
+2116568675||PotP_NotificationLine_GuardedTreasure|已更新守卫的宝藏：
+2116568676||PotP_NotificationLine_Distr|遇险者(DYNAMC_REPLACE)
+2116568677||PotP_NotificationLine_PersonInDistress|已更新遇险者：
+2116568678||PotP_NotificationLine_Knigh|遇险的游侠骑士(DYNAMC_REPLACE)
+2116568679||PotP_NotificationLine_Infes|葡萄园虫害(DYNAMC_REPLACE)
+2116568680||PotP_NotificationLine_Hanse|汉萨基地(DYNAMC_REPLACE)
+2116568681||PotP_NotificationLine_KnightInDistress|已更新遇险骑士：
+2116568682||PotP_NotificationLine_InfestedVineyard|已更新葡萄园虫害：
+2116568683||PotP_NotificationLine_HanseBase|已更新汉萨基地：
+2116568684||PotP_NotificationLine_Stash|玩家储物箱(DYNAMC_REPLACE)
+2116568685||PotP_NotificationLine_PlayerStash|已更新玩家储物箱：
+2116568686||PotP_NotificationLine_Cache|走私者的货物(DYNAMC_REPLACE)
+2116568687||PotP_NotificationLine_SmugglersCache|已更新走私者的货物：
+2116568688||PotP_NotificationLine_Spoil|战争战利品(DYNAMC_REPLACE)
+2116568689||PotP_NotificationLine_SpoilsOfWar|已更新战争战利品：
+2116568690||PotP_NotificationLine_Hiddn|隐藏的宝藏(DYNAMC_REPLACE)
+2116568691||PotP_NotificationLine_HiddenTreasure|已更新隐藏的宝藏：
+2116568692||PotP_InstallMessage|感谢安装 猎魔人之路。<br/><br/>可从径向菜单打开，或用你在设置标签页中选定的按键打开。
+2116568693||PotP_NullMessage|没有可更新的内容…
+2116568694||PotP_QUESTCOMPLETE|（已完成）
+2116568695||PotP_QUESTINPROGRESS|（进行中）
+2116568696||PotP_TROPHY_REPLACER1|ies
+2116568697||PotP_TROPHY_REPLACER2|y
+2116568698||PotP_PLURAL_REPLACER|s
+2116568699||PotP_NewGamePlusMessage|进度已为新游戏+重置
+2116568700||PotP_Tooltip_Collected|（已收集）
+2116568701||PotP_Tooltip_Needed|（需要）
+2116568702||ProgressOnThePath_PreviewTag_RA|<font size="17" color="#C8566B">（随机）</font>
+2116568703||PotP_NewContentAdded|现已追踪 [COUNT] 个新条目。
+2116568704||PotP_NewContentRemoved|不再追踪 [COUNT] 个条目。
+2116568705||potp_overlay_load_a_save|载入存档以查看你的进度。
+2116568706||potp_overlay_not_started|猎魔人之路 尚未开始。
+2116568707||potp_overlay_building|猎魔人之路 仍在构建列表。
+2116568708||potp_ov_set_meditation|<font color="#479c9d">完全更新：冥想时</font>
+2116568709||potp_ov_set_hotkey|<font color="#479c9d">完全更新：使用快捷键</font>
+2116568710||potp_ov_set_notify_size|<font color="#7FD8BE">全局设置：通知字体大小</font>
+2116568711||potp_ov_set_notify_time|<font color="#7FD8BE">全局设置：通知显示时间</font> <font size="16">（以秒为单位）</font>
+2116568712||potp_ov_set_notify_colour|<font color="#7FD8BE">全局设置：通知文字颜色</font>
+2116568713||potp_ov_set_full_quest|<font color="#FF7D63">完全更新通知：包含任务更新</font>
+2116568714||potp_ov_set_full_event|<font color="#FF7D63">完全更新通知：包含随机事件更新</font>
+2116568715||potp_ov_set_full_gwent|<font color="#FF7D63">完全更新通知：包含昆特牌更新</font>
+2116568716||potp_ov_set_full_items|<font color="#FF7D63">完全更新通知：包含物品更新</font>
+2116568717||potp_ov_set_full_world|<font color="#FF7D63">完全更新通知：包含地图标记更新</font>
+2116568718||potp_ov_set_full_nulls|<font color="#FF7D63">主更新通知：显示空更新</font> <font size="16">（没有可更新的内容…）</font>
+2116568719||potp_ov_set_pins_show|<font color="#F56C77">事件地图标记：显示地图标记</font>
+2116569432||potp_ov_set_pins_minimap|<font color="#F56C77">事件地图标记：在小地图显示</font>
+2116568720||potp_ov_set_pins_description|<font color="#F56C77">事件地图标记：显示描述</font>
+2116568721||potp_ov_set_pins_radius|<font color="#F56C77">事件地图标记：标记半径</font>
+2116568722||potp_ov_set_pins_type|<font color="#F56C77">事件地图标记：标记图标</font>
+2116568723||potp_ov_set_pins_type_0|任务发布者
+2116568724||potp_ov_set_pins_type_1|任务发布者（石之心）
+2116568725||potp_ov_set_pins_type_2|任务发布者（血与酒）
+2116568726||potp_ov_set_pins_type_3|主线任务
+2116568727||potp_ov_set_pins_type_4|问号
+2116568728||potp_ov_set_page_general|通用
+2116568729||potp_ov_set_page_notifications|通知
+2116568730||potp_ov_set_back_quest|<font color="#FFE194">实时更新：显示任务更新</font>
+2116568731||potp_ov_set_back_event|<font color="#FFE194">实时更新：显示随机事件更新</font>
+2116568732||potp_ov_set_back_gwent|<font color="#FFE194">实时更新：显示昆特牌更新</font>
+2116568733||potp_ov_set_back_items|<font color="#FFE194">实时更新：显示物品更新</font>
+2116568734||potp_ov_set_back_world|<font color="#FFE194">实时更新：显示地图标记更新</font>
+2116568735||potp_ov_set_misc_event|<font color="#DE8971">其他：新事件解锁通知</font>
+2116568736||potp_ov_set_misc_enter|<font color="#DE8971">其他：手动切换状态通知</font>
+2116568737||potp_ov_set_preset_enabled|<font color="#2ba84a">启用</font>
+2116568738||potp_ov_set_preset_lite|<font color="#ECE1A2">精简模式</font>
+2116568739||potp_ov_set_preset_disabled|<font color="#C8566B">禁用</font>
+2116568740||potp_ov_set_ngplus|<font color="#DE8971">为新游戏+重置已完成记录</font>
+2116568741||potp_ov_set_notify_modupdate|<font color="#7FD8BE">全局设置：显示模组更新通知</font>
+2116568742||potp_ov_set_tooltips|<font color="#479c9d">显示收集状态提示</font>
+2116568743||potp_ov_set_page_general_intro|<font color="#9BAADD">猎魔人之路</font> 会在游戏过程中追踪你的任务、随机事件、世界地图地点、可收集物品和昆特牌。<br/>将鼠标悬停在设置上可查看其作用。
+2116568744||potp_ov_set_meditation_hint|每当你开始冥想时，全面更新 猎魔人之路 追踪的所有内容，然后显示新增内容的摘要。
+2116568745||potp_ov_set_hotkey_hint|让你随时用「全面更新」键执行全面更新，该键可在控制设置中更改。每 5 秒可使用一次。
+2116568746||potp_ov_set_tooltips_hint|在商店和制作菜单中，于已追踪装备、战利品和昆特牌的名称后加上（已收集）或（需要），让你一眼看出是否还需要。
+2116568747||potp_ov_set_pins_show_hint|为每个已解锁但尚未完成的随机事件显示地图标记。
+2116569433||potp_ov_set_pins_minimap_hint|也在小地图上显示你所在区域的事件标记。关闭时，只显示在世界地图上。
+2116568748||potp_ov_set_pins_description_hint|开启时，每个事件标记会描述其事件。关闭时，所有标记使用相同的通用描述。
+2116568749||potp_ov_set_pins_radius_hint|地图上每个事件标记周围所绘区域圆的大小。
+2116568750||potp_ov_set_pins_type_hint|事件地图标记使用的图标。
+2116568751||potp_ov_set_ngplus_hint|要开始新游戏+？开启此项并关闭菜单，即可清除该存档记录的所有内容。应用后会自动关闭。
+2116568752||potp_ov_set_page_notifications_intro|选择 猎魔人之路 显示哪些通知以及它们的外观。<br/><font color="#9BAADD">主更新</font>通知汇总一次全面更新。<font color="#9BAADD">实时更新</font>会在你完成某事的瞬间出现。
+2116568753||potp_ov_set_page_notifications_presets|<font color="#9BAADD">启用：</font>显示所有通知。<font color="#9BAADD">精简模式：</font>只显示全面更新摘要和新事件消息，不含实时更新。<font color="#9BAADD">禁用：</font>不显示任何通知。
+2116568754||potp_ov_set_notify_modupdate_hint|当 猎魔人之路 更新到新版本时显示消息。
+2116568755||potp_ov_set_notify_size_hint|通知文字的字号。
+2116568756||potp_ov_set_notify_colour_hint|通知中名称的颜色。可选用色板之一，或用色相、饱和度、亮度自行调配。
+2116568757||potp_ov_set_notify_time_hint|每条通知在屏幕上停留的秒数。
+2116568758||potp_ov_set_full_quest_hint|在全面更新摘要中列出已完成的任务。
+2116568759||potp_ov_set_full_world_hint|在全面更新摘要中列出已完成的世界地图地点。
+2116568760||potp_ov_set_full_items_hint|在全面更新摘要中列出新收集的物品。
+2116568761||potp_ov_set_full_gwent_hint|在全面更新摘要中列出新收集的昆特牌。
+2116568762||potp_ov_set_full_event_hint|在全面更新摘要中列出已完成的随机事件。
+2116568763||potp_ov_set_full_nulls_hint|即使没有发现新内容，也显示全面更新摘要。
+2116568764||potp_ov_set_back_quest_hint|完成任务时立即显示通知。
+2116568765||potp_ov_set_back_world_hint|完成世界地图地点时立即显示通知。
+2116568766||potp_ov_set_back_items_hint|收集到已追踪物品时立即显示通知。
+2116568767||potp_ov_set_back_gwent_hint|收集到昆特牌时立即显示通知。
+2116568768||potp_ov_set_back_event_hint|完成随机事件时立即显示通知。
+2116568769||potp_ov_set_misc_event_hint|新的随机事件可用时显示通知，包含名称和地点。
+2116568770||potp_ov_set_misc_missable|<font color="#DE8971">其他：易错过任务警告</font>
+2116568771||potp_ov_set_misc_missable_hint|在临界点关闭你尚未完成的易错过任务之前，暂停游戏并显示列出这些任务的警告。错过易错过任务时也会显示通知。
+2116568772||potp_ov_set_misc_tracker|<font color="#DE8971">其他：追踪任务上的易错过提示</font>
+2116568773||potp_ov_set_misc_tracker_hint|当任务易错过，或包含仍有易错过任务开放的临界点时，在 HUD 的追踪任务目标下方添加提示。
+2116569424||potp_ov_set_misc_tracker_style|<font color="#DE8971">其他：追踪任务提示的显示方式</font>
+2116569425||potp_ov_set_misc_tracker_style_hint|「面板」会在 HUD 任务列表下方单独画出提示面板，列出临界点将关闭的任务。「目标文本」则以 HUD 自带字体把提示作为普通文字行加到最后一个目标后。
+2116569426||potp_ov_set_misc_tracker_style_0|任务列表下方的面板
+2116569427||potp_ov_set_misc_tracker_style_1|写在目标文字中
+2116568774||potp_ov_area_0|全部区域
+2116568775||potp_ov_area_1|白果园
+2116568776||potp_ov_area_2|威伦
+2116568777||potp_ov_area_3|诺维格瑞
+2116568778||potp_ov_area_4|史凯利格
+2116568779||potp_ov_area_5|陶森特
+2116568780||potp_ov_area_6|凯尔莫罕
+2116568781||potp_ov_area_7|维吉玛
+2116569381||potp_ov_area_8|螺旋阶梯
+2116569415||potp_item_name_pathfinder|寻路者
+2116569416||potp_item_desc_pathfinder|一柄发黑的钢剑，护手处有金色罗盘玫瑰，为走遍每一条路的人打造。它会随持有者的步伐成长。
+2116569417||potp_item_name_navigator|领航者
+2116569418||potp_item_desc_navigator|一柄镶有北极星和蓝宝石的银剑，为追随每条道路直到尽头的人打造。它会随持有者一同成长。
+2116569419||potp_ach_pack_title|猎魔人之路
+2116569420||potp_ach_pathfinder_title|寻路者
+2116569421||potp_ach_pathfinder_desc|找到白果园地图上的每个地点：路标、力量之地、营地、宝藏、巢穴和废弃地点。
+2116569422||potp_ach_navigator_title|领航者
+2116569423||potp_ach_navigator_desc|追随白果园的每个任务直到尽头：序章、支线任务、狩魔委托和寻宝任务。
+2116568782||potp_ov_tab_quests_caps|任务
+2116568783||potp_ov_tab_world_caps|世界地图
+2116568784||potp_ov_tab_items_caps|物品
+2116568785||potp_ov_tab_gwent_caps|昆特牌
+2116568786||potp_ov_tab_missable_caps|易错过
+2116568787||potp_ov_tab_bestiary_caps|怪物图鉴
+2116568788||potp_ov_tab_achievements_caps|成就
+2116568789||potp_ov_tab_settings_caps|设置
+2116568790||potp_ov_tab_quests|任务
+2116568791||potp_ov_tab_world|世界地图
+2116568792||potp_ov_tab_items|物品
+2116568793||potp_ov_tab_gwent|昆特牌
+2116568794||potp_ov_tab_missable|易错过
+2116568795||potp_ov_tab_bestiary|怪物图鉴
+2116568796||potp_ov_tab_achievements|成就
+2116568797||potp_ov_tab_settings|设置
+2116568798||potp_ov_title_caps|猎魔人之路
+2116568799||potp_ov_all_caps|全部
+2116568800||potp_ov_part_0|不归点
+2116568801||potp_ov_part_1|选择与结局
+2116568802||potp_ov_part_2|容易失败
+2116568803||potp_ov_happening_now|正在发生
+2116568804||potp_ov_passed|已结束
+2116568805||potp_ov_dir_up|上
+2116568806||potp_ov_dir_down|下
+2116568807||potp_ov_dir_left|左
+2116568808||potp_ov_dir_right|右
+2116568809||potp_ov_key_home|Home
+2116568810||potp_ov_key_end|End
+2116568811||potp_ov_key_insert|Insert
+2116568812||potp_ov_key_delete|Delete
+2116568813||potp_ov_key_page_up|PageUp
+2116568814||potp_ov_key_page_down|PageDown
+2116568815||potp_ov_key_pause|Pause
+2116568816||potp_ov_key_print_screen|PrtSc
+2116568817||potp_ov_key_num_lock|NumLock
+2116568818||potp_ov_key_right_ctrl|右Ctrl
+2116568819||potp_ov_key_right_alt|右Alt
+2116568820||potp_ov_key_left_win|左Win
+2116568821||potp_ov_key_right_win|右Win
+2116568822||potp_ov_key_menu|菜单键
+2116568823||potp_ov_key_number|按键 [1]
+2116568824||potp_ov_key_enter|回车
+2116568825||potp_ov_key_esc|Esc
+2116568826||potp_ov_status_undiscovered|未发现
+2116568827||potp_ov_status_not_collected|未收集
+2116568828||potp_ov_status_not_started|未开始
+2116568829||potp_ov_status_discovered|已发现
+2116568830||potp_ov_status_completed|已完成
+2116568831||potp_ov_status_ignored|已忽略
+2116568832||potp_ov_status_in_progress|进行中
+2116568833||potp_ov_status_missed|已错过
+2116568834||potp_ov_status_locked|未解锁
+2116568835||potp_ov_status_unlocked|已解锁
+2116568836||potp_ov_x_of_y|[1] / [2]
+2116568837||potp_ov_x_of_y_on_save|本存档 [1] / [2]
+2116568838||potp_ov_and_more|以及其他 [1] 项
+2116568839||potp_ov_month_1|1月
+2116568840||potp_ov_month_2|2月
+2116568841||potp_ov_month_3|3月
+2116568842||potp_ov_month_4|4月
+2116568843||potp_ov_month_5|5月
+2116568844||potp_ov_month_6|6月
+2116568845||potp_ov_month_7|7月
+2116568846||potp_ov_month_8|8月
+2116568847||potp_ov_month_9|9月
+2116568848||potp_ov_month_10|10月
+2116568849||potp_ov_month_11|11月
+2116568850||potp_ov_month_12|12月
+2116568851||potp_ov_first_seen_on|首次见到：[1]
+2116568852||potp_ov_unlocked_on|解锁于 [1]
+2116568853||potp_ov_group_w3|巫师3
+2116568854||potp_ov_group_hos|石之心
+2116568855||potp_ov_group_baw|血与酒
+2116568856||potp_ov_hidden_achievement|隐藏成就
+2116568857||potp_ov_unlock_to_see|解锁后可查看达成条件。
+2116568858||potp_ov_store_no_date|该平台不提供日期，此处显示的是悬浮窗首次发现它解锁的时间。
+2116568859||potp_ov_what_it_asks|达成条件
+2116568860||potp_ov_secret_until_unlocked|此项在你解锁前是秘密。你可以在设置中显示秘密项。
+2116568861||potp_ov_on_this_save|本存档
+2116568862||potp_ov_how_rare|稀有度
+2116568863||potp_ov_rarity|在 [2] 上有 [1]% 的玩家拥有。
+2116568864||potp_ov_this_store|该平台
+2116568865||potp_ov_secret_left|剩余秘密
+2116568866||potp_ov_with_a_count|含计数
+2116568867||potp_ov_read_from|读取自 [1]。
+2116568868||potp_ov_unlocked_from_game|解锁内容来自游戏，游戏未提供日期。
+2116568869||potp_ov_unlocked_from_game_on|[1] 上解锁的内容来自游戏，游戏未提供日期。
+2116568870||potp_ov_waiting_for_unlocks|等待游戏报告解锁内容。
+2116568871||potp_ov_nothing_in_region|此区域没有内容。
+2116568872||potp_ov_nothing_showing|没有可显示的内容
+2116568873||potp_ov_nothing_yet|暂无内容
+2116568874||potp_ov_added_by_mod|由模组添加
+2116568875||potp_ov_undiscovered_creature|未发现的生物
+2116568876||potp_ov_hint_tilt_pad|右摇杆倾斜，按住 [zoom] 放大
+2116568877||potp_ov_hint_tilt_mouse|拖动倾斜，按住 [zoom] 放大
+2116568878||potp_ov_hint_turn_pad|右摇杆旋转，按住 [zoom] 放大
+2116568879||potp_ov_hint_turn_mouse|拖动旋转，按住 [zoom] 放大
+2116568880||potp_ov_no_model|没有可展示的模型
+2116568881||potp_ov_loading|载入中
+2116568882||potp_ov_not_in_bestiary|尚未收录进图鉴
+2116568883||potp_ov_joins_bestiary|遇到或读到相关资料后才会收录进图鉴。可在设置中显示未发现的条目。
+2116568884||potp_ov_works_against|有效应对方式
+2116568885||potp_ov_about_it|简介
+2116568886||potp_ov_also_closes|同时关闭的内容
+2116568887||potp_ov_still_to_do|此处仍未完成
+2116568888||potp_ov_nothing_outstanding|没有其他未完成项。
+2116568889||potp_ov_across_continent|全大陆
+2116568890||potp_ov_by_section|按章节
+2116568891||potp_ov_prompts_automatic|自动
+2116568892||potp_ov_prompts_keyboard|键盘
+2116568893||potp_ov_controller|手柄
+2116568894||potp_ov_on|开
+2116568895||potp_ov_off|关
+2116568896||potp_ov_the_window|窗口
+2116568897||potp_ov_scale|缩放
+2116568898||potp_ov_scale_hint|窗口中所有内容的大小。松开后文字会按新尺寸重新绘制。
+2116568899||potp_ov_width|宽度
+2116568900||potp_ov_width_hint|窗口占屏幕宽度的比例。各列分摊可用宽度。
+2116568901||potp_ov_height|高度
+2116568902||potp_ov_height_hint|窗口占屏幕高度的比例。窗口越高，一次显示的列表内容越多。
+2116568903||potp_ov_opacity|不透明度
+2116568904||potp_ov_opacity_hint|窗口背景的不透明程度。数值越低，越能透出游戏画面。
+2116568905||potp_ov_dim|压暗画面
+2116568906||potp_ov_dim_hint|窗口后方的画面变暗程度。0% 时保持原样。
+2116568907||potp_ov_position|位置
+2116568908||potp_ov_position_hint|将窗口移回屏幕中央。可通过拖动顶部栏空白处移动窗口。
+2116568909||potp_ov_centre_it|居中
+2116568910||potp_ov_controls|操作
+2116568911||potp_ov_open_key|呼出按键
+2116568912||potp_ov_open_key_hint|打开和关闭窗口的按键，叠加在径向菜单提示之上。选择此项后按下想要的键，Esc 取消。
+2116568913||potp_ov_press_a_key|请按键...
+2116568914||potp_ov_button_prompts|按键提示
+2116568915||potp_ov_button_prompts_hint|窗口显示的按键提示类型。自动会跟随你最近使用的设备。
+2116568916||potp_ov_controller_hint|提示中手柄按键的名称与符号。自动会跟随游戏识别到的手柄。
+2116568917||potp_ov_while_open|窗口打开时
+2116568918||potp_ov_pause_game|暂停游戏
+2116568919||potp_ov_pause_game_hint|窗口打开时暂停世界。关闭时时间继续流逝，但角色仍不会响应操作。
+2116568920||potp_ov_last_tab|记住上次标签页
+2116568921||potp_ov_last_tab_hint|打开时停留在上次查看的标签页。关闭时总是打开任务页。
+2116568922||potp_ov_show_undiscovered|显示未发现的生物
+2116568923||potp_ov_show_undiscovered_hint|显示你还没遇到的怪物图鉴条目，含画像和弱点，可能剧透怪物与任务。关闭时显示为“未发现的生物”。
+2116568924||potp_ov_show_secret|显示隐藏成就
+2116568925||potp_ov_show_secret_hint|显示成就商店在解锁前保密的内容，可能剧透剧情。关闭时显示为“隐藏成就”。
+2116568926||potp_ov_notification_position_hint|PotP 通知显示的位置。放置时窗口会让开。
+2116568927||potp_ov_place_it|放置
+2116568928||potp_ov_defaults|默认
+2116568929||potp_ov_defaults_hint|将所有设置恢复为初始状态。
+2116568930||potp_ov_reset_all|全部重置
+2116568931||potp_ov_items_and_cards_caps|物品与卡牌
+2116568932||potp_ov_place_notification|放置通知
+2116568933||potp_ov_place_drag|拖动它，或使用方向键、十字键、左摇杆移动。
+2116568934||potp_ov_place_keep|[accept] 确认，[back] 取消。
+2116568935||potp_ov_place_game_note|游戏自带的通知显示在左下角。你的通知会等它结束后再显示。
+2116568936||potp_ov_presets_caps|预设
+2116568937||potp_ov_reset_caps|重置
+2116568938||potp_ov_ng_reset_hint|若开启，关闭此窗口后会清除为二周目记录的内容。
+2116568939||potp_ov_this_page|本页
+2116568940||potp_ov_apply|应用
+2116568941||potp_ov_reset_it|重置
+2116568942||potp_ov_preset_hint|将本页设置应用为 [1] 预设。
+2116568943||potp_ov_reset_page_hint|将本页所有设置恢复为模组默认值。
+2116568944||potp_ov_status_auto_hint|恢复为跟随游戏进度。
+2116568945||potp_ov_status_completed_hint|无论游戏如何判定，都计为已完成。
+2116568946||potp_ov_status_ignored_hint|计为已完成，用于你无意完成的内容。
+2116568947||potp_ov_status_missed_hint|无论游戏如何判定，都计为已错过。
+2116568948||potp_ov_missable|易错过
+2116568949||potp_ov_missable_hint|可能永久错过的条目。「仅限易错过」无论如何都会显示它们。
+2116568950||potp_ov_completed_hint|你已完成的所有内容。
+2116568951||potp_ov_ignored_hint|你标记为不打算做的所有内容。
+2116568952||potp_ov_change_visibility_caps|更改可见性
+2116568953||potp_ov_visibility_note|各标签页上列表所显示的内容。
+2116568954||potp_ov_shown_caps|已显示
+2116568955||potp_ov_hidden_caps|已隐藏
+2116568956||potp_ov_change_status_caps|更改状态
+2116568957||potp_ov_current_caps|当前
+2116568958||potp_ov_up_down|上下移动
+2116568959||potp_ov_left_right|左右切换
+2116568960||potp_ov_move|移动
+2116568961||potp_ov_show_hide|显示或隐藏
+2116568962||potp_ov_done|完成
+2116568963||potp_ov_cancel|取消
+2116568964||potp_ov_change_tab|切换标签
+2116568965||potp_ov_previous|上一个
+2116568966||potp_ov_next|下一个
+2116568967||potp_ov_page|翻页
+2116568968||potp_ov_change|更改
+2116568969||potp_ov_choose|选择
+2116568970||potp_ov_scroll_text|滚动文字
+2116568971||potp_ov_region|区域
+2116568972||potp_ov_change_status|更改状态
+2116568973||potp_ov_enlarge|放大
+2116568974||potp_ov_expand_collapse|展开或折叠
+2116568975||potp_ov_change_visibility|更改可见性
+2116568976||potp_ov_refresh|刷新
+2116568977||potp_ov_close|关闭
+2116568978||potp_ov_reading|读取中
+2116568979||potp_ov_no_pack|成就包不在：MOD 是否已安装？
+2116568980||potp_ov_reading_progress|正在读取你的进度…
+2116568981||potp_ov_waiting_for_game|等待游戏
+2116568982||potp_ov_script_failed|脚本未响应
+2116568983||potp_ov_no_scripts|未找到脚本
+2116568984||potp_ov_reading_stopped|读取已停止
+2116568985||potp_ov_wrong_build|版本不匹配
+2116568986||potp_ov_no_tick|无法挂接脚本 tick。
+2116568987||potp_ov_urgent_quest|临界点进行中：「[1]」
+2116568988||potp_ov_still_open|仍开放：[1]
+2116568989||potp_ov_scroll_details|滚动查看详情
+2116568990||potp_ov_understood|明白了
+2116568991||potp_ov_also_in_group|也在此组
+2116568992||potp_ov_in_this_group|在此组
+2116568993||potp_ov_model_pin|标记
+2116568994||potp_ov_model_unpin|取消标记
+2116568995||potp_ov_model_pinned|已标记
+2116568996||potp_ov_anim_determined|坚毅
+2116568997||potp_ov_anim_proud|自豪
+2116568998||potp_ov_anim_aggressive|凶悍
+2116568999||potp_ov_anim_cheerful|愉快
+2116569000||potp_ov_anim_bored|无聊
+2116569001||potp_ov_anim_sad|悲伤
+2116569002||potp_ov_anim_exhausted|疲惫
+2116569003||potp_ov_anim_ready|准备战斗
+2116569004||potp_ov_ward_open|衣柜
+2116569005||potp_ov_ward_title|衣柜
+2116569006||potp_ov_ward_note|仅为预览。此处不会改变杰洛特已装备的物品。
+2116569007||potp_ov_ward_armour|护甲
+2116569008||potp_ov_ward_trousers|裤子
+2116569009||potp_ov_ward_boots|靴子
+2116569010||potp_ov_ward_gloves|手套
+2116569011||potp_ov_ward_steel|钢剑
+2116569012||potp_ov_ward_silver|银剑
+2116569013||potp_ov_ward_crossbow|十字弓
+2116569014||potp_ov_ward_masks|面具
+2116569015||potp_ov_ward_lowered|[1]（放下）
+2116569016||potp_ov_ward_search|搜索
+2116569017||potp_ov_ward_search_title|搜索衣柜
+2116569018||potp_ov_ward_search_hint|输入名称以搜索所有栏位
+2116569019||potp_ov_ward_search_none|没有匹配项
+2116569020||potp_ov_ward_jump|前往
+2116569021||potp_ov_ward_outfits|已保存的搭配
+2116569022||potp_ov_ward_save|保存搭配
+2116569023||potp_ov_ward_no_outfits|尚未保存
+2116569024||potp_ov_ward_outfit_name|搭配 [1]
+2116569025||potp_ov_ward_collected|已收集
+2116569026||potp_ov_ward_not_collected|未收集
+2116569027||potp_ov_ward_category|类别
+2116569028||potp_ov_ward_delete|删除
+2116569029||potp_ov_ward_clear|全部清除
+2116569030||potp_ov_ward_stance|站姿
+2116569031||potp_ov_ward_stance_now|站姿：[1]
+2116569032||potp_ov_ward_wear|穿上
+2116569033||potp_ov_ward_take_off|脱下
+2116569034||potp_ov_ward_wearing|已穿戴
+2116569035||potp_ov_ward_show_untracked|显示未追踪
+2116569036||potp_ov_ward_hide_untracked|隐藏未追踪
+2116569037||potp_ov_ward_back|返回物品
+2116569038||potp_ov_ward_empty|没有此类物品
+2116569039||potp_ov_ward_hint_mouse|拖动旋转，滚轮缩放
+2116569040||potp_ov_ward_hint_pad|右摇杆旋转与缩放
+2116569041||potp_ov_item_stats|属性
+2116569042||potp_ov_item_slots|强化栏位：[1]
+2116569043||potp_ov_tab_kills_caps|击杀
+2116569044||potp_ov_tab_kills|击杀
+2116569045||potp_ov_kill_page_unique|独特
+2116569046||potp_ov_kill_page_generic|怪物与人
+2116569047||potp_ov_kill_col_name|名称
+2116569048||potp_ov_kill_col_last|最近击杀
+2116569049||potp_ov_kill_col_share|占比
+2116569050||potp_ov_kill_col_slain|已击杀
+2116569051||potp_ov_kill_why_boss|首领
+2116569052||potp_ov_kill_why_contract|委托
+2116569053||potp_ov_kill_why_named|有名之敌
+2116569054||potp_ov_kill_sum_unique|已击杀 [1] 个独特敌人。
+2116569055||potp_ov_kill_sum_generic|已击杀 [1] 种。
+2116569056||potp_ov_kill_none_unique|尚未击杀任何独特敌人
+2116569057||potp_ov_kill_none_generic|尚未击杀任何目标
+2116569058||potp_ov_kill_none_kind|尚未击杀此类目标
+2116569059||potp_ov_kill_none_note|统计从此版本的 MOD 开始。游戏不保留更早的击杀记录。
+2116569060||potp_ov_kill_reading|正在读取击杀列表
+2116569061||potp_ov_kill_page|翻页
+2116569062||potp_ov_kill_sort_count|排序：击杀最多
+2116569063||potp_ov_kill_sort_name|排序：名称
+2116569064||potp_ov_kill_kind_all|所有种类
+2116569065||potp_ov_kill_place_unknown|荒野
+2116569066||potp_ov_kill_unnamed|无名之敌
+2116569067||potp_ov_kill_cat_0|未知
+2116569068||potp_ov_kill_cat_1|残物
+2116569069||potp_ov_kill_cat_2|食尸生物
+2116569070||potp_ov_kill_cat_3|诅咒者
+2116569071||potp_ov_kill_cat_4|野兽
+2116569072||potp_ov_kill_cat_5|昆虫生物
+2116569073||potp_ov_kill_cat_6|吸血鬼
+2116569074||potp_ov_kill_cat_7|幽灵
+2116569075||potp_ov_kill_cat_8|龙类
+2116569076||potp_ov_kill_cat_9|混合兽
+2116569077||potp_ov_kill_cat_10|食人魔
+2116569078||potp_ov_kill_cat_11|人类
+2116569079||potp_ov_kill_cat_12|其他
+2116569080||potp_ov_kill_cat_13|元素生物
+2116569081||potp_ov_kill_cat_14|动物
+2116569082||potp_ov_kill_how_with|以 [1] 击杀
+2116569083||potp_ov_kill_how_burning|烧死
+2116569084||potp_ov_kill_how_bleeding|失血而死
+2116569085||potp_ov_kill_how_poison|中毒而死
+2116569086||potp_ov_kill_how_charmed|被魅惑的盟友砍死
+2116569087||potp_ov_kill_how_fists|赤手空拳击杀
+2116569088||potp_ov_kill_how_crossbow|用十字弓击杀
+2116569089||potp_ov_kill_sign_aard|阿尔德
+2116569090||potp_ov_kill_sign_yrden|亚登
+2116569091||potp_ov_kill_sign_igni|伊格尼
+2116569092||potp_ov_kill_sign_quen|昆恩
+2116569093||potp_ov_kill_sign_axii|亚克席
+2116569094||potp_ov_kill_line_m_1|又一个[1]在[2]化作了泥土。
+2116569095||potp_ov_kill_line_m_2|[2]的空气里少了一个[1]的恶臭。
+2116569096||potp_ov_kill_line_m_3|又一个[1]在[2]领教了猎魔人的厉害。
+2116569097||potp_ov_kill_line_m_4|今夜[2]少了一个[1]。
+2116569098||potp_ov_kill_line_m_5|[2]的百姓少了一个要害怕的[1]。
+2116569099||potp_ov_kill_line_m_6|又一个[1]在[2]明白了猎魔人为何能拿钱。
+2116569100||potp_ov_kill_line_m_7|那个[1]只剩下在[2]流传的故事了。
+2116569101||potp_ov_kill_line_m_8|[2]的乌鸦又多了一个[1]可吃。
+2116569102||potp_ov_kill_line_m_9|[2]少了一个可以议论的[1]。
+2116569103||potp_ov_kill_line_m_10|又一个[1]再也看不到[2]的日出。
+2116569104||potp_ov_kill_line_m_11|一个[1]在[2]狩猎，却遇上了猎魔人。
+2116569105||potp_ov_kill_line_m_12|银剑在[2]对一个[1]起了作用。
+2116569106||potp_ov_kill_line_m_13|[2]的吟游诗人又多了一个不会歌颂的[1]。
+2116569107||potp_ov_kill_line_m_14|一个[1]在[2]犯下了最后的错误。
+2116569108||potp_ov_kill_line_m_15|在[2]的某处，一个[1]倒在它倒下的地方。
+2116569109||potp_ov_kill_line_m_16|[2]的荒野少了一个作祟的[1]。
+2116569110||potp_ov_kill_line_m_17|[2]的百姓可以感谢猎魔人，少了一个[1]。
+2116569111||potp_ov_kill_line_m_18|又一个[1]在[2]走错了路。
+2116569112||potp_ov_kill_line_m_19|[2]的那个[1]再也用不着它的巢穴了。
+2116569113||potp_ov_kill_line_m_20|[2]的草药师少了一个要提醒的[1]。
+2116569114||potp_ov_kill_line_m_21|又一个[1]在[2]结束了它的日子。
+2116569115||potp_ov_kill_line_m_22|一个[1]在[2]扑了上来，那是它做的最后一件事。
+2116569116||potp_ov_kill_line_m_23|[2]的那个[1]上了一堂银剑课。
+2116569117||potp_ov_kill_line_m_24|又一个[1]留给了[2]的苍蝇。
+2116569118||potp_ov_kill_line_m_25|[2]可以稍微松口气了：[1]已倒下。
+2116569119||potp_ov_kill_line_m_26|一个[1]在[2]挑起了一场它打不完的架。
+2116569120||potp_ov_kill_line_m_27|那个[1]再也不会骚扰[2]的村庄了。
+2116569121||potp_ov_kill_line_m_28|又一个[1]在[2]被猎杀。
+2116569122||potp_ov_kill_line_m_29|[2]的旅人与家之间少了一个[1]。
+2116569123||potp_ov_kill_line_m_30|一个[1]在[2]遇上了一把自己的速度逃不过的剑。
+2116569124||potp_ov_kill_line_h_1|[2]的路上少了一个[1]。
+2116569125||potp_ov_kill_line_h_2|今夜[2]少了一个[1]。
+2116569126||potp_ov_kill_line_h_3|又一个[1]在[2]挑错了猎魔人。
+2116569127||potp_ov_kill_line_h_4|[2]又多了一个本该走开的[1]。
+2116569128||potp_ov_kill_line_h_5|[2]传来消息：少了一个[1]。
+2116569129||potp_ov_kill_line_h_6|又一个[1]在[2]拔钢剑拔得太快。
+2116569130||potp_ov_kill_line_h_7|一个[1]在[2]本该继续赶路。
+2116569131||potp_ov_kill_line_h_8|又一个[1]回不了[2]的家了。
+2116569132||potp_ov_kill_line_h_9|一个[1]在[2]把猎魔人当成了好下手的对象。
+2116569133||potp_ov_kill_line_h_10|[2]失去了一个[1]，很少有人会哀悼。
+2116569134||potp_ov_kill_line_h_11|又一个[1]在[2]吃了苦头才明白。
+2116569135||potp_ov_kill_line_h_12|一个[1]在[2]伸手抓刀。馊主意。
+2116569136||potp_ov_kill_line_h_13|[2]又多了一个不听劝的[1]。
+2116569137||potp_ov_kill_line_h_14|[2]的乌鸦又多了一个[1]可啄。
+2116569138||potp_ov_kill_line_h_15|一个[1]在[2]耗尽了运气和路。
+2116569139||potp_ov_kill_line_h_16|又一个[1]在[2]的泥里流干了血。
+2116569140||potp_ov_kill_line_h_17|[2]少了一个挡路的[1]。
+2116569141||potp_ov_kill_line_h_18|一个[1]在[2]选择了钢剑而非言语。
+2116569142||potp_ov_kill_line_h_19|又一个[1]不能在[2]的客栈喝酒了。
+2116569143||potp_ov_kill_line_h_20|一个[1]在[2]没看见第二击。
+2116569144||potp_ov_kill_line_h_21|又一个[1]在[2]挑起了架，却打输了。
+2116569145||potp_ov_kill_line_h_22|[2]的掘墓人又多了一个[1]要埋。
+2116569146||potp_ov_kill_line_h_23|一个[1]在[2]不会讲这个故事了。
+2116569147||potp_ov_kill_line_h_24|[2]又埋了一个[1]。
+2116569148||potp_ov_kill_line_h_25|又一个[1]在[2]以为人多就够了。
+2116569149||potp_ov_kill_line_h_26|一个[1]在[2]找错了拔刀的对象。
+2116569150||potp_ov_kill_line_h_27|[2]少了一个[1]去骚扰老实人。
+2116569151||potp_ov_kill_line_h_28|又一个[1]在[2]永久安息了。
+2116569152||potp_ov_kill_line_h_29|一个[1]在[2]领教了突变的意义。
+2116569153||potp_ov_kill_line_h_30|又一个[1]在[2]选错了敌人。
+2116569154||potp_ov_kill_line_u_1|[1]再也不会骚扰[2]了。
+2116569155||potp_ov_kill_line_u_2|[1]终于在[2]倒下。
+2116569156||potp_ov_kill_line_u_3|[1]的故事在[2]终结。
+2116569157||potp_ov_kill_line_u_4|[1]在[2]遇上了猎魔人，就此了结。
+2116569158||potp_ov_kill_line_u_5|[1]在[2]进行了最后的抵抗。
+2116569159||potp_ov_kill_line_u_6|[1]已去，[2]睡得更安稳了。
+2116569160||potp_ov_kill_line_u_7|[1]在[2]咽下了最后一口气。
+2116569161||potp_ov_kill_line_u_8|[1]的故事在[2]以猎魔人的方式终结。
+2116569162||potp_ov_kill_line_u_9|[2]会记住[1]倒下的那一天。
+2116569163||potp_ov_kill_line_u_10|[1]已逝，[2]因此安静了些。
+2116569164||potp_ov_kill_line_u_11|在[2]，[1]终于遇上了对手。
+2116569165||potp_ov_kill_line_u_12|[1]再也不会出现在[2]了。
+2116569166||potp_ov_kill_line_u_13|[1]在[2]奋力一搏，但还不够。
+2116569167||potp_ov_kill_line_u_14|[2]的吟游诗人会为[1]的结局写上一段。
+2116569168||potp_ov_kill_line_u_15|[1]在[2]只犯了一个错：挡了路。
+2116569169||potp_ov_kill_line_u_16|[1]在[2]走到了路的尽头。
+2116569170||potp_ov_kill_line_u_17|[2]见到了[1]的最后一面。
+2116569171||potp_ov_kill_line_u_18|[1]在[2]倒下，世界继续前行。
+2116569172||potp_ov_kill_line_u_19|[2]再也听不到[1]的消息了。
+2116569173||potp_ov_kill_line_u_20|[1]在[2]输掉了最后一场战斗。
+2116569174||potp_ov_kill_line_u_21|一把剑在[2]了结了[1]。
+2116569175||potp_ov_kill_line_u_22|[1]在[2]战斗着倒下。
+2116569176||potp_ov_kill_line_u_23|[2]是众人最后一次见到[1]的地方。
+2116569177||potp_ov_kill_line_u_24|[1]早该遭到清算，清算在[2]到来。
+2116569178||potp_ov_kill_line_u_25|[1]如今属于[2]的传说。
+2116569179||potp_ov_kill_line_u_26|无论[1]追求什么，都在[2]画上了句号。
+2116569180||potp_ov_kill_line_u_27|[2]可以把[1]从忧虑清单上划掉了。
+2116569181||potp_ov_kill_line_u_28|[1]没能从[2]走开。
+2116569182||potp_ov_kill_line_u_29|[1]只剩下[2]流传的一个故事。
+2116569183||potp_ov_kill_line_u_30|[1]在[2]与猎魔人狭路相逢，只有一人继续前行。
+2116569184||potp_ov_kill_line_c_1|那个[1]再也不会骚扰[2]了。
+2116569185||potp_ov_kill_line_c_2|那个[1]终于在[2]倒下。
+2116569186||potp_ov_kill_line_c_3|[2]的一纸委托了结：[1]已死。
+2116569187||potp_ov_kill_line_c_4|那个[1]在[2]遇上了猎魔人，就此了结。
+2116569188||potp_ov_kill_line_c_5|那个[1]在[2]进行了最后的抵抗。
+2116569189||potp_ov_kill_line_c_6|[1]已去，[2]睡得更安稳了。
+2116569190||potp_ov_kill_line_c_7|[2]的委托完成：[1]不会再回来了。
+2116569191||potp_ov_kill_line_c_8|[2]的那个[1]进行了最后一次狩猎。
+2116569192||potp_ov_kill_line_c_9|[2]的告示板可以取下[1]的通缉了。
+2116569193||potp_ov_kill_line_c_10|[2]挣到了赏金：[1]已不复存在。
+2116569194||potp_ov_kill_line_c_11|那个[1]曾是[2]的大麻烦。曾是。
+2116569195||potp_ov_kill_line_c_12|[2]有人欠猎魔人一笔[1]的账。
+2116569196||potp_ov_kill_line_c_13|[2]的那个[1]遇上了银剑，银剑赢了。
+2116569197||potp_ov_kill_line_c_14|那个[1]已死，[2]可以安歇了。
+2116569198||potp_ov_kill_line_c_15|那个[1]最后一次恐吓了[2]。
+2116569199||potp_ov_kill_line_c_16|在[2]追踪并击杀：那个[1]。
+2116569200||potp_ov_kill_line_c_17|[2]的那个[1]走上了所有怪物的老路。
+2116569201||potp_ov_kill_line_c_18|[2]的活干完了：那个[1]已死。
+2116569202||potp_ov_kill_line_c_19|那个[1]在[2]抵抗了一番。它输了。
+2116569203||potp_ov_kill_line_c_20|那个[1]再也不会在[2]出没了。
+2116569204||potp_ov_kill_line_c_21|那个[1]把[2]选为猎场。选错了。
+2116569205||potp_ov_kill_line_c_22|酬劳已付清：[2]的那个[1]已死。
+2116569206||potp_ov_kill_line_c_23|那个[1]曾让[2]做噩梦。不会再有下次。
+2116569207||potp_ov_kill_line_c_24|[2]的那个[1]值每一枚克朗。
+2116569208||potp_ov_kill_line_c_25|那个[1]在[2]有悬赏。如今已兑付。
+2116569209||potp_ov_kill_line_c_26|[2]传来消息：那个[1]终于死了。
+2116569210||potp_ov_kill_line_c_27|那个[1]在[2]倒下，赏金已领取。
+2116569211||potp_ov_kill_line_c_28|[2]再没人需要害怕那个[1]了。
+2116569212||potp_ov_kill_line_c_29|那个[1]曾是[2]的谈资，如今成了战利品。
+2116569213||potp_ov_kill_line_c_30|猎魔人来到[2]取那个[1]的性命，而且得手了。
+2116569214||potp_ov_ward_dye|染色
+2116569215||potp_ov_ward_dye_default|未染色
+2116569216||potp_ov_herald_event|新事件可用
+2116569217||potp_ov_herald_event_sub|位于[1]。打开世界地图寻找。
+2116569218||potp_ov_herald_update|猎魔人之路 已更新
+2116569219||potp_ov_herald_update_head|当前版本 [1]
+2116569220||potp_ov_herald_install_head|感谢安装
+2116569221||potp_ov_herald_install_sub|可从径向菜单打开，或用你在设置标签页中选定的按键打开。
+2116569222||potp_ov_herald_ngplus_head|新游戏+
+2116569223||potp_ov_herald_content_head|你追踪的内容已改变
+2116569224||potp_ov_tour_offer_title|要不要看看新的纵览窗口
+2116569225||potp_ov_tour_offer_body|花一分钟快速浏览这里的各项内容。你随时可以在设置中重新开始。
+2116569226||potp_ov_tour_offer_yes|带我看一遍
+2116569227||potp_ov_tour_offer_no|不用
+2116569228||potp_ov_tour_next|下一步
+2116569229||potp_ov_tour_back|上一步
+2116569230||potp_ov_tour_finish|完成
+2116569231||potp_ov_tour_skip|跳过
+2116569232||potp_ov_tour_step|第 [1] 步，共 [2] 步
+2116569233||potp_ov_tour_setting|导览
+2116569234||potp_ov_tour_setting_hint|带你走遍每个标签页。展示的界面与你日常使用的一样，且不会改变任何内容。
+2116569235||potp_ov_tour_setting_button|开始
+2116569236||potp_ov_tour_progress|你的进度
+2116569237||potp_ov_tour_progress_body|你在整个游戏中已完成的所有内容，相对于 MOD 追踪的全部内容。成就和击杀有各自标签页，不计入此处。
+2116569238||potp_ov_tour_tabs|标签页
+2116569239||potp_ov_tour_tabs_body|每个标签页对应游戏的一部分。用 [prev] 和 [next] 在它们之间切换，或直接点击。
+2116569240||potp_ov_tour_regions|区域
+2116569241||potp_ov_tour_regions_body|用 [left] 和 [right] 把标签页缩小到世界的某个区域。
+2116569242||potp_ov_tour_list|列表
+2116569243||potp_ov_tour_list_body|此标签页内的全部内容，按组排列。用 [updown] 移动，用 [toggle] 展开或收起一组。
+2116569244||potp_ov_tour_detail|详情
+2116569245||potp_ov_tour_detail_body|所选条目的内容、所需条件以及还剩什么要做。
+2116569246||potp_ov_tour_hints|操作提示
+2116569247||potp_ov_tour_hints_body|底部是你当前界面所用的操作，支持键盘或手柄，取决于你使用哪种。点击其中一个即可使用。[refresh] 会从游戏重新读取你的进度。
+2116569248||potp_ov_tour_missable|仅限易错过
+2116569249||potp_ov_tour_missable_body|在任务标签页中，「仅限易错过」显示你可能永久失去的内容，并按关闭它的任务分组。继续剧情前先在这里查看。物品、世界地图和昆特牌也有此功能：点右上角的开关，或在 [vis] 下找到。
+2116569250||potp_ov_tour_items|物品
+2116569251||potp_ov_tour_items_body|每件物品都有自己的模型。拖动它或用右摇杆旋转，[autoturn] 让它自行转动。属性显示在右侧。
+2116569252||potp_ov_tour_wardrobe|衣柜
+2116569253||potp_ov_tour_wardrobe_body|在物品标签页中，[wardrobe] 打开衣柜，你可以为杰洛特换上任何衣物。这只是预览，他实际装备的物品不会改变。以下是用法。
+2116569254||potp_ov_tour_gwent|昆特牌
+2116569255||potp_ov_tour_gwent_body|每张卡牌都呈现游戏中的样貌，并标明去哪里赢取。
+2116569256||potp_ov_tour_bestiary|怪物图鉴
+2116569257||potp_ov_tour_bestiary_body|每种生物，附日志条目和有效的打法。在设置中开启「实时怪物图鉴」后，每种生物会以自身待机动作站立，那些伪装成人的生物还会在两种形态间转换。用 [left] 和 [right] 滚动其条目。
+2116569258||potp_ov_tour_achievements|成就
+2116569259||potp_ov_tour_achievements_body|你的成就，以及每项在此存档中的进度。
+2116569260||potp_ov_tour_kills|击杀
+2116569261||potp_ov_tour_kills_body|杰洛特杀死过的所有目标，按名称列出。[left] 和 [right] 在独特敌人与其他之间切换，[save] 按名称或数量排序，[kind] 显示某一种类。
+2116569262||potp_ov_tour_settings|设置：窗口
+2116569263||potp_ov_tour_settings_body|设置顶部有多个页面：用 [left] 和 [right] 切换。这一页设定窗口的大小、外观和操作方式。移到某项设置上，或将鼠标指向它，即可在下方框中看到其作用。
+2116569264||potp_ov_tour_done|就这些
+2116569265||potp_ov_tour_done_body|你可以随时在设置中重看此教程。狩猎愉快。
+2116569266||potp_ov_item_set|套装加成
+2116569267||potp_ov_item_set_worn|已穿戴 [1] / [2]
+2116569268||potp_ov_item_set_pieces|[1] 件
+2116569269||potp_ov_ward_nothing|无
+2116569270||potp_ov_tour_ward_list|试穿
+2116569271||potp_ov_tour_ward_list_body|用 [prev] 和 [next] 在顶部选择类别，然后浏览其列表。你选到什么，杰洛特就穿上什么；列表底部的「无」会脱下该部位。
+2116569272||potp_ov_tour_ward_view|观察他
+2116569273||potp_ov_tour_ward_view_body|拖动他或用右摇杆旋转，用滚轮或右摇杆缩放。左右键改变他的站姿，他的衣料会随之摆动。
+2116569274||potp_ov_tour_ward_dyes|染色
+2116569275||potp_ov_tour_ward_dyes_body|学派护甲可以染色。当某件可染色时，颜色会显示在这一侧。用 [left] 和 [right] 更换，或直接点击。
+2116569276||potp_ov_tour_ward_cards|固定
+2116569277||potp_ov_tour_ward_cards_body|[accept] 可固定一件装备，让你试其他装备时它仍保持穿戴。这些卡片显示他当前穿戴的物品，固定的部位会亮起。[clear] 清除固定。
+2116569278||potp_ov_tour_ward_outfits|已保存的搭配
+2116569279||potp_ov_tour_ward_outfits_body|[save] 把他当前的穿戴保存为搭配。向下选到某个搭配即可试穿，[accept] 载入，[clear] 删除。
+2116569280||potp_ov_ward_not_tracked|未追踪
+2116569281||potp_ov_update_key|完全更新按键
+2116569282||potp_ov_pad_cross|叉键
+2116569283||potp_ov_pad_circle|圆键
+2116569284||potp_ov_pad_square|方键
+2116569285||potp_ov_pad_triangle|三角键
+2116569286||potp_ov_update_key_hint|执行完全更新的按键，需先开启模组的“通过热键”设置。选择此项后按下想要的键，Esc 取消。
+2116569287||potp_ov_live_bestiary|实时怪物图鉴
+2116569288||potp_ov_live_bestiary_hint|怪物图鉴中的生物以游戏自身模型站立待机，替代原画。关闭时显示为原生图鉴。
+2116569434||potp_ov_menu_sounds|菜单音效
+2116569435||potp_ov_menu_sounds_hint|使用窗口时播放游戏自带的菜单音效：切换标签、移动选择、打开面板、更改设置。音量跟随游戏音效设置。关闭时静音。
+2116569289||potp_ov_zoom_turn|旋转
+2116569290||potp_ov_zoom_tilt|倾斜
+2116569291||potp_ov_zoom_zoom|缩放
+2116569292||potp_ov_hold_to_enlarge|按住放大
+2116569293||potp_ov_hold_to_close|按住关闭
+2116569294||potp_ov_hdr_caps|HDR
+2116569295||potp_ov_hdr_match|与游戏一致
+2116569296||potp_ov_hdr_match_hint|游戏开启 HDR 时，窗口亮度与游戏菜单一致，取自其 Paper White 设置。关闭时使用下方的 HDR 亮度。未开 HDR 时无影响。
+2116569297||potp_ov_hdr_brightness|HDR 亮度
+2116569298||potp_ov_hdr_brightness_hint|游戏开启 HDR 且未勾选“与游戏一致”时，窗口白色的亮度（尼特）。未开 HDR 时无影响。
+2116569299||potp_ov_nits_format|%.0f 尼特
+2116569300||potp_ov_herald_achievement|成就解锁
+2116569301||potp_ov_custom_crowns|[1] 克朗
+2116569302||potp_ov_custom_experience|[1] 经验
+2116569303||potp_ov_custom_item|[2] x[1]
+2116569304||potp_ov_custom_reward_line|奖励：[1]
+2116569305||potp_ov_custom_reward_head|奖励
+2116569306||potp_ov_custom_crown|[1] 克朗
+2116569307||potp_ov_custom_problems|部分自定义成就无法读取（[1]）。窗口日志 PotpOverlay.log 说明了原因。
+2116569308||potp_ov_form_changes_in|[1] 后变形
+2116569309||potp_ov_form_changing|正在变形…
+2116569310||potp_ov_form_returns_in|[1] 后变回
+2116569311||potp_ov_form_returning|正在变回…
+2116569312||potp_ov_more_other_regions|其他区域还有 [1] 个。
+2116569313||potp_ov_auto_turn_on|自动旋转：开
+2116569314||potp_ov_auto_turn_off|自动旋转：关
+2116569315||potp_ov_help_caps|帮助
+2116569316||potp_ov_tour_status|设定状态
+2116569317||potp_ov_tour_status_body|[status] 手动设定所选条目的状态：可用于游戏未计入的内容，或你不想看到被计入的内容。用 [updown] 和 [accept] 选择，或用 [back] 保持原样。
+2116569318||potp_ov_tour_visibility|显示内容
+2116569319||potp_ov_tour_visibility_body|[vis] 选择列表显示的内容。可一次在所有标签页中隐藏已完成、已忽略或易错过的内容。
+2116569320||potp_ov_tour_world|世界地图
+2116569321||potp_ov_tour_world_body|世界地图标出的每个地点，按区域排列：怪物巢穴、宝藏、力量之地等等，随你发现和清理而记录。
+2116569322||potp_ov_tour_enlarge|放大查看
+2116569323||potp_ov_tour_enlarge_body|按住 [zoom] 可将模型放大到全屏。用 [left] 和 [right] 或鼠标滚轮缩放，再次按住 [zoom] 或用 [back] 关闭。
+2116569324||potp_ov_tour_settings_general|设置：常规
+2116569325||potp_ov_tour_settings_general_body|设定 MOD 何时检查你的进度、全面更新的热键，以及它在随机事件上放置的地图标记。
+2116569326||potp_ov_tour_settings_notify|设置：通知
+2116569327||potp_ov_tour_settings_notify_body|设定显示哪些通知以及它们的外观。预设可一次设定全部，「放置」可移动它们在屏幕上的位置。
+2116569328||potp_ov_colour_swatches|色板
+2116569329||potp_ov_colour_custom|自定义
+2116569330||potp_ov_colour_hue|色相
+2116569331||potp_ov_colour_saturation|饱和度
+2116569332||potp_ov_colour_brightness|亮度
+2116569333||potp_ov_colour_current|当前
+2116569334||potp_ov_colour_new|新的
+2116569335||potp_ov_colour_default|默认
+2116569336||potp_ov_key_arrows|方向键
+2116569337||potp_ov_key_tab|Tab
+2116569338||potp_ov_key_right|右键
+2116569339||potp_ov_key_drag|拖动
+2116569340||potp_ov_key_right_drag|右键拖动
+2116569341||potp_ov_kill_sum_unique_one|已击杀 [1] 个独特敌人。
+2116569342||potp_ov_kill_sum_generic_one|已击杀 [1] 种。
+2116569343||potp_ov_kill_sum_total|共击杀 [1] 次。
+2116569344||potp_ov_kill_sum_total_one|共击杀 [1] 次。
+2116569345||potp_ov_show_uncollected|显示未收集的物品
+2116569346||potp_ov_show_uncollected_hint|显示你还没找到的物品的名称、属性和模型。关闭时显示为“未收集的物品”。
+2116569347||potp_ov_show_unstarted|显示未开始的任务
+2116569348||potp_ov_show_unstarted_hint|显示你还没开始的任务的名称和提示。关闭时显示为“未开始的任务”，任务页的“仅易错过”仍会提醒并保留计数与地区，在那里揭开即可查看。
+2116569349||potp_ov_uncollected_item|未收集物品
+2116569350||potp_ov_unstarted_quest|未开始的任务
+2116569351||potp_ov_missable_quest|易错过的任务
+2116569352||potp_ov_hidden_cutoff|在你尚未到达的任务之前
+2116569353||potp_ov_hidden_choice|仅在你尚未做出的选择之后
+2116569354||potp_ov_hidden_failable|放置太久可能失败或消失
+2116569355||potp_ov_reveal|揭示
+2116569356||potp_ov_hide_again|再次隐藏
+2116569367||potp_ov_upgrade_next|下一个：[1]
+2116569368||potp_ov_upgrade_all|已拥有全部等级
+2116569369||potp_ov_upgrade_none|尚未拥有
+2116569370||potp_ov_upgrade_tiers|已拥有 [1] / [2] 个等级
+2116569371||potp_ov_items_part_weapons|武器
+2116569372||potp_ov_items_part_armour|护甲套装
+2116569373||potp_ov_items_part_witcher|猎魔人装备套装
+2116569374||potp_ov_items_part_horse|马具
+2116569375||potp_ov_items_part_trophies|战利品
+2116569376||potp_ov_items_part_mods|MOD 添加
+2116569380||potp_ov_can_be_missed|可能错过
+2116569382||potp_ov_card_details|卡牌
+2116569428||potp_ov_tracker_head|临界点
+2116569429||potp_ov_tracker_open|[1] 项开放
+2116569430||potp_ov_tracker_more|还有 [1] 项，见任务标签页的「仅限易错过」
+2116569431||potp_ov_lore_not_started|杰洛特尚未接下这个任务。随着故事展开，其内容会写在这里。
+2116569583||potp_ov_scabbard_shown|剑鞘：显示
+2116569584||potp_ov_scabbard_hidden|剑鞘：隐藏
+2116569585||potp_ov_tab_library_caps|藏书
+2116569586||potp_ov_tab_library|藏书
+2116569587||potp_ov_status_read|已读
+2116569588||potp_ov_status_unread|未读
+2116569589||potp_ov_book_not_read|杰洛特尚未读过这本书。读过后，其文字会保存在这里供重读。
+2116569590||potp_ov_library_lore|传说书籍
+2116569591||potp_ov_library_tomes|怪物典籍
+2116569592||potp_ov_tour_library|图书馆
+2116569593||potp_ov_tour_library_body|游戏中所有传说书籍和怪物典籍，以及杰洛特是否读过，均按游戏自身的统计。选中一本他读过的书，即可在此重读，可翻页，或用「以文本阅读」平铺显示。其下是他能获得的日志、信件、告示和笔记：会保存以供重读，但不计入进度。
+2116569596||potp_ov_book_page|第 [1] 页，共 [2] 页
+2116569597||potp_ov_book_pages|第 [1] 页，共 [2] 页
+2116569598||potp_ov_turn_page|翻页
+2116569599||potp_ov_book_close|合上书
+2116569600||potp_ov_book_open|打开书
+2116569601||potp_ov_missable_only_caps|仅易错过
+2116569602||potp_ov_missable_only|仅易错过
+2116569603||potp_ov_missable_only_hint|仅显示此标签页中仍可能错过的内容，所有分组展开。
+2116569604||potp_ov_no_missables_left|此处已没有可能错过的内容。
+2116569605||potp_ov_on_caps|开
+2116569606||potp_ov_off_caps|关
+2116569607||potp_ov_hold_to_refresh|按住刷新
+2116569608||potp_ov_library_journals|日志与日记
+2116569609||potp_ov_library_letters|信件
+2116569610||potp_ov_library_notices|告示与委托
+2116569611||potp_ov_library_notes|笔记与文件
+2116569612||potp_ov_note_not_read|杰洛特尚未读过这个。读过后，其文字会保存在这里供重读。
+2116569613||potp_ov_set_page_tracked|追踪内容
+2116569614||potp_ov_set_page_tracked_intro|哪些内容计入你的进度。关闭的类别仍会列出，并标记为未追踪，但不计入、不播报、不在地图上标记，也不会发出警告。
+2116569615||potp_ov_not_tracked|未追踪
+2116569616||potp_ov_set_track_quest_main|任务：主线任务
+2116569617||potp_ov_set_track_quest_side|任务：支线任务
+2116569618||potp_ov_set_track_quest_contract|任务：猎魔委托
+2116569619||potp_ov_set_track_quest_scavenger|任务：寻宝任务
+2116569620||potp_ov_set_track_quest_treasure|任务：宝藏任务
+2116569621||potp_ov_set_track_event|任务：随机事件
+2116569622||potp_ov_set_track_world_camps|世界地图：强盗营地
+2116569623||potp_ov_set_track_world_dens|世界地图：怪物巢穴
+2116569624||potp_ov_set_track_world_nests|世界地图：怪物窝
+2116569625||potp_ov_set_track_world_places|世界地图：魔力之所
+2116569626||potp_ov_set_track_world_signs|世界地图：路标
+2116569627||potp_ov_set_track_world_sites|世界地图：废弃地点
+2116569628||potp_ov_set_track_world_guarded|世界地图：守卫的宝藏
+2116569629||potp_ov_set_track_world_distress|世界地图：待救之人
+2116569630||potp_ov_set_track_world_knights|世界地图：遇险的游侠骑士
+2116569631||potp_ov_set_track_world_infested|世界地图：被侵占的葡萄园
+2116569632||potp_ov_set_track_world_hanse|世界地图：汉萨要塞
+2116569633||potp_ov_set_track_world_stashes|世界地图：玩家藏匿处
+2116569634||potp_ov_set_track_world_caches|世界地图：走私者的藏货
+2116569635||potp_ov_set_track_world_spoils|世界地图：战争战利品
+2116569636||potp_ov_set_track_world_hidden|世界地图：隐藏宝箱
+2116569637||potp_ov_set_track_items_silver|物品：遗物银剑
+2116569638||potp_ov_set_track_items_steel|物品：遗物钢剑
+2116569639||potp_ov_set_track_items_crossbows|物品：弩
+2116569640||potp_ov_set_track_items_relics|物品：其他遗物
+2116569641||potp_ov_set_track_items_sets|物品：套装部件
+2116569642||potp_ov_set_track_items_witcher|物品：猎魔人装备
+2116569643||potp_ov_set_track_items_horse|物品：马匹装备
+2116569644||potp_ov_set_track_items_trophies|物品：怪物战利品
+2116569645||potp_ov_set_track_items_mods|物品：模组添加的物品
+2116569646||potp_ov_set_track_gwent_monsters|昆特牌：怪物
+2116569647||potp_ov_set_track_gwent_nilfgaard|昆特牌：尼弗迦德帝国
+2116569648||potp_ov_set_track_gwent_north|昆特牌：北方领域
+2116569649||potp_ov_set_track_gwent_scoiatael|昆特牌：松鼠党
+2116569650||potp_ov_set_track_gwent_skellige|昆特牌：史凯利格
+2116569651||potp_ov_set_track_gwent_neutral|昆特牌：中立
+2116569652||potp_ov_set_track_bestiary|图鉴：生物
+2116569653||potp_ov_set_track_library_lore|图书馆：传说书籍
+2116569654||potp_ov_set_track_library_tomes|图书馆：怪物图鉴
+2116569655||potp_ov_set_track_library_journals|图书馆：日志与日记
+2116569656||potp_ov_set_track_library_letters|图书馆：信件
+2116569657||potp_ov_set_track_library_notices|图书馆：告示与委托
+2116569658||potp_ov_set_track_library_notes|图书馆：笔记与文档
+2116569659||potp_ov_read_as_text|以文本阅读
+2116569660||potp_ov_show_the_book|显示书本
+119168466|3A92ECB7||在「又一次过路费」中第二次拒绝交钱。三次都算：第一次付钱，第二次拒绝。
+119168465|483FD23D||在「仇恨之火」中当面顶撞神父。若无视他，此事不会发生。
+119168430|6ED5776D||只有在先前某个事件中做出正确选择后才会出现的随机事件。
+119168467|7DCB12C4||在「过路费」中付钱给士兵。若拒绝，他们会跳过这一处，直接去最后一处。
+119168428|CB94F30D||在威伦的第一个「任陌生人处置」事件中解开逃兵的绳子。
+119168429|F1B36BC8||在「商队遇袭」中救下商人。至少要有一个人活下来。
+1181907672||lore_nilfgaardian_history_book|尼弗迦德史
+1780439008||item_name_lore_nilfgaardian_history_book|尼弗迦德史
+5637270||item_name_lore_biography_beledals_grandfather|贝乐达 - 一个天才鸡农的故事
+674115593||Aen N'og Mab Taedh'morc|年轻诗人的习作
+1326524245||aen_nog_mab_taedh_morc|年轻诗人的习作
+1859095645||item_name_aen_nog_mab_taedh_morc|年轻诗人的习作
+86746063||item_name_aen_nog_mab_taedh_morc_text|年轻诗人的习作
+486984382||lore_aen_nog_mab_taedh_morc|年轻诗人的习作
+2334542518||item_name_lore_aen_nog_mab_taedh_morc|年轻诗人的习作
