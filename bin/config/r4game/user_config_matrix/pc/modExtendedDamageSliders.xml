@@ -1,0 +1,103 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<UserConfig>
+	<Group id="ExtendedDmgSliders" displayName="Mods.Extended_dmg_sliders">
+		<PresetsArray>
+			<Preset id="0" displayName="eds_original">
+				<Entry varId="EDSenabled" value="true"/>
+				<Entry varId="PdamageSteel" value="100"/>
+				<Entry varId="PdamageSilver" value="100"/>
+				<Entry varId="PdamageFist" value="100"/>
+				<Entry varId="PdamageBolt" value="100"/>
+				<Entry varId="PdamageDoT" value="100"/>
+				<Entry varId="PdamageSign" value="100"/>
+				<Entry varId="PdamageOther" value="100"/>
+				<Entry varId="PdamageHumanSteel" value="100"/>
+				<Entry varId="PdamageHumanSilver" value="100"/>
+				<Entry varId="PdamageHumanFist" value="100"/>
+				<Entry varId="PdamageHumanBolt" value="100"/>
+				<Entry varId="PdamageHumanDoT" value="100"/>
+				<Entry varId="PdamageHumanSign" value="100"/>
+				<Entry varId="PdamageHumanOther" value="100"/>
+				<Entry varId="EdamageBoss" value="100"/>
+				<Entry varId="EdamageNonHuman" value="100"/>
+				<Entry varId="EdamageHumanOther" value="100"/>
+				<Entry varId="EdamageHumanRanged" value="100"/>
+				<Entry varId="EdamageAnimal" value="100"/>
+				<Entry varId="EdamageDoTEnv" value="100"/>
+			</Preset>
+			<Preset id="1" displayName="min_all">
+				<Entry varId="PdamageSteel" value="0"/>
+				<Entry varId="PdamageSilver" value="0"/>
+				<Entry varId="PdamageFist" value="0"/>
+				<Entry varId="PdamageBolt" value="0"/>
+				<Entry varId="PdamageDoT" value="0"/>
+				<Entry varId="PdamageSign" value="0"/>
+				<Entry varId="PdamageOther" value="0"/>
+				<Entry varId="PdamageHumanSteel" value="0"/>
+				<Entry varId="PdamageHumanSilver" value="0"/>
+				<Entry varId="PdamageHumanFist" value="0"/>
+				<Entry varId="PdamageHumanBolt" value="0"/>
+				<Entry varId="PdamageHumanDoT" value="0"/>
+				<Entry varId="PdamageHumanSign" value="0"/>
+				<Entry varId="PdamageHumanOther" value="0"/>
+				<Entry varId="EdamageBoss" value="0"/>
+				<Entry varId="EdamageNonHuman" value="0"/>
+				<Entry varId="EdamageHumanOther" value="0"/>
+				<Entry varId="EdamageHumanRanged" value="0"/>
+				<Entry varId="EdamageAnimal" value="0"/>
+				<Entry varId="EdamageDoTEnv" value="0"/>
+			</Preset>
+			<Preset id="2" displayName="max_all">
+				<Entry varId="PdamageSteel" value="9995"/>
+				<Entry varId="PdamageSilver" value="5000"/>
+				<Entry varId="PdamageFist" value="9995"/>
+				<Entry varId="PdamageBolt" value="5000"/>
+				<Entry varId="PdamageDoT" value="5000"/>
+				<Entry varId="PdamageSign" value="5000"/>
+				<Entry varId="PdamageOther" value="5000"/>
+				<Entry varId="PdamageHumanSteel" value="5000"/>
+				<Entry varId="PdamageHumanSilver" value="9995"/>
+				<Entry varId="PdamageHumanFist" value="5000"/>
+				<Entry varId="PdamageHumanBolt" value="5000"/>
+				<Entry varId="PdamageHumanDoT" value="5000"/>
+				<Entry varId="PdamageHumanSign" value="5000"/>
+				<Entry varId="PdamageHumanOther" value="5000"/>
+				<Entry varId="EdamageBoss" value="5000"/>
+				<Entry varId="EdamageNonHuman" value="5000"/>
+				<Entry varId="EdamageHumanOther" value="5000"/>
+				<Entry varId="EdamageHumanRanged" value="5000"/>
+				<Entry varId="EdamageAnimal" value="5000"/>
+				<Entry varId="EdamageDoTEnv" value="5000"/>
+			</Preset>
+		</PresetsArray>
+		<VisibleVars>
+<!-- [CURRENT MOD VERSION]                                                                           *****       **** -->
+			<Var id="modEDSversion" displayName="modEDSversion" displayType="SLIDER;5021;10000;4979" visibilityCondition="hideAlways" />
+<!-- [CURRENT MOD VERSION]                                                                           *****       **** -->
+			<Var id="EDSenabled" displayName="EDS_mod_enabled" displayType="TOGGLE" />
+			<Var id="Separator" displayName="" displayType="SUBTLE_SEPARATOR"/>
+			<Var id="PdamageSteel" displayName="Player_DamageSteel" displayType="SLIDER;0;9995;1999" />
+			<Var id="PdamageSilver" displayName="Player_DamageSilver" displayType="SLIDER;0;5000;1000" />
+			<Var id="PdamageFist" displayName="Player_DamageFist" displayType="SLIDER;0;9995;1999" />
+			<Var id="PdamageBolt" displayName="Player_DamageBolt" displayType="SLIDER;0;5000;1000" />
+			<Var id="PdamageDoT" displayName="Player_DamageDoT" displayType="SLIDER;0;5000;1000" />
+			<Var id="PdamageSign" displayName="Player_DamageSign" displayType="SLIDER;0;5000;1000" />
+			<Var id="PdamageOther" displayName="Player_DamageOther" displayType="SLIDER;0;5000;1000" />
+			<Var id="Separator" displayName="" displayType="SUBTLE_SEPARATOR"/>
+			<Var id="PdamageHumanSteel" displayName="Player_DamageHumanSteel" displayType="SLIDER;0;5000;1000" />
+			<Var id="PdamageHumanSilver" displayName="Player_DamageHumanSilver" displayType="SLIDER;0;9995;1999" />
+			<Var id="PdamageHumanFist" displayName="Player_DamageHumanFist" displayType="SLIDER;0;5000;1000" />
+			<Var id="PdamageHumanBolt" displayName="Player_DamageHumanBolt" displayType="SLIDER;0;5000;1000" />
+			<Var id="PdamageHumanDoT" displayName="Player_DamageHumanDoT" displayType="SLIDER;0;5000;1000" />
+			<Var id="PdamageHumanSign" displayName="Player_DamageHumanSign" displayType="SLIDER;0;5000;1000" />
+			<Var id="PdamageHumanOther" displayName="Player_DamageHumanOther" displayType="SLIDER;0;5000;1000" />
+			<Var id="Separator" displayName="" displayType="SUBTLE_SEPARATOR"/>
+			<Var id="EdamageBoss" displayName="Enemy_DamageBoss" displayType="SLIDER;0;5000;1000" />
+			<Var id="EdamageNonHuman" displayName="Enemy_DamageNonHuman" displayType="SLIDER;0;5000;1000" />
+			<Var id="EdamageHumanOther" displayName="Enemy_DamageHumanOther" displayType="SLIDER;0;5000;1000" />
+			<Var id="EdamageHumanRanged" displayName="Enemy_DamageHumanRanged" displayType="SLIDER;0;5000;1000" />
+			<Var id="EdamageAnimal" displayName="Enemy_DamageAnimal" displayType="SLIDER;0;5000;1000" />
+			<Var id="EdamageDoTEnv" displayName="Enemy_DamageDoTEnv" displayType="SLIDER;0;5000;1000" />
+		</VisibleVars>
+	</Group>
+</UserConfig>
