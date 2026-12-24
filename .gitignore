@@ -1,0 +1,7 @@
+*.bak*
+*.zip
+*.tmp
+backup/
+backup_*/
+停用备份/
+artifacts/

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<UserConfig>
+  <Group id="ItemCountDisplay" displayName="Mods.物品数量显示">
+    <VisibleVars>
+      <Var id="ShowCount" displayName="在物品提示框显示持有数量" displayType="TOGGLE" tags="nonLocalizedName"/>
+      <Var id="ShowStash" displayName="同时显示储物箱数量" displayType="TOGGLE" tags="nonLocalizedName"/>
+    </VisibleVars>
+  </Group>
+</UserConfig>
