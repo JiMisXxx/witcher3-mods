@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<UserConfig>
+  <Group id="BrothelAfterglow" displayName="Mods.妓院余韵">
+    <PresetsArray>
+      <Preset id="0" displayName="默认">
+        <Entry varId="Enabled" value="true"/>
+        <Entry varId="Duration" value="10"/>
+        <Entry varId="MaxVitality" value="10"/>
+        <Entry varId="SignIntensity" value="10"/>
+        <Entry varId="StaminaRegen" value="5"/>
+        <Entry varId="FeeMult" value="4"/>
+      </Preset>
+    </PresetsArray>
+    <VisibleVars>
+      <Var id="Enabled" displayName="增益开关" displayType="TOGGLE"/>
+      <Var id="Duration" displayName="持续时间" displayType="OPTIONS">
+        <OptionsArray>
+          <Option id="0" displayName="5 分钟">
+            <Entry varId="Duration" value="5"/>
+          </Option>
+          <Option id="1" displayName="10 分钟">
+            <Entry varId="Duration" value="10"/>
+          </Option>
+          <Option id="2" displayName="15 分钟">
+            <Entry varId="Duration" value="15"/>
+          </Option>
+          <Option id="3" displayName="30 分钟">
+            <Entry varId="Duration" value="30"/>
+          </Option>
+          <Option id="4" displayName="60 分钟">
+            <Entry varId="Duration" value="60"/>
+          </Option>
+        </OptionsArray>
+      </Var>
+      <Var id="MaxVitality" displayName="最大生命" displayType="SLIDER;1;100;99"/>
+      <Var id="SignIntensity" displayName="法印强度" displayType="SLIDER;1;50;49"/>
+      <Var id="StaminaRegen" displayName="活力再生" displayType="SLIDER;1;10;18"/>
+      <Var id="FeeMult" displayName="付费倍率" displayType="SLIDER;1;10;9"/>
+    </VisibleVars>
+  </Group>
+</UserConfig>
